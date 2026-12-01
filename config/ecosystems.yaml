@@ -225,3 +225,9 @@ ecosystems:
       - cache_objectscript
     languages:
       - ObjectScript
+
+  - name: Uniface
+    description: Rocket Uniface low-code platform -- no package manager, tech detection
+    component_types: []
+    techs:
+      - uniface
