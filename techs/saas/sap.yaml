@@ -1,0 +1,8 @@
+tech: sap
+name: SAP
+description: SAP -- enterprise software vendor; detected through SAP HANA database client libraries.
+url: https://www.sap.com
+dependencies:
+  - type: npm
+    name: "@sap/hana-client"
+    example: "@sap/hana-client"

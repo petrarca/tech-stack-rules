@@ -1,0 +1,33 @@
+tech: openstack
+name: OpenStack
+description: Open-source cloud computing platform for building and operating private and public infrastructure-as-a-service clouds.
+url: https://www.openstack.org
+files:
+  - clouds.yaml
+  - openrc
+  - openrc.sh
+  - .zuul.yaml
+  - devstack/local.conf
+dependencies:
+  # OpenStack SDK and clients
+  - type: pypi
+    name: openstacksdk
+  - type: pypi
+    name: python-openstackclient
+  - type: pypi
+    name: /^python-[a-z]+client/
+  # OpenStack service clients
+  - type: pypi
+    name: python-novaclient
+  - type: pypi
+    name: python-glanceclient
+  - type: pypi
+    name: python-keystoneclient
+  - type: pypi
+    name: python-neutronclient
+  - type: pypi
+    name: python-cinderclient
+  - type: pypi
+    name: python-heatclient
+  - type: pypi
+    name: python-swiftclient

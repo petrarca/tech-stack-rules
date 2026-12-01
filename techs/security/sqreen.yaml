@@ -1,0 +1,12 @@
+tech: sqreen
+name: Sqreen
+description: Sqreen, an application security monitoring and protection service with language agents, acquired by Datadog.
+dotenv:
+  - SQREEN_
+dependencies:
+  - type: npm
+    name: sqreen
+    example: sqreen
+  - type: gem
+    name: sqreen
+    example: sqreen

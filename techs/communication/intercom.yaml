@@ -1,0 +1,34 @@
+tech: intercom
+name: Intercom
+description: Customer messaging and support platform with in-app chat widgets and APIs.
+url: https://www.intercom.com
+dotenv:
+  - INTERCOM_
+dependencies:
+  - type: npm
+    name: react-use-intercom
+    example: react-use-intercom
+  - type: npm
+    name: intercom-client
+    example: intercom-client
+  - type: npm
+    name: "@intercom/intercom-react-native"
+    example: "@intercom/intercom-react-native"
+  - type: npm
+    name: ng-intercom
+    example: ng-intercom
+  - type: composer
+    name: intercom/intercom-php
+    example: intercom/intercom-php
+  - type: composer
+    name: intercom/oauth2-intercom
+    example: intercom/oauth2-intercom
+  - type: gem
+    name: intercom
+    example: intercom
+  - type: gem
+    name: intercom-rails
+    example: intercom-rails
+  - type: npm
+    name: "@analytics/intercom"
+    example: "@analytics/intercom"

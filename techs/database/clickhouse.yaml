@@ -1,0 +1,35 @@
+tech: clickhouse
+name: ClickHouse
+description: Open-source column-oriented SQL database management system for online analytical processing (OLAP).
+url: https://clickhouse.com
+dependencies:
+  - type: docker
+    name: clickhouse/clickhouse-server
+    example: clickhouse/clickhouse-server
+  - type: golang
+    name: github.com/ClickHouse/clickhouse-go
+    example: github.com/ClickHouse/clickhouse-go
+  - type: golang
+    name: github.com/ClickHouse/clickhouse-go/v2
+    example: github.com/ClickHouse/clickhouse-go/v2
+  - type: terraform
+    name: registry.terraform.io/ClickHouse/clickhouse
+    example: registry.terraform.io/ClickHouse/clickhouse
+  - type: composer
+    name: smi2/phpclickhouse
+    example: smi2/phpclickhouse
+  - type: composer
+    name: glushkovds/phpclickhouse-laravel
+    example: glushkovds/phpclickhouse-laravel
+  - type: pypi
+    name: clickhouse-connect
+    example: clickhouse-connect
+  - type: cargo
+    name: clickhouse
+    example: clickhouse
+  - type: gem
+    name: clickhouse-activerecord
+    example: clickhouse-activerecord
+  - type: terraform.resource
+    name: airbyte_destination_clickhouse
+    example: airbyte_destination_clickhouse

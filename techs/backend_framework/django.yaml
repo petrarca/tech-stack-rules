@@ -1,0 +1,8 @@
+tech: django
+name: Django
+description: Django -- Python web framework following the model-template-view pattern, with ORM and admin interface.
+url: https://www.djangoproject.com
+dependencies:
+  - type: pypi
+    name: django
+    example: django

@@ -1,0 +1,25 @@
+tech: atlasgo
+name: AtlasGo
+description: Atlas is a database schema management tool by Ariga that manages schemas as code and plans migrations.
+url: https://atlasgo.io
+dependencies:
+  - type: docker
+    name: arigaio/atlas
+    example: arigaio/atlas
+  - type: githubAction
+    name: ariga/setup-atlas
+    example: ariga/setup-atlas
+  - type: githubAction
+    name: ariga/atlas-action/migrate/lint
+    example: ariga/atlas-action/migrate/lint
+  - type: githubAction
+    name: ariga/atlas-action/migrate/push
+    example: ariga/atlas-action/migrate/push
+  - type: githubAction
+    name: ariga/atlas-action/migrate/apply
+    example: ariga/atlas-action/migrate/apply
+  - type: terraform
+    name: registry.terraform.io/ariga/atlas
+    example: registry.terraform.io/ariga/atlas
+files:
+  - schema.hcl

@@ -1,0 +1,4 @@
+tech: upstash
+name: Upstash
+description: Serverless data platform offering managed Redis, Kafka, vector and message queue services billed per request.
+url: https://upstash.com

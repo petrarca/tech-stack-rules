@@ -1,0 +1,25 @@
+tech: groq
+name: Groq
+description: Groq -- AI inference service running open large language models on its own LPU hardware through an API.
+url: https://groq.com
+dotenv:
+  - GROQ_
+dependencies:
+  - type: npm
+    name: "@langchain/groq"
+    example: "@langchain/groq"
+  - type: npm
+    name: "@ai-sdk/groq"
+    example: "@ai-sdk/groq"
+  - type: npm
+    name: groq-sdk
+    example: groq-sdk
+  - type: npm
+    name: genkitx-groq
+    example: genkitx-groq
+  - type: pypi
+    name: langchain-groq
+    example: langchain-groq
+  - type: pypi
+    name: groq
+    example: groq

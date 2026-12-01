@@ -1,0 +1,13 @@
+tech: xai
+name: X AI
+description: xAI -- AI company providing the Grok family of large language models through an API.
+url: https://x.ai
+dotenv:
+  - XAI_
+dependencies:
+  - type: npm
+    name: "@ai-sdk/xai"
+    example: "@ai-sdk/xai"
+  - type: pypi
+    name: langchain-xai
+    example: langchain-xai

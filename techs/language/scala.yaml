@@ -1,0 +1,10 @@
+tech: scala
+name: Scala
+description: Scala is a statically typed language combining object-oriented and functional programming, running on the JVM.
+url: https://www.scala-lang.org
+extensions:
+  - .scala
+dependencies:
+  - type: gradle.plugin
+    name: scala
+    example: scala

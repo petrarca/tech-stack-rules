@@ -1,0 +1,17 @@
+tech: ansible
+name: Ansible
+description: Open-source automation tool for configuration management and application deployment using YAML playbooks.
+url: https://github.com/ansible/ansible
+dependencies:
+  - type: githubAction
+    name: ansible/ansible-lint
+    example: ansible/ansible-lint
+  - type: githubAction
+    name: ansible-community/ansible-test-gh-action
+    example: ansible-community/ansible-test-gh-action
+  - type: docker
+    name: pipelinecomponents/ansible-lint
+    example: pipelinecomponents/ansible-lint
+  - type: docker
+    name: alpinelinux/ansible
+    example: alpinelinux/ansible

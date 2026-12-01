@@ -1,0 +1,8 @@
+tech: innovasys
+name: Innovasys
+description: Innovasys Document! X is a commercial documentation generator for .NET and other source code.
+url: https://www.innovasys.com
+dependencies:
+  - type: nuget
+    name: Innovasys.DocumentX
+    example: Innovasys.DocumentX

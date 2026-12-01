@@ -1,0 +1,10 @@
+tech: apache_camel
+name: Apache Camel
+description: Open-source Java integration framework implementing enterprise integration patterns with many component connectors.
+url: https://camel.apache.org
+aliases:
+  - Camel
+dependencies:
+  - type: maven
+    name: /^org\.apache\.camel:/
+    example: org.apache.camel:camel-core

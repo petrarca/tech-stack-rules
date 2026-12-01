@@ -1,0 +1,8 @@
+tech: hanko
+name: Hanko
+description: Hanko, an open-source authentication and user management solution focused on passkeys.
+url: https://www.hanko.io
+dependencies:
+  - type: npm
+    name: "@nuxtjs/hanko"
+    example: "@nuxtjs/hanko"

@@ -1,0 +1,8 @@
+tech: onlineornot
+name: OnlineOrNot
+description: Uptime monitoring service for websites, APIs and scheduled jobs, with status pages.
+url: https://onlineornot.com
+dependencies:
+  - type: npm
+    name: onlineornot
+    example: onlineornot

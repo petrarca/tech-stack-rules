@@ -1,0 +1,24 @@
+tech: cplusplus
+name: C++
+description: C++ is a general-purpose, compiled programming language extending C with classes, templates and generic programming, standardized by ISO.
+url: https://isocpp.org
+aliases:
+  - C++ (MSVC C++17)
+  - C++/MFC
+  - C++20
+  - C++17
+is_component: true
+is_primary_tech: true
+extensions:
+  - .cpp
+  - .c++
+  - .cc
+  - .cp
+  - .cppm
+  - .h++
+  - .hh
+  - .hpp
+files:
+  - CMakeLists.txt
+  - configure.ac
+  - Makefile.am

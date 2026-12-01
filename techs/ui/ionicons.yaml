@@ -1,0 +1,8 @@
+tech: ionicons
+name: Ionicons
+description: Open-source icon set from the Ionic Framework team for web, iOS and Android apps.
+url: https://ionic.io/ionicons
+dependencies:
+  - type: npm
+    name: ionicons
+    example: ionicons

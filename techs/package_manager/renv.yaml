@@ -1,0 +1,6 @@
+tech: renv
+name: renv
+description: renv is an R package for project-local dependency management, using renv.lock.
+url: https://rstudio.github.io/renv/
+files:
+  - renv.lock

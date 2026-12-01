@@ -1,0 +1,8 @@
+tech: sitecore
+name: Sitecore
+description: Sitecore, a .NET-based digital experience platform and content management system, including the JavaScript Services (JSS) SDK.
+url: https://www.sitecore.com
+dependencies:
+  - type: npm
+    name: "@sitecore-jss/sitecore-jss"
+    example: "@sitecore-jss/sitecore-jss"

@@ -1,0 +1,28 @@
+tech: anthropic
+name: Anthropic
+description: AI company providing the Claude family of large language models through an API and SDKs.
+url: https://www.anthropic.com
+dotenv:
+  - ANTHROPIC_
+dependencies:
+  - type: npm
+    name: "@anthropic-ai/sdk"
+    example: "@anthropic-ai/sdk"
+  - type: npm
+    name: "@ai-sdk/anthropic"
+    example: "@ai-sdk/anthropic"
+  - type: npm
+    name: "@langchain/anthropic"
+    example: "@langchain/anthropic"
+  - type: pypi
+    name: anthropic
+    example: anthropic
+  - type: golang
+    name: github.com/anthropics/anthropic-sdk-go
+    example: github.com/anthropics/anthropic-sdk-go
+  - type: npm
+    name: genkitx-anthropic
+    example: genkitx-anthropic
+  - type: pypi
+    name: langchain-anthropic
+    example: langchain-anthropic

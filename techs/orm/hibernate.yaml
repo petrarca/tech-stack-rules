@@ -1,0 +1,11 @@
+tech: hibernate
+name: Hibernate
+description: Hibernate ORM -- object-relational mapping framework for Java and the main JPA implementation.
+url: https://hibernate.org/orm/
+dependencies:
+  - type: maven
+    name: io.quarkus:quarkus-hibernate-orm-panache
+    example: io.quarkus:quarkus-hibernate-orm-panache
+  - type: maven
+    name: org.hibernate.orm:hibernate-core
+    example: org.hibernate.orm:hibernate-core

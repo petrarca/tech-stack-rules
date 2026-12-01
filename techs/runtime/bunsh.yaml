@@ -1,0 +1,6 @@
+tech: bunsh
+name: Bun
+description: JavaScript and TypeScript runtime, package manager and bundler built on JavaScriptCore.
+url: https://bun.sh
+files:
+  - bun.lock

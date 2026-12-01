@@ -1,0 +1,11 @@
+tech: win32
+name: Win32 API
+description: Native Windows C API for desktop applications, here accessed from .NET through P/Invoke and source-generated bindings.
+url: https://learn.microsoft.com/en-us/windows/win32/
+dependencies:
+  - type: nuget
+    name: /^Microsoft\.Windows\.Desktop\.Win32/
+  - type: nuget
+    name: /^Microsoft\.Windows\.CSharpWin32/
+  - type: nuget
+    name: /^PInvoke/

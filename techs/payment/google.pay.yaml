@@ -1,0 +1,11 @@
+tech: google.pay
+name: Google Pay
+description: Google's digital wallet and payment API for web and Android checkout.
+url: https://pay.google.com
+dotenv:
+  - GOOGLE_PAY_
+  - GPAY_
+dependencies:
+  - type: npm
+    name: "@types/googlepay"
+    example: "@types/googlepay"

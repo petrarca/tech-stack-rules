@@ -1,0 +1,6 @@
+tech: sonarlint
+name: SonarLint
+description: Sonar IDE extension (now SonarQube for IDE) that reports code quality and security issues while coding.
+url: https://www.sonarsource.com/products/sonarqube/ide/
+files:
+  - .sonarlint

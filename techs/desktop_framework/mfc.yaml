@@ -1,0 +1,8 @@
+tech: mfc
+name: Microsoft Foundation Class Library
+description: Microsoft C++ class library that wraps the Win32 API for building Windows desktop applications.
+url: https://learn.microsoft.com/cpp/mfc/mfc-desktop-applications
+content:
+  # A Visual C++ project states its use of MFC
+  - pattern: '<UseOfMfc>(Static|Dynamic)</UseOfMfc>'
+    extensions: [.vcxproj]

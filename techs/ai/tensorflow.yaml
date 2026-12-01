@@ -1,0 +1,23 @@
+tech: tensorflow
+name: Tensorflow
+description: Open-source machine learning platform from Google, with Python APIs and TensorFlow.js for JavaScript.
+url: https://www.tensorflow.org
+dependencies:
+  - type: docker
+    name: tensorflow/tensorflow
+    example: tensorflow/tensorflow
+  - type: npm
+    name: "@tensorflow/tfjs-core"
+    example: "@tensorflow/tfjs-core"
+  - type: npm
+    name: "@tensorflow/tfjs"
+    example: "@tensorflow/tfjs"
+  - type: npm
+    name: face-api.js
+    example: face-api.js
+  - type: golang
+    name: github.com/wamuir/graft/tensorflow
+    example: github.com/wamuir/graft/tensorflow
+  - type: pypi
+    name: tensorflow
+    example: tensorflow

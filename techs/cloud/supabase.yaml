@@ -1,0 +1,16 @@
+tech: supabase
+name: Supabase
+description: Open-source backend platform built on PostgreSQL with authentication, storage, realtime and edge functions.
+url: https://supabase.com
+dotenv:
+  - SUPABASE_
+dependencies:
+  - type: githubAction
+    name: supabase/setup-cli
+    example: supabase/setup-cli
+  - type: docker
+    name: supabase/studio
+    example: supabase/studio
+  - type: pypi
+    name: supabase
+    example: supabase

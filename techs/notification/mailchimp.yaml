@@ -1,0 +1,31 @@
+tech: mailchimp
+name: Mailchimp
+description: Email marketing service with APIs for marketing campaigns and transactional email (Mandrill).
+url: https://mailchimp.com
+dotenv:
+  - MAILCHIMP_
+dependencies:
+  - type: npm
+    name: "@mailchimp/mailchimp_marketing"
+    example: "@mailchimp/mailchimp_marketing"
+  - type: npm
+    name: "@mailchimp/mailchimp_transactional"
+    example: "@mailchimp/mailchimp_transactional"
+  - type: gem
+    name: MailchimpMarketing
+    example: MailchimpMarketing
+  - type: gem
+    name: MailchimpTransactional
+    example: MailchimpTransactional
+  - type: composer
+    name: drewm/mailchimp-api
+    example: drewm/mailchimp-api
+  - type: composer
+    name: mailchimp/transactional
+    example: mailchimp/transactional
+  - type: composer
+    name: mailchimp/makerting
+    example: mailchimp/makerting
+  - type: terraform.resource
+    name: airbyte_source_mailchimp
+    example: airbyte_source_mailchimp

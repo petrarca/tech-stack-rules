@@ -1,0 +1,6 @@
+tech: cargo
+name: Cargo
+description: Cargo is the Rust package manager and build tool, using Cargo.toml.
+url: https://doc.rust-lang.org/cargo/
+files:
+  - Cargo.toml

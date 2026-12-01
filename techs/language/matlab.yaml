@@ -1,0 +1,7 @@
+tech: matlab
+name: MATLAB
+description: MATLAB is a proprietary numerical computing language and environment by MathWorks.
+url: https://www.mathworks.com/products/matlab.html
+extensions:
+  - .matlab
+  - .m

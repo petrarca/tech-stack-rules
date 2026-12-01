@@ -1,0 +1,11 @@
+tech: scaleway.function
+name: Scaleway Function
+description: Scaleway Serverless Functions, a function-as-a-service offering on Scaleway.
+url: https://www.scaleway.com/en/serverless-functions/
+dependencies:
+  - type: terraform.resource
+    name: scaleway_function
+    example: scaleway_function
+  - type: terraform.resource
+    name: scaleway_function_cron
+    example: scaleway_function_cron

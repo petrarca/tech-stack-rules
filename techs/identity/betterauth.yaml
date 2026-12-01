@@ -1,0 +1,13 @@
+tech: betterauth
+name: Betterauth
+description: Better Auth, an open-source authentication framework for TypeScript.
+url: https://www.better-auth.com
+dotenv:
+  - BETTER_AUTH_
+dependencies:
+  - type: npm
+    name: better-auth
+    example: better-auth
+  - type: npm
+    name: "@better-auth/cli"
+    example: "@better-auth/cli"

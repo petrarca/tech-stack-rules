@@ -1,0 +1,6 @@
+tech: pipenv
+name: pipenv
+description: Pipenv is a Python packaging tool combining dependency management and virtual environments via Pipfile.
+url: https://pipenv.pypa.io
+files:
+  - Pipfile.lock

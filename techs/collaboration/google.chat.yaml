@@ -1,0 +1,20 @@
+tech: google.chat
+name: Google Chat
+description: Google Workspace team messaging service, integrated through the Google Chat API.
+url: https://workspace.google.com/products/chat/
+dependencies:
+  - type: npm
+    name: "@googleapis/chat"
+    example: "@googleapis/chat"
+  - type: terraform.resource
+    name: airbyte_source_google_calendar
+    example: airbyte_source_google_calendar
+  - type: gem
+    name: google-apis-chat_v1
+    example: google-apis-chat_v1
+  - type: gem
+    name: google-apps-chat-v1
+    example: google-apps-chat-v1
+  - type: gem
+    name: google-apps-chat
+    example: google-apps-chat

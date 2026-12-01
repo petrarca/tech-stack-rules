@@ -1,0 +1,11 @@
+tech: testng
+name: TestNG
+description: Testing framework for Java inspired by JUnit, with annotations, groups and parallel execution.
+url: https://testng.org
+dependencies:
+  - type: maven
+    name: org.testng:testng
+    example: org.testng:testng
+  - type: gradle
+    name: org.testng:testng
+    example: org.testng:testng

@@ -1,0 +1,7 @@
+tech: gitlab.ci
+name: Gitlab CI
+description: CI/CD system built into GitLab, configured through .gitlab-ci.yml.
+url: https://docs.gitlab.com/ee/ci/
+files:
+  - .gitlab-ci.yml
+  - .gitlab-ci.yaml

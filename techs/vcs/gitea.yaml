@@ -1,0 +1,25 @@
+tech: gitea
+name: Gitea
+description: Gitea, an open-source self-hosted Git service with code hosting, issues and CI.
+url: https://about.gitea.com
+files:
+  - .gitea
+dependencies:
+  - type: terraform
+    name: registry.terraform.io/go-gitea/gitea
+    example: registry.terraform.io/go-gitea/gitea
+  - type: pypi
+    name: py-gitea-api
+    example: py-gitea-api
+  - type: pypi
+    name: giteapy
+    example: giteapy
+  - type: npm
+    name: gitea-js
+    example: gitea-js
+  - type: golang
+    name: code.gitea.io/sdk/gitea
+    example: code.gitea.io/sdk/gitea
+  - type: gem
+    name: gitea-client
+    example: gitea-client

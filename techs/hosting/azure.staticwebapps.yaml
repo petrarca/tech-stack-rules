@@ -1,0 +1,20 @@
+tech: azure.staticwebapps
+name: Azure Static Web Apps
+description: Azure Static Web Apps, a Microsoft Azure service for hosting static web applications with serverless APIs.
+url: https://azure.microsoft.com/en-us/products/app-service/static
+dependencies:
+  - type: npm
+    name: "@azure/static-web-apps-cli"
+    example: "@azure/static-web-apps-cli"
+  - type: gem
+    name: azure_mgmt_web
+    example: azure_mgmt_web
+  - type: githubAction
+    name: Azure/webapps-deploy
+    example: Azure/webapps-deploy
+  - type: githubAction
+    name: Azure/static-web-apps-deploy
+    example: Azure/static-web-apps-deploy
+  - type: githubAction
+    name: Azure/appservice-build
+    example: Azure/appservice-build

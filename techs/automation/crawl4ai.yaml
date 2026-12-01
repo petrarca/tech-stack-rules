@@ -1,0 +1,13 @@
+tech: crawl4ai
+name: Crawl4AI
+description: Open-source Python web crawler and scraper that produces LLM-friendly output such as Markdown.
+url: https://github.com/unclecode/crawl4ai
+dotenv:
+  - CRAWL4AI_
+dependencies:
+  - type: docker
+    name: unclecode/crawl4ai
+    example: unclecode/crawl4ai
+  - type: pypi
+    name: crawl4ai
+    example: crawl4ai

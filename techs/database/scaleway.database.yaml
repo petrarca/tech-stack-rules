@@ -1,0 +1,8 @@
+tech: scaleway.database
+name: Scaleway Database
+description: Scaleway managed relational database service for PostgreSQL and MySQL.
+url: https://www.scaleway.com/en/managed-postgresql-mysql/
+dependencies:
+  - type: terraform.resource
+    name: scaleway_rdb_instance
+    example: scaleway_rdb_instance

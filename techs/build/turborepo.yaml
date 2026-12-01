@@ -1,0 +1,10 @@
+tech: turborepo
+name: Turborepo
+description: Build system for JavaScript and TypeScript monorepos with task caching, configured through turbo.json.
+url: https://turborepo.com
+dependencies:
+  - type: npm
+    name: turbo
+    example: turbo
+files:
+  - turbo.json

@@ -1,0 +1,16 @@
+tech: eslint
+name: Eslint
+description: Pluggable static analysis tool (linter) for JavaScript and TypeScript code.
+url: https://eslint.org
+dependencies:
+  - type: npm
+    name: eslint
+    example: eslint
+files:
+  - .eslintrc
+  - .eslintrc.cjs
+  - .eslintrc.json
+  - .eslintrc.js
+  - eslint.config.js
+  - eslint.config.cjs
+  - eslint.config.mjs

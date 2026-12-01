@@ -1,0 +1,11 @@
+tech: prettier
+name: Prettier
+description: Opinionated code formatter for JavaScript, TypeScript, CSS, HTML, Markdown and other languages.
+url: https://prettier.io
+dependencies:
+  - type: npm
+    name: prettier
+    example: prettier
+files:
+  - .prettierrc
+  - .prettierignore

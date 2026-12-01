@@ -1,0 +1,7 @@
+tech: mercurial
+name: Mercurial
+description: Mercurial, a distributed version control system.
+url: https://www.mercurial-scm.org
+files:
+  - .hgignore
+  - .hgtags

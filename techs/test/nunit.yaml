@@ -1,0 +1,14 @@
+tech: nunit
+name: NUnit
+description: Unit testing framework for .NET languages.
+url: https://nunit.org
+dependencies:
+  - type: nuget
+    name: nunit
+    example: nunit
+  - type: nuget
+    name: NUnit3TestAdapter
+    example: NUnit3TestAdapter
+  - type: nuget
+    name: Microsoft.NET.Test.Sdk
+    example: Microsoft.NET.Test.Sdk

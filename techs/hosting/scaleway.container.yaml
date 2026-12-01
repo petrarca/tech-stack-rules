@@ -1,0 +1,11 @@
+tech: scaleway.container
+name: Scaleway Container
+description: Scaleway Serverless Containers, a managed service for running containers on Scaleway.
+url: https://www.scaleway.com/en/serverless-containers/
+dependencies:
+  - type: terraform.resource
+    name: scaleway_container
+    example: scaleway_container
+  - type: terraform.resource
+    name: scaleway_container_cron
+    example: scaleway_container_cron

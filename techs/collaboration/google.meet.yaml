@@ -1,0 +1,17 @@
+tech: google.meet
+name: Google Meet
+description: Google video conferencing service, integrated through the Google Meet API.
+url: https://workspace.google.com/products/meet/
+dependencies:
+  - type: npm
+    name: "@google-apps/meet"
+    example: "@google-apps/meet"
+  - type: gem
+    name: google-apis-meet_v2
+    example: google-apis-meet_v2
+  - type: gem
+    name: google-apps-meet-v2
+    example: google-apps-meet-v2
+  - type: gem
+    name: google-apps-meet
+    example: google-apps-meet

@@ -1,0 +1,16 @@
+tech: ghost
+name: Ghost
+description: Open-source publishing platform and content management system built on Node.js.
+url: https://ghost.org
+dotenv:
+  - GHOST_
+dependencies:
+  - type: docker
+    name: ghost
+    example: ghost
+  - type: npm
+    name: ghost-cli
+    example: ghost-cli
+  - type: npm
+    name: "@tryghost/content-api"
+    example: "@tryghost/content-api"

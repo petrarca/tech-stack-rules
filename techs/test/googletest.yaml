@@ -1,0 +1,14 @@
+tech: googletest
+name: Google Test
+description: Google's C++ testing and mocking framework (gtest, gmock).
+url: https://github.com/google/googletest
+aliases:
+  - GoogleTest
+  - GTest
+dependencies:
+  - type: conan
+    name: gtest
+    example: gtest
+content:
+  - pattern: 'find_package\s*\(\s*GTest\b|GTest::'
+    files: [CMakeLists.txt]

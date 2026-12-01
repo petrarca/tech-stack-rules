@@ -1,0 +1,10 @@
+tech: phpstan
+name: PHPStan
+description: Static analysis tool for PHP that finds type errors and bugs without running the code.
+url: https://phpstan.org
+dependencies:
+  - type: composer
+    name: phpstan/phpstan
+    example: phpstan/phpstan
+files:
+  - phpstan.neon

@@ -1,0 +1,8 @@
+tech: effectjs
+name: EffectJS
+description: Effect, a TypeScript library for typed functional programming with effects, concurrency and error handling.
+url: https://effect.website
+dependencies:
+  - type: npm
+    name: effect
+    example: effect

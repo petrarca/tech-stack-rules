@@ -1,0 +1,28 @@
+tech: plausible
+name: Plausible
+description: Open-source, privacy-focused web analytics written in Elixir, self-hostable or available as a hosted service.
+url: https://plausible.io
+dotenv:
+  - PLAUSIBLE_
+dependencies:
+  - type: docker
+    name: plausible/analytics
+    example: plausible/analytics
+  - type: docker
+    name: ghcr.io/plausible/community-edition
+    example: ghcr.io/plausible/community-edition
+  - type: npm
+    name: plausible-tracker
+    example: plausible-tracker
+  - type: composer
+    name: prestashop_plausible
+    example: prestashop_plausible
+  - type: gem
+    name: plausible_api
+    example: plausible_api
+  - type: composer
+    name: vincentbean/laravel-plausible
+    example: vincentbean/laravel-plausible
+  - type: golang
+    name: github.com/andrerfcsantos/go-plausible/plausible
+    example: github.com/andrerfcsantos/go-plausible/plausible

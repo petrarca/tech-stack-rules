@@ -1,0 +1,14 @@
+tech: mcp
+name: MCP
+description: Model Context Protocol (MCP) is an open protocol for connecting AI applications to tools and data sources, with SDKs.
+url: https://modelcontextprotocol.io
+dependencies:
+  - type: npm
+    name: "@modelcontextprotocol/sdk"
+    example: "@modelcontextprotocol/sdk"
+  - type: pypi
+    name: mcp
+    example: mcp
+  - type: gem
+    name: mcp
+    example: mcp

@@ -1,0 +1,20 @@
+tech: influxdb
+name: InfluxDB
+description: Open-source time-series database by InfluxData for metrics, events and sensor data.
+url: https://www.influxdata.com
+dependencies:
+  - type: npm
+    name: "@influxdata/influxdb-client"
+    example: "@influxdata/influxdb-client"
+  - type: cargo
+    name: influxdb
+    example: influxdb
+  - type: cargo
+    name: influxdb2
+    example: influxdb2
+  - type: gem
+    name: influxdb-client
+    example: influxdb-client
+  - type: composer
+    name: influxdata/influxdb-client-php
+    example: influxdata/influxdb-client-php

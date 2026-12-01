@@ -1,0 +1,8 @@
+tech: monday
+name: Monday
+description: Hosted work management platform (monday.com) for teams, with an SDK for building apps and integrations.
+url: https://monday.com
+dependencies:
+  - type: npm
+    name: monday-sdk-js
+    example: monday-sdk-js

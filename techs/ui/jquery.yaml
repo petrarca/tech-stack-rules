@@ -1,0 +1,13 @@
+tech: jquery
+name: jQuery
+description: JavaScript library for DOM traversal and manipulation, event handling and Ajax in the browser.
+url: https://jquery.com
+dependencies:
+  - type: npm
+    name: jquery
+  - type: nuget
+    name: jQuery
+  - type: maven
+    name: org.webjars:jquery
+  - type: maven
+    name: org.webjars.npm:jquery

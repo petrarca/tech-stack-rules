@@ -1,0 +1,9 @@
+tech: rxjs
+name: RxJS
+description: RxJS, a library for reactive programming with observables in JavaScript.
+url: https://rxjs.dev
+dependencies:
+  - type: npm
+    name: rxjs
+  - type: npm
+    name: /^@reactivex/

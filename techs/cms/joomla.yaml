@@ -1,0 +1,11 @@
+tech: joomla
+name: Joomla!
+description: Joomla! -- community-developed open-source PHP content management system organised around components, modules and plugins, with built-in multilingual support.
+url: https://www.joomla.org
+dependencies:
+  - type: composer
+    name: joomla/application
+    example: joomla/application
+  - type: docker
+    name: joomla
+    example: joomla

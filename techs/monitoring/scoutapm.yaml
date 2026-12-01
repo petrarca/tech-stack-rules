@@ -1,0 +1,17 @@
+tech: scoutapm
+name: Scout APM
+description: Application performance monitoring service with agents for Ruby, PHP, Python and Elixir.
+url: https://www.scoutapm.com
+dependencies:
+  - type: gem
+    name: scout_apm
+    example: scout_apm
+  - type: composer
+    name: scoutapp/scout-apm-php
+    example: scoutapp/scout-apm-php
+  - type: composer
+    name: scoutapp/scout-apm-laravel
+    example: scoutapp/scout-apm-laravel
+  - type: npm
+    name: scoutapp/scout-apm-laravel
+    example: scoutapp/scout-apm-laravel

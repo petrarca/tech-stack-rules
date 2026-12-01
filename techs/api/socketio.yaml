@@ -1,0 +1,14 @@
+tech: socketio
+name: Socket.io
+description: Socket.IO -- library for real-time, bidirectional event-based communication between clients and servers.
+url: https://socket.io
+dependencies:
+  - type: npm
+    name: socket.io
+    example: socket.io
+  - type: pypi
+    name: python-socketio
+    example: python-socketio
+  - type: npm
+    name: "@opentelemetry/instrumentation-socket.io"
+    example: "@opentelemetry/instrumentation-socket.io"

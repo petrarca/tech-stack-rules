@@ -1,0 +1,11 @@
+tech: bytebase
+name: Bytebase
+description: Bytebase is a database DevOps tool for schema change review, migration and access control.
+url: https://www.bytebase.com
+dependencies:
+  - type: docker
+    name: bytebase/bytebase
+    example: bytebase/bytebase
+  - type: githubAction
+    name: bytebase/sql-review-action
+    example: bytebase/sql-review-action

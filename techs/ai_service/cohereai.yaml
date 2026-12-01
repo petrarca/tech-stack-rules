@@ -1,0 +1,25 @@
+tech: cohereai
+name: Cohere AI
+description: Cohere -- AI company offering language models for generation, embeddings and reranking through an API.
+url: https://cohere.com
+dotenv:
+  - COHERE_
+dependencies:
+  - type: npm
+    name: "@langchain/cohere"
+    example: "@langchain/cohere"
+  - type: npm
+    name: "@ai-sdk/cohere"
+    example: "@ai-sdk/cohere"
+  - type: npm
+    name: "@llamaindex/cohere"
+    example: "@llamaindex/cohere"
+  - type: npm
+    name: cohere-ai
+    example: cohere-ai
+  - type: pypi
+    name: cohere
+    example: cohere
+  - type: golang
+    name: github.com/cohere-ai/cohere-go/v2
+    example: github.com/cohere-ai/cohere-go/v2

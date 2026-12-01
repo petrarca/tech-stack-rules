@@ -1,0 +1,58 @@
+tech: redis
+name: Redis
+description: In-memory key-value data store used as a database, cache and message broker.
+url: https://redis.io
+dotenv:
+  - REDIS_
+dependencies:
+  - type: npm
+    name: redis
+    example: redis
+  - type: npm
+    name: "@opentelemetry/instrumentation-redis"
+    example: "@opentelemetry/instrumentation-redis"
+  - type: npm
+    name: "@opentelemetry/instrumentation-redis-4"
+    example: "@opentelemetry/instrumentation-redis-4"
+  - type: npm
+    name: "@opentelemetry/instrumentation-ioredis"
+    example: "@opentelemetry/instrumentation-ioredis"
+  - type: npm
+    name: ioredis
+    example: ioredis
+  - type: cargo
+    name: redis
+    example: redis
+  - type: cargo
+    name: redis-async
+    example: redis-async
+  - type: gem
+    name: redis
+    example: redis
+  - type: gem
+    name: redis-client
+    example: redis-client
+  - type: composer
+    name: predis/predis
+    example: predis/predis
+  - type: composer
+    name: snc/redis-bundle
+    example: snc/redis-bundle
+  - type: composer
+    name: colinmollenhour/cache-backend-redis
+    example: colinmollenhour/cache-backend-redis
+  - type: terraform
+    name: registry.terraform.io/RedisLabs/rediscloud
+    example: registry.terraform.io/RedisLabs/rediscloud
+  - type: terraform.resource
+    name: airbyte_destination_redis
+    example: airbyte_destination_redis
+  - type: nuget
+    name: StackExchange.Redis
+    example: StackExchange.Redis
+  - type: nuget
+    name: Microsoft.Extensions.Caching.StackExchangeRedis
+    example: Microsoft.Extensions.Caching.StackExchangeRedis
+  - type: nuget
+    name: ServiceStack.Redis
+    example: ServiceStack.Redis

@@ -1,0 +1,20 @@
+tech: aws.sfn
+name: AWS Step Functions
+description: AWS serverless workflow orchestration service that coordinates AWS services as state machines.
+url: https://aws.amazon.com/step-functions/
+dependencies:
+  - type: npm
+    name: "@aws-sdk/client-sfn"
+    example: "@aws-sdk/client-sfn"
+  - type: npm
+    name: "@aws-cdk/aws-sfn"
+    example: "@aws-cdk/aws-sfn"
+  - type: cargo
+    name: aws-sdk-sfn
+    example: aws-sdk-sfn
+  - type: gem
+    name: aws-sdk-sfn
+    example: aws-sdk-sfn
+  - type: golang
+    name: github.com/aws/aws-sdk-go-v2/service/sfn
+    example: github.com/aws/aws-sdk-go-v2/service/sfn

@@ -1,0 +1,8 @@
+tech: cratedb
+name: CrateDB
+description: Distributed SQL database for real-time analytics on large volumes of machine and time-series data.
+url: https://cratedb.com
+dependencies:
+  - type: docker
+    name: cratedb
+    example: cratedb

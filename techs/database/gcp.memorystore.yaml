@@ -1,0 +1,14 @@
+tech: gcp.memorystore
+name: Cloud Memorystore
+description: Google Cloud managed in-memory data store service for Redis, Valkey and Memcached.
+url: https://cloud.google.com/memorystore
+dependencies:
+  - type: npm
+    name: "@google-cloud/redis"
+    example: "@google-cloud/redis"
+  - type: golang
+    name: cloud.google.com/go/redis
+    example: cloud.google.com/go/redis
+  - type: composer
+    name: google/cloud-redis
+    example: google/cloud-redis

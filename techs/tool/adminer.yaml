@@ -1,0 +1,8 @@
+tech: adminer
+name: Adminer
+description: Adminer is a single-file PHP web tool for managing databases such as MySQL, PostgreSQL and SQLite.
+url: https://www.adminer.org
+dependencies:
+  - type: docker
+    name: adminer
+    example: adminer

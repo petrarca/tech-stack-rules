@@ -1,0 +1,11 @@
+tech: supabase.functions
+name: Supabase Functions
+description: Supabase Edge Functions, serverless TypeScript functions running on Deno within the Supabase platform.
+url: https://supabase.com/edge-functions
+dependencies:
+  - type: npm
+    name: "@supabase/functions-js"
+    example: "@supabase/functions-js"
+  - type: npm
+    name: supabase/functions-php
+    example: supabase/functions-php

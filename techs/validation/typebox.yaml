@@ -1,0 +1,8 @@
+tech: typebox
+name: TypeBox
+description: TypeScript library that builds JSON Schema definitions with matching static types for runtime validation.
+url: https://github.com/sinclairzx81/typebox
+dependencies:
+  - type: npm
+    name: "@sinclair/typebox"
+    example: "@sinclair/typebox"

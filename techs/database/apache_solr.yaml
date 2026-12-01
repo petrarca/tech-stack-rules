@@ -1,0 +1,11 @@
+tech: apache_solr
+name: Apache Solr
+description: Open-source search platform built on Apache Lucene, providing full-text search and faceting.
+url: https://solr.apache.org
+dependencies:
+  - type: docker
+    name: solr
+    example: solr
+  - type: docker
+    name: bitnami/solr
+    example: bitnami/solr

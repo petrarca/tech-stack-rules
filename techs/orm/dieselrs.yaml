@@ -1,0 +1,8 @@
+tech: dieselrs
+name: Diesel
+description: Diesel -- safe, extensible ORM and query builder for Rust.
+url: https://diesel.rs
+dependencies:
+  - type: cargo
+    name: diesel
+    example: diesel

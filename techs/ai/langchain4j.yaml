@@ -1,0 +1,13 @@
+tech: langchain4j
+name: LangChain4j
+description: Java framework for building LLM-powered applications (embeddings, RAG, tool calling).
+url: https://docs.langchain4j.dev
+aliases:
+  - LangChain4j
+dependencies:
+  - type: maven
+    name: dev.langchain4j:langchain4j
+    example: dev.langchain4j:langchain4j
+  - type: maven
+    name: dev.langchain4j:langchain4j-core
+    example: dev.langchain4j:langchain4j-core

@@ -1,0 +1,22 @@
+tech: mailjet
+name: Mailjet
+description: Email delivery and marketing service with APIs for transactional and campaign email.
+url: https://www.mailjet.com
+dotenv:
+  - MAILJET_
+dependencies:
+  - type: npm
+    name: node-mailjet
+    example: node-mailjet
+  - type: cargo
+    name: mailjet-rs
+    example: mailjet-rs
+  - type: gem
+    name: mailjet
+    example: mailjet
+  - type: composer
+    name: mailjet/mailjet-apiv3-php
+    example: mailjet/mailjet-apiv3-php
+  - type: composer
+    name: mailjet/laravel-mailjet
+    example: mailjet/laravel-mailjet

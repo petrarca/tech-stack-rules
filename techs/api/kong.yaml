@@ -1,0 +1,10 @@
+tech: kong
+name: Kong
+description: Kong Gateway -- open-source API gateway built on NGINX for routing, authentication and rate limiting.
+url: https://konghq.com
+dependencies:
+  - type: docker
+    name: kong
+    example: kong
+files:
+  - kong.conf

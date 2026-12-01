@@ -1,0 +1,8 @@
+tech: nxcloud
+name: NX Cloud
+description: Hosted remote caching and distributed task execution service for Nx workspaces.
+url: https://nx.app
+dependencies:
+  - type: npm
+    name: nx-cloud
+    example: nx-cloud

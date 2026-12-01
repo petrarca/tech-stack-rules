@@ -1,0 +1,8 @@
+tech: pytorch
+name: Pytorch
+description: Open-source machine learning framework for Python with tensor computation and deep neural networks.
+url: https://pytorch.org
+dependencies:
+  - type: pypi
+    name: pytorch
+    example: pytorch

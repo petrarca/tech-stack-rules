@@ -1,0 +1,20 @@
+tech: gcp.logging
+name: Cloud Logging
+description: Google Cloud managed service for storing, searching and analyzing log data.
+url: https://cloud.google.com/logging
+dependencies:
+  - type: npm
+    name: "@google-cloud/logging"
+    example: "@google-cloud/logging"
+  - type: golang
+    name: cloud.google.com/go/logging
+    example: cloud.google.com/go/logging
+  - type: gem
+    name: google-cloud-logging
+    example: google-cloud-logging
+  - type: cargo
+    name: google-cloud-logging
+    example: google-cloud-logging
+  - type: composer
+    name: google/cloud-logging
+    example: google/cloud-logging

@@ -1,0 +1,8 @@
+tech: acucobol
+name: AcuCOBOL
+description: ACUCOBOL-GT -- COBOL compiler and runtime environment, now maintained by Micro Focus (OpenText).
+is_primary_tech: true
+dependencies:
+  - type: maven
+    name: com.microfocus.cobol:acucobol
+    example: com.microfocus.cobol:acucobol

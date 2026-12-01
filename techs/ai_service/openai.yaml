@@ -1,0 +1,34 @@
+tech: openai
+name: Openai
+description: OpenAI -- AI company providing GPT and other models through the OpenAI API and SDKs.
+url: https://openai.com
+dotenv:
+  - OPENAI_
+dependencies:
+  - type: npm
+    name: openai
+    example: openai
+  - type: npm
+    name: "@ai-sdk/openai"
+    example: "@ai-sdk/openai"
+  - type: composer
+    name: openai-php/client
+    example: openai-php/client
+  - type: composer
+    name: openai-php/laravel
+    example: openai-php/laravel
+  - type: npm
+    name: gpt3-tokenizer
+    example: gpt3-tokenizer
+  - type: npm
+    name: chatgpt
+    example: chatgpt
+  - type: npm
+    name: genkitx-openai
+    example: genkitx-openai
+  - type: pypi
+    name: langchain-openai
+    example: langchain-openai
+  - type: pypi
+    name: openai
+    example: openai

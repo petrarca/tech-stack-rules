@@ -1,0 +1,8 @@
+tech: uptimekuma
+name: Uptime Kuma
+description: Open-source self-hosted uptime monitoring tool with status pages and notifications.
+url: https://github.com/louislam/uptime-kuma
+dependencies:
+  - type: docker
+    name: louislam/uptime-kuma
+    example: louislam/uptime-kuma

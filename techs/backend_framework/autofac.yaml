@@ -1,0 +1,8 @@
+tech: autofac
+name: Autofac
+description: Autofac -- inversion of control (dependency injection) container for .NET.
+url: https://autofac.org
+dependencies:
+  - type: nuget
+    name: /^Autofac.*$/
+    example: Autofac

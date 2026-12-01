@@ -1,0 +1,10 @@
+tech: kustomize
+name: Kustomize
+description: Template-free customization of Kubernetes manifests via overlays.
+url: https://kustomize.io
+aliases:
+  - Kustomize
+dependencies:
+  - type: githubAction
+    name: imranismail/setup-kustomize
+    example: imranismail/setup-kustomize

@@ -1,0 +1,43 @@
+tech: wordpress
+name: Wordpress
+description: WordPress -- open-source PHP content management system and blogging platform on MySQL, with the Gutenberg block editor and a large plugin and theme ecosystem.
+url: https://wordpress.org
+dotenv:
+  - WP_
+dependencies:
+  - type: composer
+    name: wp-cli/wp-cli
+    example: wp-cli/wp-cli
+  - type: composer
+    name: roots/wordpress
+    example: roots/wordpress
+  - type: composer
+    name: johnpbloch/wordpress
+    example: johnpbloch/wordpress
+  - type: githubAction
+    name: 10up/action-wordpress-plugin-deploy
+    example: 10up/action-wordpress-plugin-deploy
+  - type: docker
+    name: wordpress
+    example: wordpress
+  - type: npm
+    name: gatsby-source-wordpress
+    example: gatsby-source-wordpress
+  - type: npm
+    name: "@wordpress/block-editor"
+    example: "@wordpress/block-editor"
+  - type: npm
+    name: "@wordpress/data"
+    example: "@wordpress/data"
+  - type: npm
+    name: "@wordpress/blocks"
+    example: "@wordpress/blocks"
+  - type: npm
+    name: "@wordpress/api-fetch"
+    example: "@wordpress/api-fetch"
+  - type: npm
+    name: "@wordpress/i18n"
+    example: "@wordpress/i18n"
+  - type: npm
+    name: "@wordpress/hooks"
+    example: "@wordpress/hooks"

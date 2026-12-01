@@ -1,0 +1,8 @@
+tech: infernojs
+name: Inferno
+description: Inferno -- React-like JavaScript library for building user interfaces with a virtual DOM.
+url: https://www.infernojs.org
+dependencies:
+  - type: npm
+    name: inferno
+    example: inferno

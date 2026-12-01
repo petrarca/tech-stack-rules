@@ -1,0 +1,6 @@
+tech: conan
+name: Conan
+description: Conan is an open-source package manager for C and C++.
+url: https://conan.io
+files:
+  - conanfile.py

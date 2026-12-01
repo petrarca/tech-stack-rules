@@ -1,0 +1,17 @@
+tech: sap_ase
+name: SAP ASE
+description: SAP Adaptive Server Enterprise (formerly Sybase ASE) -- a relational database management system.
+url: https://www.sap.com/products/data-cloud/sybase-ase.html
+dependencies:
+  - type: pypi
+    name: python-sybase
+    example: python-sybase
+  - type: nuget
+    name: AdoNetCore.AseClient
+    example: AdoNetCore.AseClient
+  - type: maven
+    name: net.sourceforge.jtds:jtds
+    example: net.sourceforge.jtds:jtds
+  - type: maven
+    name: com.sybase.jdbc4.jdbc:jconn4
+    example: com.sybase.jdbc4.jdbc:jconn4

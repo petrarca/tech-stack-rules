@@ -1,0 +1,20 @@
+tech: apache_thrift
+name: Apache Thrift
+description: Apache Thrift -- interface definition language and binary RPC framework for cross-language services.
+url: https://thrift.apache.org
+dependencies:
+  - type: docker
+    name: apache/thrift
+    example: apache/thrift
+  - type: npm
+    name: thrift
+    example: thrift
+  - type: golang
+    name: github.com/apache/thrift
+    example: github.com/apache/thrift
+  - type: cargo
+    name: thrift
+    example: thrift
+  - type: gem
+    name: thrift
+    example: thrift

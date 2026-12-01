@@ -1,0 +1,11 @@
+tech: google.docs
+name: Google Docs
+description: Google online word processor, integrated through the Google Docs API.
+url: https://workspace.google.com/products/docs/
+dependencies:
+  - type: npm
+    name: "@googleapis/docs"
+    example: "@googleapis/docs"
+  - type: gem
+    name: google-apis-docs_v1
+    example: google-apis-docs_v1

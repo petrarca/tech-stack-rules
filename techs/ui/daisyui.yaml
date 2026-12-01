@@ -1,0 +1,8 @@
+tech: daisyui
+name: daisyUI
+description: Component library plugin for Tailwind CSS that adds semantic component class names and themes.
+url: https://daisyui.com
+dependencies:
+  - type: npm
+    name: daisyui
+    example: daisyui

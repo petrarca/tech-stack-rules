@@ -1,0 +1,7 @@
+tech: jsx
+name: JSX
+description: JSX is an XML-like syntax extension to JavaScript and TypeScript used to describe React user interfaces.
+url: https://react.github.io/jsx/
+extensions:
+  - .jsx
+  - .tsx

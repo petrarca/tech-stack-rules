@@ -1,0 +1,28 @@
+tech: lago
+name: Lago
+description: Lago -- open-source metering and usage-based billing platform.
+url: https://www.getlago.com
+dotenv:
+  - LAGO_
+dependencies:
+  - type: npm
+    name: lago-javascript-client
+    example: lago-javascript-client
+  - type: golang
+    name: github.com/getlago/lago-go-client
+    example: github.com/getlago/lago-go-client
+  - type: gem
+    name: lago-ruby-client
+    example: lago-ruby-client
+  - type: pypi
+    name: lago-python-client
+    example: lago-python-client
+  - type: docker
+    name: getlago/front
+    example: getlago/front
+  - type: docker
+    name: getlago/api
+    example: getlago/api
+  - type: docker
+    name: getlago/lago-gotenberg
+    example: getlago/lago-gotenberg

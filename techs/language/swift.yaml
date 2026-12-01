@@ -1,0 +1,9 @@
+tech: swift
+name: Swift
+description: Swift is a compiled, general-purpose programming language by Apple for its platforms and beyond.
+url: https://www.swift.org
+is_primary_tech: true
+files:
+  - Package.swift
+extensions:
+  - .swift

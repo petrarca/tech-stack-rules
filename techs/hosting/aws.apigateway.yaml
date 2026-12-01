@@ -1,0 +1,20 @@
+tech: aws.apigateway
+name: AWS Api Gateway
+description: Amazon API Gateway, a managed AWS service for creating, publishing and securing REST, HTTP and WebSocket APIs.
+url: https://aws.amazon.com/api-gateway/
+dependencies:
+  - type: npm
+    name: "@aws-cdk/aws-apigateway"
+    example: "@aws-cdk/aws-apigateway"
+  - type: npm
+    name: "@aws-sdk/client-apigateway"
+    example: "@aws-sdk/client-apigateway"
+  - type: cargo
+    name: aws-sdk-apigateway
+    example: aws-sdk-apigateway
+  - type: gem
+    name: aws-sdk-apigateway
+    example: aws-sdk-apigateway
+  - type: golang
+    name: github.com/aws/aws-sdk-go-v2/service/apigateway
+    example: github.com/aws/aws-sdk-go-v2/service/apigateway

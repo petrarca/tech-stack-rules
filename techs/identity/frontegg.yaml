@@ -1,0 +1,11 @@
+tech: frontegg
+name: Frontegg
+description: Frontegg, a hosted user management and authentication platform (SaaS).
+url: https://frontegg.com
+dependencies:
+  - type: pypi
+    name: frontegg
+    example: frontegg
+  - type: terraform
+    name: registry.terraform.io/frontegg/frontegg
+    example: registry.terraform.io/frontegg/frontegg

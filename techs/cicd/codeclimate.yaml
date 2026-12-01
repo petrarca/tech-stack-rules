@@ -1,0 +1,13 @@
+tech: codeclimate
+name: Code Climate
+description: Code Climate -- hosted code quality and test coverage analysis service.
+url: https://codeclimate.com
+dependencies:
+  - type: githubAction
+    name: paambaati/codeclimate-action
+    example: paambaati/codeclimate-action
+  - type: githubAction
+    name: remarkablemark/setup-codeclimate
+    example: remarkablemark/setup-codeclimate
+files:
+  - .codeclimate.yml

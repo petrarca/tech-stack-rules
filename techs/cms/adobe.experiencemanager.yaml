@@ -1,0 +1,10 @@
+tech: adobe.experiencemanager
+name: Adobe Experience Manager
+description: Adobe Experience Manager (AEM), an enterprise content management system for websites and digital assets.
+url: https://business.adobe.com/products/experience-manager/adobe-experience-manager.html
+dotenv:
+  - AEM_
+dependencies:
+  - type: npm
+    name: aemsync
+    example: aemsync

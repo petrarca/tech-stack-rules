@@ -1,0 +1,14 @@
+tech: argocd
+name: Argo CD
+description: Declarative GitOps continuous delivery for Kubernetes.
+url: https://argoproj.github.io/cd/
+aliases:
+  - ArgoCD
+  - Argo CD
+dependencies:
+  - type: docker
+    name: quay.io/argoproj/argocd
+    example: quay.io/argoproj/argocd
+  - type: githubAction
+    name: clowdhaus/argo-cd-action
+    example: clowdhaus/argo-cd-action

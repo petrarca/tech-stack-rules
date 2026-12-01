@@ -1,0 +1,8 @@
+tech: cloudflare.r2
+name: Cloudflare R2
+description: Cloudflare R2, an S3-compatible object storage service from Cloudflare.
+url: https://www.cloudflare.com/products/r2/
+dependencies:
+  - type: npm
+    name: node-cloudflare-r2
+    example: node-cloudflare-r2

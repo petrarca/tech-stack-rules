@@ -1,0 +1,8 @@
+tech: knex
+name: Knex
+description: Knex.js -- SQL query builder for Node.js supporting several relational databases.
+url: https://knexjs.org
+dependencies:
+  - type: npm
+    name: knex
+    example: knex

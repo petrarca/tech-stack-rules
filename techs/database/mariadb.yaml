@@ -1,0 +1,11 @@
+tech: mariadb
+name: MariaDB
+description: Open-source relational database management system forked from MySQL.
+url: https://mariadb.org
+dependencies:
+  - type: npm
+    name: mariadb
+    example: mariadb
+  - type: gem
+    name: tencentcloud-sdk-mariadb
+    example: tencentcloud-sdk-mariadb

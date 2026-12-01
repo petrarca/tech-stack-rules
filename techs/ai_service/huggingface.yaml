@@ -1,0 +1,13 @@
+tech: huggingface
+name: Hugging Face
+description: Hugging Face -- platform and hub for machine learning models and datasets, with Python libraries and inference APIs.
+url: https://huggingface.co
+dotenv:
+  - HUGGINGFACE_
+dependencies:
+  - type: pypi
+    name: langchain-huggingface
+    example: langchain-huggingface
+  - type: pypi
+    name: huggingface-hub
+    example: huggingface-hub

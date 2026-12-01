@@ -1,0 +1,11 @@
+tech: dioxus
+name: Dioxus
+description: Rust UI framework for building desktop, web and mobile applications with a React-like component model.
+url: https://dioxuslabs.com
+dependencies:
+  - type: cargo
+    name: dioxus
+    example: dioxus
+  - type: cargo
+    name: dioxus-cli
+    example: dioxus-cli

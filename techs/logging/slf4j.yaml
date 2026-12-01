@@ -1,0 +1,8 @@
+tech: slf4j
+name: SLF4J
+description: SLF4J (Simple Logging Facade for Java) is a logging API abstraction over Java logging frameworks.
+url: https://www.slf4j.org
+dependencies:
+  - type: maven
+    name: /^org\.slf4j:.*$/
+    example: org.slf4j:slf4j-api

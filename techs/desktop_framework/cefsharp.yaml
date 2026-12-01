@@ -1,0 +1,13 @@
+tech: cefsharp
+name: CefSharp
+description: .NET wrapper around the Chromium Embedded Framework for embedding a browser in WinForms and WPF applications.
+url: https://github.com/cefsharp/CefSharp
+aliases:
+  - CEF
+dependencies:
+  - type: nuget
+    name: CefSharp.WinForms
+  - type: nuget
+    name: CefSharp.Wpf
+  - type: nuget
+    name: CefSharp.OffScreen

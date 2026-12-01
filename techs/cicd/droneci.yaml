@@ -1,0 +1,10 @@
+tech: droneci
+name: DroneCI
+description: Drone -- container-native continuous integration platform, configured through .drone.yml.
+url: https://www.drone.io
+dependencies:
+  - type: docker
+    name: drone/drone
+    example: drone/drone
+files:
+  - .drone.yml

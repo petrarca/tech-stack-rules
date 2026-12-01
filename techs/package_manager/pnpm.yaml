@@ -1,0 +1,6 @@
+tech: pnpm
+name: pnpm
+description: pnpm is a disk-efficient package manager for Node.js using a content-addressable store.
+url: https://pnpm.io
+files:
+  - pnpm-lock.yaml

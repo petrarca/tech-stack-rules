@@ -1,0 +1,124 @@
+# Built-in identity table (docs/design/binary-components.md): what a binary
+# that matches is, where its own text is wrong or silent. Each CPE is checked
+# against the NVD's CPE dictionary; an entry without a verified CPE has none.
+# The configuration's dependencies.binaries.identities come before these.
+
+- id: openssl-toolkit
+  match: {product: "The OpenSSL Toolkit"}
+  name: openssl
+  cpe: "cpe:2.3:a:openssl:openssl:{version}:*:*:*:*:*:*:*"
+  url: https://www.openssl.org
+
+# The openssl program has no version resource; it states its version in its
+# bytes, on Windows, Linux and macOS alike.
+- id: openssl-exe
+  match: {file: "{openssl.exe,openssl}", content: 'OpenSSL (\d+\.\d+\.\d+[a-z]*) '}
+  name: openssl
+  cpe: "cpe:2.3:a:openssl:openssl:{version}:*:*:*:*:*:*:*"
+  url: https://www.openssl.org
+
+- id: firebird
+  match: {product: "Firebird SQL Server"}
+  name: firebird
+  version: '^(\d+\.\d+\.\d+)'
+  cpe: "cpe:2.3:a:firebirdsql:firebird:{version}:*:*:*:*:*:*:*"
+  url: https://firebirdsql.org
+
+- id: icu
+  match: {product: "International Components for Unicode"}
+  name: icu
+  version: '^(\d+\.\d+)'
+  # The NVD lists ICU per platform; these are the C/C++ libraries.
+  cpe: 'cpe:2.3:a:icu-project:international_components_for_unicode:{version}:*:*:*:*:c\/c\+\+:*:*'
+  url: https://icu.unicode.org
+
+- id: imagemagick-exe
+  match: {file: "{convert,magick,identify,mogrify,composite}.exe", content: 'ImageMagick (\d+\.\d+\.\d+-\d+)'}
+  name: imagemagick
+  cpe: "cpe:2.3:a:imagemagick:imagemagick:{version}:*:*:*:*:*:*:*"
+  url: https://imagemagick.org
+
+- id: wkhtmltopdf
+  match: {product: "wkhtmltopdf"}
+  name: wkhtmltopdf
+  version: '^(\d+\.\d+\.\d+)'
+  cpe: "cpe:2.3:a:wkhtmltopdf:wkhtmltopdf:{version}:*:*:*:*:*:*:*"
+  url: https://wkhtmltopdf.org
+
+# The version resources of the projects' own Windows builds.
+- id: sqlite
+  match: {product: "SQLite"}
+  name: sqlite
+  version: '^(\d+\.\d+\.\d+)'
+  cpe: "cpe:2.3:a:sqlite:sqlite:{version}:*:*:*:*:*:*:*"
+  url: https://sqlite.org
+
+- id: zlib
+  match: {product: "zlib"}
+  name: zlib
+  version: '^(\d+\.\d+\.\d+(?:\.\d+)?)'
+  cpe: "cpe:2.3:a:zlib:zlib:{version}:*:*:*:*:*:*:*"
+  url: https://zlib.net
+
+# The library and the program are listed apart: their CPEs differ.
+- id: libcurl
+  match: {product: "The curl library"}
+  name: libcurl
+  version: '^(\d+\.\d+\.\d+)'
+  cpe: "cpe:2.3:a:haxx:libcurl:{version}:*:*:*:*:*:*:*"
+  url: https://curl.se
+
+- id: ghostscript
+  match: {product: "*Ghostscript"}
+  name: ghostscript
+  version: '^(\d+\.\d+(?:\.\d+)?)'
+  cpe: "cpe:2.3:a:artifex:ghostscript:{version}:*:*:*:*:*:*:*"
+  url: https://ghostscript.com
+
+# Linux and macOS builds carry no version resource; each pattern is the
+# version string the project compiles in, checked on Alpine, Debian, Fedora
+# and Homebrew builds. OpenSSL 3's libssl states no version: only libcrypto
+# does, and libssl stays unidentified.
+- id: openssl-libcrypto
+  match: {file: "{libcrypto.so*,libcrypto*.dylib}", content: 'OpenSSL (\d+\.\d+\.\d+[a-z]*) \d{1,2} \w{3} \d{4}'}
+  name: openssl
+  cpe: "cpe:2.3:a:openssl:openssl:{version}:*:*:*:*:*:*:*"
+  url: https://www.openssl.org
+
+# zlib-ng's compatible build states "1.3.1.zlib-ng" and is not zlib: the
+# pattern needs the space after the version.
+- id: zlib-libz
+  match: {file: "{libz.so*,libz.*dylib,libz.dylib}", content: 'deflate (\d+\.\d+(?:\.\d+)*) Copyright'}
+  name: zlib
+  cpe: "cpe:2.3:a:zlib:zlib:{version}:*:*:*:*:*:*:*"
+  url: https://zlib.net
+
+- id: libcurl-lib
+  match: {file: "{libcurl.so*,libcurl*.dylib}", content: 'libcurl/(\d+\.\d+\.\d+)'}
+  name: libcurl
+  cpe: "cpe:2.3:a:haxx:libcurl:{version}:*:*:*:*:*:*:*"
+  url: https://curl.se
+
+- id: curl-exe
+  match: {file: "curl", content: '\bcurl/(\d+\.\d+\.\d+)'}
+  name: curl
+  cpe: "cpe:2.3:a:haxx:curl:{version}:*:*:*:*:*:*:*"
+  url: https://curl.se
+
+- id: postgresql-server
+  match: {file: "postgres", content: '\x00PostgreSQL (\d+\.\d+(?:\.\d+)?)'}
+  name: postgresql
+  cpe: "cpe:2.3:a:postgresql:postgresql:{version}:*:*:*:*:*:*:*"
+  url: https://www.postgresql.org
+
+- id: nginx
+  match: {file: "nginx", content: 'nginx version: nginx/(\d+\.\d+\.\d+)'}
+  name: nginx
+  cpe: "cpe:2.3:a:f5:nginx:{version}:*:*:*:*:*:*:*"
+  url: https://nginx.org
+
+- id: nodejs
+  match: {file: "node", content: 'node\.js/v(\d+\.\d+\.\d+)'}
+  name: node.js
+  cpe: "cpe:2.3:a:nodejs:node.js:{version}:*:*:*:*:*:*:*"
+  url: https://nodejs.org

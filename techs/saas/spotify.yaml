@@ -1,0 +1,10 @@
+tech: spotify
+name: Spotify
+description: Spotify Web API -- REST API for accessing Spotify music catalog, playlists and user data.
+url: https://developer.spotify.com
+dotenv:
+  - SPOTIFY_
+dependencies:
+  - type: npm
+    name: spotify-web-api-node
+    example: spotify-web-api-node

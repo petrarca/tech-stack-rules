@@ -1,0 +1,10 @@
+tech: storybook
+name: Storybook
+description: Frontend workshop tool for developing, documenting and testing UI components in isolation.
+url: https://storybook.js.org
+dependencies:
+  - type: npm
+    name: storybook
+    example: storybook
+files:
+  - .storybook

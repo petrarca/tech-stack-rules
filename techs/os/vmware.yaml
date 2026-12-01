@@ -1,0 +1,13 @@
+tech: os_vmware
+name: VMware
+description: VMware virtualization platform (vSphere, ESXi) and its management APIs.
+url: https://www.vmware.com
+dotenv:
+  - VMWARE
+dependencies:
+  - type: pypi
+    name: pyvmomi
+    example: pyvmomi
+  - type: maven
+    name: com.vmware:vim25
+    example: com.vmware:vim25

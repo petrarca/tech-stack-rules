@@ -1,0 +1,20 @@
+tech: kentico
+name: Kentico
+description: Kentico, a digital experience platform and content management system, including the Kontent headless CMS.
+url: https://www.kentico.com
+dependencies:
+  - type: npm
+    name: "@kentico/xperience-admin-components"
+    example: "@kentico/xperience-admin-components"
+  - type: npm
+    name: kentico-kontent-nuxt-module
+    example: kentico-kontent-nuxt-module
+  - type: npm
+    name: "@kentico/gatsby-source-kontent"
+    example: "@kentico/gatsby-source-kontent"
+  - type: npm
+    name: "@sonarsource/marketing-gatsby-transformer-kontent-graphql"
+    example: "@sonarsource/marketing-gatsby-transformer-kontent-graphql"
+  - type: gem
+    name: delivery-sdk-ruby
+    example: delivery-sdk-ruby

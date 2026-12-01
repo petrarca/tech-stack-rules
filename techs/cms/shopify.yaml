@@ -1,0 +1,29 @@
+tech: shopify
+name: Shopify
+description: Hosted e-commerce platform (SaaS) with APIs, CLI and SDKs for building stores, themes and apps.
+url: https://www.shopify.com
+dependencies:
+  - type: npm
+    name: "@shopify/shopify-api"
+    example: "@shopify/shopify-api"
+  - type: npm
+    name: "@shopify/cli"
+    example: "@shopify/cli"
+  - type: npm
+    name: shopify-api-node
+    example: shopify-api-node
+  - type: composer
+    name: shopify/shopify-api
+    example: shopify/shopify-api
+  - type: composer
+    name: phpclassic/php-shopify
+    example: phpclassic/php-shopify
+  - type: gem
+    name: shopify_api
+    example: shopify_api
+  - type: gem
+    name: shopify_app
+    example: shopify_app
+  - type: gem
+    name: shopify-cli
+    example: shopify-cli

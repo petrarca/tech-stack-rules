@@ -1,0 +1,8 @@
+tech: drizzleorm
+name: Drizzle ORM
+description: Drizzle ORM -- TypeScript ORM and SQL query builder for relational databases.
+url: https://orm.drizzle.team
+dependencies:
+  - type: npm
+    name: drizzle-orm
+    example: drizzle-orm

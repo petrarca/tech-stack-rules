@@ -1,0 +1,8 @@
+tech: zod
+name: Zod
+description: Zod, a TypeScript-first schema declaration and validation library.
+url: https://zod.dev
+dependencies:
+  - type: npm
+    name: zod
+    example: zod

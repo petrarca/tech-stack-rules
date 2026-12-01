@@ -1,0 +1,11 @@
+tech: log4j
+name: Log4j
+description: Apache Log4j is a logging library for Java applications.
+url: https://logging.apache.org/log4j/
+dependencies:
+  - type: maven
+    name: /^org\.apache\.logging\.log4j:.*/
+    example: org.apache.logging.log4j:log4j-api
+  - type: maven
+    name: log4j:log4j
+    example: log4j:log4j

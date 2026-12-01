@@ -1,0 +1,14 @@
+tech: aws.transcribe
+name: AWS Transcribe
+description: Amazon Transcribe -- AWS automatic speech recognition service for batch and streaming transcription.
+url: https://aws.amazon.com/transcribe/
+dependencies:
+  - type: npm
+    name: "@aws-sdk/middleware-sdk-transcribe-streaming"
+    example: "@aws-sdk/middleware-sdk-transcribe-streaming"
+  - type: npm
+    name: "@aws-sdk/client-transcribe-streaming"
+    example: "@aws-sdk/client-transcribe-streaming"
+  - type: npm
+    name: "@aws-sdk/client-transcribe"
+    example: "@aws-sdk/client-transcribe"

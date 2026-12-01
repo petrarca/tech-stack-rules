@@ -1,0 +1,25 @@
+tech: haskell
+name: Haskell
+description: Haskell is a statically typed, purely functional programming language with lazy evaluation.
+url: https://www.haskell.org
+content:
+  # Haskell module declarations
+  - type: regex
+    pattern: ^module\s+[A-Z][A-Za-z0-9_']*(\s*\([^)]*\))?\s+where
+    extensions: [.hs]
+  # Haskell type signatures with ::
+  - type: regex
+    pattern: \w+\s*::\s*[^=]+=>\s*[^=]+->\s*[^=]+
+    extensions: [.hs]
+  # Haskell function signatures and guards
+  - type: regex
+    pattern: \w+\s+\w+\s*\|\s*\w+
+    extensions: [.hs]
+  # Haskell do-notation
+  - type: regex
+    pattern: \bdo\s+.*<-
+    extensions: [.hs]
+  # Haskell distinctive operators
+  - type: regex
+    pattern: =>|<-|::|\(\s*\w+\s*\:\s*\w+\s*\)
+    extensions: [.hs]

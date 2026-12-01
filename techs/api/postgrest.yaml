@@ -1,0 +1,8 @@
+tech: postgrest
+name: Postgrest
+description: PostgREST -- standalone web server that serves a RESTful API directly from a PostgreSQL database.
+url: https://postgrest.org
+dependencies:
+  - type: docker
+    name: postgrest/postgrest
+    example: postgrest/postgrest

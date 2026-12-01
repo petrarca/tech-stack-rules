@@ -1,0 +1,14 @@
+tech: typescript
+name: Typescript
+description: TypeScript is a statically typed superset of JavaScript by Microsoft that compiles to JavaScript.
+url: https://www.typescriptlang.org
+dependencies:
+  - type: npm
+    name: typescript
+    example: typescript
+extensions:
+  - .ts
+  - .tsx
+files:
+  - tsconfig.json
+is_primary_tech: true

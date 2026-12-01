@@ -1,0 +1,8 @@
+tech: assertj
+name: AssertJ
+description: Java library of fluent assertions for tests.
+url: https://assertj.github.io/doc/
+dependencies:
+  - type: maven
+    name: org.assertj:assertj-core
+    example: org.assertj:assertj-core

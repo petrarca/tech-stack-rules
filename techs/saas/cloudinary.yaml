@@ -1,0 +1,22 @@
+tech: cloudinary
+name: Cloudinary
+description: Cloudinary -- cloud service for image and video storage, transformation and delivery.
+url: https://cloudinary.com
+dotenv:
+  - CLOUDINARY_
+dependencies:
+  - type: npm
+    name: cloudinary
+    example: cloudinary
+  - type: pypi
+    name: cloudinary
+    example: cloudinary
+  - type: composer
+    name: cloudinary/cloudinary_php
+    example: cloudinary/cloudinary_php
+  - type: gem
+    name: cloudinary
+    example: cloudinary
+  - type: golang
+    name: github.com/cloudinary/cloudinary-go/v2
+    example: github.com/cloudinary/cloudinary-go/v2

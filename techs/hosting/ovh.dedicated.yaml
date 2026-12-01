@@ -1,0 +1,14 @@
+tech: ovh.dedicated
+name: OVH Dedicated Server
+description: OVHcloud dedicated (bare-metal) servers hosting offering.
+url: https://www.ovhcloud.com/en/bare-metal/
+dependencies:
+  - type: terraform.resource
+    name: ovh_dedicated_server_install_task
+    example: ovh_dedicated_server_install_task
+  - type: terraform.resource
+    name: ovh_me_installation_template
+    example: ovh_me_installation_template
+  - type: terraform.resource
+    name: ovh_dedicated_server_update
+    example: ovh_dedicated_server_update

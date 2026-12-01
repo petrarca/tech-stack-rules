@@ -1,0 +1,8 @@
+tech: ragas
+name: RAGAS
+description: Python library for evaluating retrieval-augmented generation (RAG) pipelines and other LLM applications.
+url: https://github.com/explodinggradients/ragas
+dependencies:
+  - type: pypi
+    name: ragas
+    example: ragas

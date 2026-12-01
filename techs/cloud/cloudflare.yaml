@@ -1,0 +1,22 @@
+tech: cloudflare
+name: Cloudflare
+description: Content delivery network, DNS, security and edge computing platform (Workers, R2, Pages).
+url: https://www.cloudflare.com
+dotenv:
+  - CLOUDFLARE_
+dependencies:
+  - type: npm
+    name: "@pulumi/cloudflare"
+    example: "@pulumi/cloudflare"
+  - type: terraform
+    name: registry.terraform.io/cloudflare/cloudflare
+    example: registry.terraform.io/cloudflare/cloudflare
+  - type: cargo
+    name: cloudflare
+    example: cloudflare
+  - type: gem
+    name: cloudflare-rails
+    example: cloudflare-rails
+  - type: composer
+    name: cloudflare/sdk
+    example: cloudflare/sdk

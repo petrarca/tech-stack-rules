@@ -1,0 +1,6 @@
+tech: cloudbees
+name: CloudBees
+description: CloudBees -- software delivery platform vendor providing CI/CD products built around Jenkins.
+url: https://www.cloudbees.com
+dotenv:
+  - CLOUDBEES_

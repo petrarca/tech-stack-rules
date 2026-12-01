@@ -1,0 +1,6 @@
+tech: tinybird
+name: Tinybird
+description: Hosted real-time analytics data platform built on ClickHouse that publishes SQL queries as API endpoints.
+url: https://www.tinybird.co
+dotenv:
+  - TINYBIRD

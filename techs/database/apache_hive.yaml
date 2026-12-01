@@ -1,0 +1,8 @@
+tech: apache_hive
+name: Apache Hive
+description: Data warehouse system on Hadoop that provides SQL-like querying (HiveQL) over large distributed datasets.
+url: https://hive.apache.org
+dependencies:
+  - type: docker
+    name: apache/hive
+    example: apache/hive

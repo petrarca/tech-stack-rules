@@ -1,0 +1,26 @@
+tech: gitlab
+name: Gitlab
+description: GitLab, a DevOps platform for Git repository hosting, CI/CD and project management, available hosted or self-managed.
+url: https://about.gitlab.com
+dependencies:
+  - type: terraform
+    name: registry.terraform.io/gitlabhq/gitlab
+    example: registry.terraform.io/gitlabhq/gitlab
+  - type: cargo
+    name: gitlab
+    example: gitlab
+  - type: gem
+    name: gitlab
+    example: gitlab
+  - type: composer
+    name: m4tthumphrey/php-gitlab-api
+    example: m4tthumphrey/php-gitlab-api
+  - type: npm
+    name: "@pulumi/gitlab"
+    example: "@pulumi/gitlab"
+  - type: terraform.resource
+    name: airbyte_source_gitlab
+    example: airbyte_source_gitlab
+  - type: pypi
+    name: python-gitlab
+    example: python-gitlab

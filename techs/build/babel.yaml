@@ -1,0 +1,8 @@
+tech: babel
+name: Babel
+description: JavaScript compiler that transforms newer ECMAScript and JSX syntax into backward-compatible JavaScript.
+url: https://babeljs.io
+dependencies:
+  - type: npm
+    name: "@babel/core"
+    example: "@babel/core"

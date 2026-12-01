@@ -1,0 +1,28 @@
+tech: soap
+name: SOAP
+description: SOAP -- XML-based messaging protocol for web services, typically described with WSDL.
+url: https://www.w3.org/TR/soap/
+extensions:
+  - .wsdl
+dependencies:
+  - type: nuget
+    name: "System.ServiceModel"
+    example: "System.ServiceModel"
+  - type: nuget
+    name: "SoapCore"
+    example: "SoapCore"
+  - type: maven
+    name: "org.springframework.boot:spring-boot-starter-web-services"
+    example: "org.springframework.boot:spring-boot-starter-web-services"
+  - type: pypi
+    name: "zeep"
+    example: "zeep"
+  - type: pypi
+    name: "suds"
+    example: "suds"
+  - type: npm
+    name: "soap"
+    example: "soap"
+  - type: npm
+    name: "strong-soap"
+    example: "strong-soap"

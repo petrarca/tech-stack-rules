@@ -1,0 +1,10 @@
+tech: nxjs
+name: NX
+description: Build system and monorepo tool for JavaScript and TypeScript workspaces, with task caching and project graph analysis.
+url: https://nx.dev
+dependencies:
+  - type: npm
+    name: nx
+    example: nx
+files:
+  - nx.json

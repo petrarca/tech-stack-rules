@@ -1,0 +1,17 @@
+tech: alibabacloud
+name: Alibaba Cloud
+description: Public cloud platform of Alibaba Group offering compute, storage, database and networking services.
+url: https://www.alibabacloud.com
+dependencies:
+  - type: terraform
+    name: registry.terraform.io/aliyun/alicloud
+    example: registry.terraform.io/aliyun/alicloud
+  - type: composer
+    name: alibabacloud/sdk
+    example: alibabacloud/sdk
+  - type: composer
+    name: alibabacloud/client
+    example: alibabacloud/client
+  - type: githubAction
+    name: aliyun/acr-login
+    example: aliyun/acr-login

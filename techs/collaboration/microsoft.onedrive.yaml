@@ -1,0 +1,17 @@
+tech: microsoft.onedrive
+name: OneDrive
+description: Microsoft cloud file storage and sharing service, integrated through the Microsoft Graph API and SDKs.
+url: https://www.microsoft.com/en-us/microsoft-365/onedrive/online-cloud-storage
+dependencies:
+  - type: cargo
+    name: onedrive-api
+    example: onedrive-api
+  - type: composer
+    name: krizalys/onedrive-php-sdk
+    example: krizalys/onedrive-php-sdk
+  - type: npm
+    name: "@uppy/onedrive"
+    example: "@uppy/onedrive"
+  - type: terraform.resource
+    name: airbyte_source_microsoft_onedrive
+    example: airbyte_source_microsoft_onedrive

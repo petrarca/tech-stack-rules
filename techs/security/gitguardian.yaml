@@ -1,0 +1,14 @@
+tech: gitguardian
+name: GitGuardian
+description: GitGuardian, a secrets detection service with the ggshield CLI for scanning code repositories.
+url: https://www.gitguardian.com
+dependencies:
+  - type: githubAction
+    name: GitGuardian/ggshield-action
+    example: GitGuardian/ggshield-action
+  - type: golang
+    name: github.com/Gaardsholt/go-gitguardian
+    example: github.com/Gaardsholt/go-gitguardian
+  - type: docker
+    name: gitguardian/ggshield
+    example: gitguardian/ggshield

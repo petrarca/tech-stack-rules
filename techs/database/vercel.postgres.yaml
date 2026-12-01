@@ -1,0 +1,8 @@
+tech: vercel.postgres
+name: Vercel Postgres
+description: Vercel's serverless PostgreSQL database service (now provided via Neon).
+url: https://vercel.com/docs/postgres
+dependencies:
+  - type: npm
+    name: "@vercel/postgres"
+    example: "@vercel/postgres"

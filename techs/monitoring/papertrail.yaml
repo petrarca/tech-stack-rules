@@ -1,0 +1,22 @@
+tech: papertrail
+name: Papertrail
+description: Hosted log management service for aggregating, searching and tailing application and system logs.
+url: https://www.papertrail.com
+dotenv:
+  - PAPERTRAIL_
+dependencies:
+  - type: npm
+    name: winston-papertrail
+    example: winston-papertrail
+  - type: npm
+    name: pino-papertrail
+    example: pino-papertrail
+  - type: composer
+    name: stephanecoinon/papertrail
+    example: stephanecoinon/papertrail
+  - type: gem
+    name: papertrail
+    example: papertrail
+  - type: golang
+    name: github.com/papertrail/go-tail/follower
+    example: github.com/papertrail/go-tail/follower

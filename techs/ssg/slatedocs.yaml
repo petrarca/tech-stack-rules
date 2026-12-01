@@ -1,0 +1,8 @@
+tech: slatedocs
+name: Slate
+description: Slate -- static site generator for three-column API documentation written in Markdown.
+url: https://github.com/slatedocs/slate
+dependencies:
+  - type: docker
+    name: slatedocs/slate
+    example: slatedocs/slate

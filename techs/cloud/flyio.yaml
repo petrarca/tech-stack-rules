@@ -1,0 +1,13 @@
+tech: flyio
+name: Flyio
+description: Fly.io -- platform that runs applications in lightweight VMs close to users across global regions.
+url: https://fly.io
+dependencies:
+  - type: terraform
+    name: registry.terraform.io/fly-apps/fly
+    example: registry.terraform.io/fly-apps/fly
+  - type: githubAction
+    name: superfly/flyctl-actions/setup-flyctl
+    example: superfly/flyctl-actions/setup-flyctl
+files:
+  - fly.toml

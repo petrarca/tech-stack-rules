@@ -1,0 +1,11 @@
+tech: koa
+name: Koa
+description: Koa -- middleware-based web framework for Node.js from the Express team.
+url: https://koajs.com
+dependencies:
+  - type: npm
+    name: koa
+    example: koa
+  - type: npm
+    name: "@opentelemetry/instrumentation-koa"
+    example: "@opentelemetry/instrumentation-koa"

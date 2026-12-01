@@ -1,0 +1,8 @@
+tech: twigphp
+name: Twig
+description: Twig is a template engine for PHP.
+url: https://twig.symfony.com
+dependencies:
+  - type: composer
+    name: twig/twig
+    example: twig/twig

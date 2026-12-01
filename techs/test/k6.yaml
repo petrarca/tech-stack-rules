@@ -1,0 +1,14 @@
+tech: k6
+name: Grafana K6
+description: Grafana k6 -- open-source load testing tool with tests written in JavaScript, extendable with xk6.
+url: https://k6.io
+dependencies:
+  - type: npm
+    name: k6
+    example: k6
+  - type: golang
+    name: go.k6.io/xk6/cmd/xk6ver
+    example: go.k6.io/xk6/cmd/xk6ver
+  - type: docker
+    name: grafana/k6
+    example: grafana/k6

@@ -1,0 +1,11 @@
+tech: aspnet
+name: ASP.NET
+description: ASP.NET -- Microsoft web application framework for .NET, including Web Forms pages, handlers and services.
+url: https://dotnet.microsoft.com/apps/aspnet
+extensions:
+  - .asax
+  - .ascx
+  - .ashx
+  - .asmx
+  - .aspx
+  - .axd

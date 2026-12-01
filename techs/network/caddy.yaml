@@ -1,0 +1,4 @@
+tech: caddy
+name: Caddy
+description: Open-source web server and reverse proxy written in Go with automatic HTTPS.
+url: https://caddyserver.com

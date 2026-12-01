@@ -1,0 +1,10 @@
+tech: tailwind
+name: Tailwind
+description: Tailwind CSS -- utility-first CSS framework configured via tailwind.config files.
+url: https://tailwindcss.com
+dependencies:
+  - type: npm
+    name: tailwindcss
+    example: tailwindcss
+files:
+  - tailwind.config.js

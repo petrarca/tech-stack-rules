@@ -1,0 +1,7 @@
+tech: objectivec
+name: Objective-C
+description: Objective-C is an object-oriented superset of C used for Apple macOS and iOS development.
+extensions:
+  - .m
+  - .mm
+  - .h

@@ -1,0 +1,8 @@
+tech: baseui
+name: Base UI
+description: Base UI -- library of unstyled, accessible React components from the creators of Radix and Material UI.
+url: https://base-ui.com
+dependencies:
+  - type: npm
+    name: "@base-ui-components/react"
+    example: "@base-ui-components/react"

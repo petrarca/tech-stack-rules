@@ -1,0 +1,14 @@
+tech: bigcommerce
+name: BigCommerce
+description: Hosted e-commerce platform (SaaS) with APIs and SDKs for building online stores.
+url: https://www.bigcommerce.com
+dependencies:
+  - type: composer
+    name: bigcommerce/api
+    example: bigcommerce/api
+  - type: npm
+    name: "@bigcommerce/checkout-sdk"
+    example: "@bigcommerce/checkout-sdk"
+  - type: terraform.resource
+    name: airbyte_source_bigcommerce
+    example: airbyte_source_bigcommerce

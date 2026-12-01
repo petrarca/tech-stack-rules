@@ -1,0 +1,8 @@
+tech: preactjs
+name: Preact
+description: Small JavaScript library with a React-compatible API for building user interfaces with a virtual DOM.
+url: https://preactjs.com
+dependencies:
+  - type: npm
+    name: preact
+    example: preact

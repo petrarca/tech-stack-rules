@@ -1,0 +1,8 @@
+tech: rest-assured
+name: Rest Assured
+description: Java library for testing and validating REST APIs with a fluent DSL.
+url: https://rest-assured.io
+dependencies:
+  - type: maven
+    name: /^io\.rest-assured:rest-assured.*/
+    example: io.rest-assured:rest-assured

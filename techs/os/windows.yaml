@@ -1,0 +1,22 @@
+tech: os_windows
+name: Windows
+description: Microsoft's desktop operating system and its application platform.
+url: https://www.microsoft.com/windows
+dotenv:
+  - WINDOWS
+  - WIN32
+  - WIN64
+files:
+  - ".sln"
+  - ".vcxproj"
+  - ".csproj"
+dependencies:
+  - type: nuget
+    name: Microsoft.Windows.Compatibility
+    example: Microsoft.Windows.Compatibility
+  - type: nuget
+    name: System.Windows.Forms
+    example: System.Windows.Forms
+  - type: pypi
+    name: pywin32
+    example: pywin32

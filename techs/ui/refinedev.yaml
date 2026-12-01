@@ -1,0 +1,14 @@
+tech: refinedev
+name: Refine
+description: Refine -- open-source React framework for building CRUD-heavy applications such as admin panels and dashboards.
+url: https://refine.dev
+dependencies:
+  - type: npm
+    name: "@refinedev/core"
+    example: "@refinedev/core"
+  - type: npm
+    name: "@refinedev/antd"
+    example: "@refinedev/antd"
+  - type: npm
+    name: "@refinedev/cli"
+    example: "@refinedev/cli"

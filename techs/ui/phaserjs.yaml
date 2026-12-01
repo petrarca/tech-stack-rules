@@ -1,0 +1,8 @@
+tech: phaserjs
+name: Phaser
+description: Open-source HTML5 game framework for 2D games rendered with Canvas and WebGL.
+url: https://phaser.io
+dependencies:
+  - type: npm
+    name: phaser
+    example: phaser

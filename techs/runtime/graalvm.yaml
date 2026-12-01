@@ -1,0 +1,13 @@
+tech: graalvm
+name: GraalVM
+description: High-performance JDK with ahead-of-time native-image compilation.
+url: https://www.graalvm.org
+aliases:
+  - GraalVM
+dependencies:
+  - type: docker
+    name: ghcr.io/graalvm/graalvm-community
+    example: ghcr.io/graalvm/graalvm-community
+  - type: docker
+    name: ghcr.io/graalvm/native-image-community
+    example: ghcr.io/graalvm/native-image-community

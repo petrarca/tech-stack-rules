@@ -1,0 +1,20 @@
+tech: aws.bedrock
+name: AWS Bedrock
+description: Amazon Bedrock -- managed AWS service for accessing and building on foundation models through a single API.
+url: https://aws.amazon.com/bedrock/
+dependencies:
+  - type: npm
+    name: "@aws-sdk/client-bedrock"
+    example: "@aws-sdk/client-bedrock"
+  - type: npm
+    name: "@aws-sdk/client-bedrock-runtime"
+    example: "@aws-sdk/client-bedrock-runtime"
+  - type: npm
+    name: "@aws-sdk/client-bedrock-agent-runtime"
+    example: "@aws-sdk/client-bedrock-agent-runtime"
+  - type: npm
+    name: "@ai-sdk/amazon-bedrock"
+    example: "@ai-sdk/amazon-bedrock"
+  - type: npm
+    name: "@anthropic-ai/bedrock-sdk"
+    example: "@anthropic-ai/bedrock-sdk"

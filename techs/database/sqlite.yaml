@@ -1,0 +1,34 @@
+tech: sqlite
+name: SQLite
+description: Embedded, serverless SQL database engine stored in a single file, implemented as a C library.
+url: https://www.sqlite.org
+dependencies:
+  - type: npm
+    name: sqlite
+    example: sqlite
+  - type: npm
+    name: better-sqlite3
+    example: better-sqlite3
+  - type: npm
+    name: sqlite3
+    example: sqlite3
+  - type: cargo
+    name: sqlite
+    example: sqlite
+  - type: cargo
+    name: rusqlite
+    example: rusqlite
+  - type: cargo
+    name: libsqlite3-sys
+    example: libsqlite3-sys
+  - type: cargo
+    name: rusqlite
+    example: rusqlite
+  - type: gem
+    name: sqlite3
+    example: sqlite3
+  # a delivered binary (dependencies.binaries)
+  - type: generic
+    name: sqlite
+files:
+  - schema.sqlite

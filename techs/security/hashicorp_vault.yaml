@@ -1,0 +1,29 @@
+tech: hashicorp_vault
+name: Vault
+description: HashiCorp Vault, a tool for secrets management, encryption as a service and identity-based access.
+url: https://www.vaultproject.io
+aliases:
+  - Vault
+  - HashiCorp Vault
+dependencies:
+  - type: npm
+    name: "@pulumi/vault"
+    example: "@pulumi/vault"
+  - type: docker
+    name: vault
+    example: vault
+  - type: terraform
+    name: registry.terraform.io/hashicorp/vault
+    example: registry.terraform.io/hashicorp/vault
+  - type: cargo
+    name: hashicorp_vault
+    example: hashicorp_vault
+  - type: gem
+    name: vault
+    example: vault
+  - type: composer
+    name: csharpru/vault-php
+    example: csharpru/vault-php
+  - type: githubAction
+    name: hashicorp/vault-action
+    example: hashicorp/vault-action

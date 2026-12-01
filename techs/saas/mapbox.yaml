@@ -1,0 +1,34 @@
+tech: mapbox
+name: Mapbox
+description: Mapbox -- mapping and location platform with GL map rendering libraries and geospatial APIs.
+url: https://www.mapbox.com
+dotenv:
+  - MAPBOX_
+dependencies:
+  - type: npm
+    name: mapbox-gl
+    example: mapbox-gl
+  - type: npm
+    name: "@mapbox/mapbox-sdk"
+    example: "@mapbox/mapbox-sdk"
+  - type: npm
+    name: "@mapbox/mapbox-gl-geocoder"
+    example: "@mapbox/mapbox-gl-geocoder"
+  - type: cargo
+    name: mapboxgl
+    example: mapboxgl
+  - type: gem
+    name: mapbox-sdk
+    example: mapbox-sdk
+  - type: gem
+    name: mapbox-rails
+    example: mapbox-rails
+  - type: gem
+    name: mapbox-gl-rails
+    example: mapbox-gl-rails
+  - type: pypi
+    name: mapbox-tilesets
+    example: mapbox-tilesets
+  - type: composer
+    name: geocoder-php/mapbox-provider
+    example: geocoder-php/mapbox-provider

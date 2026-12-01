@@ -1,0 +1,38 @@
+tech: langchain
+name: LangChain
+description: Framework for building applications with large language models, providing chains, agents, retrieval and model integrations for Python and JavaScript.
+url: https://www.langchain.com
+dependencies:
+  - type: pypi
+    name: langchain
+    example: langchain
+  - type: pypi
+    name: langchain-core
+    example: langchain-core
+  - type: pypi
+    name: langchain-community
+    example: langchain-community
+  - type: pypi
+    name: langchain-openai
+    example: langchain-openai
+  - type: pypi
+    name: langchain-anthropic
+    example: langchain-anthropic
+  - type: pypi
+    name: langgraph
+    example: langgraph
+  - type: npm
+    name: langchain
+    example: langchain
+  - type: npm
+    name: "@langchain/core"
+    example: "@langchain/core"
+  - type: npm
+    name: "@langchain/community"
+    example: "@langchain/community"
+  - type: npm
+    name: "@langchain/openai"
+    example: "@langchain/openai"
+  - type: npm
+    name: "@langchain/anthropic"
+    example: "@langchain/anthropic"

@@ -1,0 +1,11 @@
+tech: trufflesecurity
+name: Truffle Security
+description: Truffle Security TruffleHog -- secret scanner that finds and verifies leaked credentials in code and repositories.
+url: https://github.com/trufflesecurity/trufflehog
+dependencies:
+  - type: docker
+    name: trufflesecurity/trufflehog
+    example: trufflesecurity/trufflehog
+  - type: githubAction
+    name: trufflesecurity/trufflehog
+    example: trufflesecurity/trufflehog

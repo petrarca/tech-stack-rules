@@ -1,0 +1,10 @@
+tech: calendly
+name: Calendly
+description: Hosted meeting scheduling service with embeddable booking widgets and an API.
+url: https://calendly.com
+dotenv:
+  - CALENDLY_
+dependencies:
+  - type: npm
+    name: react-calendly
+    example: react-calendly

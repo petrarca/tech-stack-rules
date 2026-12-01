@@ -1,0 +1,13 @@
+tech: relativeci
+name: RelativeCI
+description: Hosted service that analyzes webpack and other bundle stats in CI to track bundle size changes.
+url: https://relative-ci.com
+dependencies:
+  - type: npm
+    name: "@relative-ci/agent"
+    example: "@relative-ci/agent"
+  - type: githubAction
+    name: relative-ci/agent-action
+    example: relative-ci/agent-action
+files:
+  - relativeci.config.js

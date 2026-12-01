@@ -1,0 +1,8 @@
+tech: ibmcloud
+name: IBM Cloud
+description: IBM's public cloud platform offering compute, storage, database and AI services.
+url: https://www.ibm.com/cloud
+dependencies:
+  - type: terraform
+    name: registry.terraform.io/IBM-Cloud/ibm
+    example: registry.terraform.io/IBM-Cloud/ibm

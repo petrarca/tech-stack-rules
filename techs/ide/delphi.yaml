@@ -1,0 +1,9 @@
+tech: delphi
+name: Delphi
+description: Delphi -- Object Pascal IDE and language from Embarcadero for building native Windows and cross-platform applications.
+url: https://www.embarcadero.com/products/delphi
+extensions:
+  - .dproj
+  - .dpr
+  - .dpk
+is_primary_tech: true

@@ -1,0 +1,6 @@
+tech: clickup
+name: ClickUp
+description: Hosted project management and team productivity service with a REST API.
+url: https://clickup.com
+dotenv:
+  - CLICKUP_

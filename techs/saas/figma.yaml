@@ -1,0 +1,6 @@
+tech: figma
+name: Figma
+description: Figma -- collaborative web-based interface design tool with a REST API and plugin platform.
+url: https://www.figma.com
+dotenv:
+  - FIGMA_

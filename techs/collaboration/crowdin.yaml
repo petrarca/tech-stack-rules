@@ -1,0 +1,11 @@
+tech: crowdin
+name: Crowdin
+description: Hosted localization management platform for translating software and content, configured via crowdin.yml.
+url: https://crowdin.com
+dependencies:
+  - type: composer
+    name: crowdin/crowdin-api-client
+    example: crowdin/crowdin-api-client
+files:
+  - crowdin.yml
+  - crowdin.yaml

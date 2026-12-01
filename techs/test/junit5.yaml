@@ -1,0 +1,14 @@
+tech: junit5
+name: JUnit 5
+description: Testing framework for the JVM, made of the JUnit Platform, Jupiter and Vintage modules.
+url: https://junit.org
+dependencies:
+  - type: maven
+    name: org.junit.jupiter:junit-jupiter-api
+    example: org.junit.jupiter:junit-jupiter-api
+  - type: maven
+    name: org.junit.jupiter:junit-jupiter-engine
+    example: org.junit.jupiter:junit-jupiter-engine
+  - type: maven
+    name: /^io\.quarkus:quarkus-junit5.*/
+    example: io.quarkus:quarkus-junit5

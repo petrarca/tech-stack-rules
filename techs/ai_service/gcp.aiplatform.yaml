@@ -1,0 +1,17 @@
+tech: gcp.aiplatform
+name: Cloud AI Platform
+description: Google Cloud AI Platform (Vertex AI API) client libraries for training, deploying and serving machine learning models.
+url: https://cloud.google.com/vertex-ai
+dependencies:
+  - type: npm
+    name: "@google-cloud/aiplatform"
+    example: "@google-cloud/aiplatform"
+  - type: golang
+    name: cloud.google.com/go/aiplatform
+    example: cloud.google.com/go/aiplatform
+  - type: composer
+    name: google/cloud-ai-platform
+    example: google/cloud-ai-platform
+  - type: pypi
+    name: google-cloud-aiplatform
+    example: google-cloud-aiplatform

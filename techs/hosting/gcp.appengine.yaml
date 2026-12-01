@@ -1,0 +1,20 @@
+tech: gcp.appengine
+name: Google App Engine
+description: Google App Engine, the Google Cloud platform-as-a-service for hosting web applications.
+url: https://cloud.google.com/appengine
+dependencies:
+  - type: npm
+    name: "@google-cloud/appengine-admin"
+    example: "@google-cloud/appengine-admin"
+  - type: gem
+    name: appengine
+    example: appengine
+  - type: golang
+    name: cloud.google.com/go/appengine
+    example: cloud.google.com/go/appengine
+  - type: composer
+    name: google/appengine-php-sdk
+    example: google/appengine-php-sdk
+  - type: githubAction
+    name: google-github-actions/deploy-appengine
+    example: google-github-actions/deploy-appengine

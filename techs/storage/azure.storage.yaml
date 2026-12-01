@@ -1,0 +1,83 @@
+tech: azure.storage
+name: Azure Storage
+description: Azure Storage, the Microsoft Azure storage service for blobs, files, queues and tables.
+url: https://azure.microsoft.com/en-us/products/storage
+dependencies:
+  - type: npm
+    name: "@azure/storage-blob"
+    example: "@azure/storage-blob"
+  - type: npm
+    name: "@azure/storage-queue"
+    example: "@azure/storage-queue"
+  - type: npm
+    name: "@azure/storage-file-share"
+    example: "@azure/storage-file-share"
+  - type: npm
+    name: "@azure/storage-file-datalake"
+    example: "@azure/storage-file-datalake"
+  - type: gem
+    name: azure-storage
+    example: azure-storage
+  - type: gem
+    name: azure-storage-common
+    example: azure-storage-common
+  - type: gem
+    name: azure-storage-blob
+    example: azure-storage-blob
+  - type: gem
+    name: azure-storage-table
+    example: azure-storage-table
+  - type: gem
+    name: azure-storage-file
+    example: azure-storage-file
+  - type: gem
+    name: azure-storage-queue
+    example: azure-storage-queue
+  - type: gem
+    name: azure_mgmt_storage
+    example: azure_mgmt_storage
+  - type: gem
+    name: fluent-plugin-azurestorage
+    example: fluent-plugin-azurestorage
+  - type: gem
+    name: fluent-plugin-azurestorage-gen2
+    example: fluent-plugin-azurestorage-gen2
+  - type: gem
+    name: logstash-input-azureblob
+    example: logstash-input-azureblob
+  - type: composer
+    name: microsoft/azure-storage-common
+    example: microsoft/azure-storage-common
+  - type: composer
+    name: microsoft/azure-storage-blob
+    example: microsoft/azure-storage-blob
+  - type: composer
+    name: microsoft/azure-storage-table
+    example: microsoft/azure-storage-table
+  - type: composer
+    name: microsoft/azure-storage-file
+    example: microsoft/azure-storage-file
+  - type: composer
+    name: microsoft/azure-storage-queue
+    example: microsoft/azure-storage-queue
+  - type: composer
+    name: matthewbdaly/laravel-azure-storage
+    example: matthewbdaly/laravel-azure-storage
+  - type: composer
+    name: league/flysystem-azure-blob-storage
+    example: league/flysystem-azure-blob-storage
+  - type: cargo
+    name: azure_storage
+    example: azure_storage
+  - type: cargo
+    name: azure_storage_queues
+    example: azure_storage_queues
+  - type: cargo
+    name: azure_storage_blobs
+    example: azure_storage_blobs
+  - type: cargo
+    name: azure_storage_datalake
+    example: azure_storage_datalake
+  - type: terraform.resource
+    name: airbyte_destination_azure_blob_storage
+    example: airbyte_destination_azure_blob_storage

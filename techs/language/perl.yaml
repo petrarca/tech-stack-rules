@@ -1,0 +1,17 @@
+tech: perl
+name: Perl
+description: Perl is a dynamic, interpreted programming language known for text processing and scripting.
+url: https://www.perl.org
+files:
+  - cpanfile
+extensions:
+  - .pl
+  - .al
+  - .cgi
+  - .fcgi
+  - .perl
+  - .ph
+  - .plx
+  - .pm
+  - .psgi
+  - .t

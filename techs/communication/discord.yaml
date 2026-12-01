@@ -1,0 +1,16 @@
+tech: discord
+name: Discord
+description: Voice, video and text chat platform with an API for bots and integrations.
+url: https://discord.com
+dotenv:
+  - DISCORD_
+dependencies:
+  - type: npm
+    name: discord.js
+    example: discord.js
+  - type: npm
+    name: discord-interactions
+    example: discord-interactions
+  - type: githubAction
+    name: Ilshidur/action-discord
+    example: Ilshidur/action-discord

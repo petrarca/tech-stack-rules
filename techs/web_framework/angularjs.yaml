@@ -1,0 +1,9 @@
+tech: angularjs
+name: AngularJS
+description: Legacy JavaScript MVC framework from Google (Angular 1.x), now end-of-life.
+url: https://angularjs.org
+dependencies:
+  - type: npm
+    name: angular
+  - type: npm
+    name: /^@angularjs/

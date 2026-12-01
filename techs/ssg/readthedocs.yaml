@@ -1,0 +1,10 @@
+tech: readthedocs
+name: Read The Docs
+description: Read the Docs -- documentation hosting service that builds and publishes Sphinx and MkDocs projects.
+url: https://readthedocs.org
+dependencies:
+  - type: docker
+    name: readthedocs/build
+    example: readthedocs/build
+files:
+  - .readthedocs.yml

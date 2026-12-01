@@ -1,0 +1,8 @@
+tech: atlassian.bitbucket
+name: Atlassian Bitbucket
+description: Bitbucket -- Atlassian Git repository hosting service with pull requests and CI/CD pipelines.
+url: https://bitbucket.org
+dependencies:
+  - type: composer
+    name: bitbucket/client
+    example: bitbucket/client

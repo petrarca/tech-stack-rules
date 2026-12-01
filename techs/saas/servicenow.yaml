@@ -1,0 +1,8 @@
+tech: servicenow
+name: ServiceNow
+description: ServiceNow -- cloud platform for IT service management and enterprise workflow automation.
+url: https://www.servicenow.com
+dependencies:
+  - type: gem
+    name: servicenow-api
+    example: servicenow-api

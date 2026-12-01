@@ -1,0 +1,13 @@
+tech: depotdev
+name: Depot.dev
+description: Depot -- hosted service for faster container image builds and CI runners, used from GitHub Actions.
+url: https://depot.dev
+dependencies:
+  - type: githubAction
+    name: depot/setup-action
+    example: depot/setup-action
+  - type: githubAction
+    name: depot/build-push-action
+    example: depot/build-push-action
+files:
+  - depot.json

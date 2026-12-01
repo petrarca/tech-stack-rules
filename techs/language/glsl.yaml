@@ -1,0 +1,6 @@
+tech: glsl
+name: GLSL
+description: GLSL (OpenGL Shading Language) is the C-like shader language of the OpenGL graphics API.
+url: https://wikis.khronos.org/opengl/OpenGL_Shading_Language
+extensions:
+  - .glsl

@@ -1,0 +1,23 @@
+tech: rust
+name: Rust
+description: Rust is a compiled systems programming language focused on memory safety without a garbage collector.
+url: https://www.rust-lang.org
+is_primary_tech: true
+dependencies:
+  - type: docker
+    name: rust
+    example: rust
+  - type: docker
+    name: cimg/rust
+    example: cimg/rust
+  - type: docker
+    name: circleci/rust
+    example: circleci/rust
+  - type: docker
+    name: rustlang/rust
+    example: rustlang/rust
+files:
+  - Cargo.toml
+extensions:
+  - .rs
+  - .rs.in

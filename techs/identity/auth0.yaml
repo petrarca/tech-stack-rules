@@ -1,0 +1,31 @@
+tech: auth0
+name: Auth0
+description: Auth0, a hosted identity and authentication platform (SaaS), part of Okta.
+url: https://auth0.com
+dotenv:
+  - AUTH0_
+dependencies:
+  - type: npm
+    name: auth0
+    example: auth0
+  - type: npm
+    name: "@pulumi/auth0"
+    example: "@pulumi/auth0"
+  - type: terraform
+    name: registry.terraform.io/auth0/auth0
+    example: registry.terraform.io/auth0/auth0
+  - type: cargo
+    name: auth0
+    example: auth0
+  - type: gem
+    name: auth0
+    example: auth0
+  - type: gem
+    name: omniauth-auth0
+    example: omniauth-auth0
+  - type: composer
+    name: auth0/auth0-php
+    example: auth0/auth0-php
+  - type: composer
+    name: auth0/login
+    example: auth0/login

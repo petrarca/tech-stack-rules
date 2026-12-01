@@ -1,0 +1,13 @@
+tech: smallrye_jwt
+name: SmallRye JWT
+description: MicroProfile JWT implementation for JWT-based authentication (used by Quarkus/WildFly).
+url: https://smallrye.io/docs/smallrye-jwt/
+aliases:
+  - SmallRye JWT
+dependencies:
+  - type: maven
+    name: io.smallrye:smallrye-jwt
+    example: io.smallrye:smallrye-jwt
+  - type: maven
+    name: io.quarkus:quarkus-smallrye-jwt
+    example: io.quarkus:quarkus-smallrye-jwt

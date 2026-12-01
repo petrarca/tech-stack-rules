@@ -1,0 +1,11 @@
+tech: fluentbit
+name: Fluent Bit
+description: Lightweight log processor and forwarder (CNCF), commonly used for log shipping.
+url: https://fluentbit.io
+aliases:
+  - Fluent Bit
+  - fluent-bit
+dependencies:
+  - type: docker
+    name: fluent/fluent-bit
+    example: fluent/fluent-bit

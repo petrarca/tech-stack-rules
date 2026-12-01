@@ -1,0 +1,8 @@
+tech: apache_airflow
+name: Apache Airflow
+description: Open-source platform to author, schedule and monitor workflows defined as Python DAGs.
+url: https://airflow.apache.org
+dependencies:
+  - type: docker
+    name: apache/airflow
+    example: apache/airflow

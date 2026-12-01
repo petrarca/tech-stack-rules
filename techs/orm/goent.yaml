@@ -1,0 +1,8 @@
+tech: goent
+name: ent.
+description: ent -- entity framework (ORM) for Go with code-generated, statically typed schema APIs.
+url: https://entgo.io
+dependencies:
+  - type: golang
+    name: entgo.io/ent
+    example: entgo.io/ent

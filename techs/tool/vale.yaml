@@ -1,0 +1,13 @@
+tech: vale
+name: Vale
+description: Vale is a command-line linter for prose that enforces editorial style guides.
+url: https://vale.sh
+dependencies:
+  - type: docker
+    name: jdkato/vale
+    example: jdkato/vale
+  - type: githubAction
+    name: errata-ai/vale-action
+    example: errata-ai/vale-action
+files:
+  - .vale.ini

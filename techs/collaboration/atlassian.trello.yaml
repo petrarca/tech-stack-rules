@@ -1,0 +1,23 @@
+tech: atlassian.trello
+name: Atlassian Trello
+description: Atlassian kanban-style board service for organizing tasks and projects, with a REST API.
+url: https://trello.com
+dependencies:
+  - type: npm
+    name: trello
+    example: trello
+  - type: npm
+    name: react-trello
+    example: react-trello
+  - type: npm
+    name: node-trello
+    example: node-trello
+  - type: gem
+    name: ruby-trello
+    example: ruby-trello
+  - type: composer
+    name: cdaguerre/php-trello-api
+    example: cdaguerre/php-trello-api
+  - type: githubAction
+    name: jessicazu/trello-github-actions
+    example: jessicazu/trello-github-actions

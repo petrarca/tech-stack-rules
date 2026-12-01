@@ -1,0 +1,16 @@
+tech: klarna
+name: Klarna
+description: Payment provider offering buy-now-pay-later and checkout services with merchant APIs.
+url: https://www.klarna.com
+dotenv:
+  - KLARNA_
+dependencies:
+  - type: gem
+    name: klarna_proxy
+    example: klarna_proxy
+  - type: gem
+    name: klarna-checkout
+    example: klarna-checkout
+  - type: terraform.resource
+    name: airbyte_source_klarna
+    example: airbyte_source_klarna

@@ -1,0 +1,19 @@
+tech: extjs
+name: Ext JS
+description: Sencha Ext JS -- commercial JavaScript framework for data-intensive web applications with a large component set.
+url: https://www.sencha.com/products/extjs/
+files:
+  # Core ExtJS bundle (present in vendored SDK distributions)
+  - ext-all.js
+dependencies:
+  - type: npm
+    name: extjs
+  - type: npm
+    name: /^@extjs/
+  # Maven WebJars
+  - type: maven
+    name: org.webjars:extjs
+  - type: maven
+    name: org.webjars.npm:extjs
+  - type: maven
+    name: org.webjars.bower:extjs

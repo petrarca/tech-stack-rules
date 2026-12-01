@@ -1,0 +1,10 @@
+tech: reddit
+name: Reddit
+description: Online community and discussion platform and its API.
+url: https://www.reddit.com
+dotenv:
+  - REDDIT_
+dependencies:
+  - type: npm
+    name: snoowrap
+    example: snoowrap

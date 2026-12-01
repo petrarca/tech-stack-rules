@@ -1,0 +1,8 @@
+tech: bundler
+name: Bundler
+description: Bundler is the dependency manager for Ruby gems, using Gemfile and Gemfile.lock.
+url: https://bundler.io
+dependencies:
+  - type: gem
+    name: bundler
+    example: bundler

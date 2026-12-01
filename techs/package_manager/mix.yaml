@@ -1,0 +1,7 @@
+tech: mix
+name: Mix
+description: Mix is the build tool and dependency manager for Elixir projects.
+url: https://hexdocs.pm/mix/Mix.html
+files:
+  - mix.exs
+  - mix.lock

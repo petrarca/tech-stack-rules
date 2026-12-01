@@ -1,0 +1,22 @@
+tech: memcached
+name: Memcached
+description: Distributed in-memory key-value caching system.
+url: https://memcached.org
+dotenv:
+  - MEMCACHED_
+dependencies:
+  - type: npm
+    name: memcached
+    example: memcached
+  - type: cargo
+    name: memcache-async
+    example: memcache-async
+  - type: cargo
+    name: memcache
+    example: memcache
+  - type: gem
+    name: dalli
+    example: dalli
+  - type: npm
+    name: "@opentelemetry/instrumentation-memcached"
+    example: "@opentelemetry/instrumentation-memcached"

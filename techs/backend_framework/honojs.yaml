@@ -1,0 +1,8 @@
+tech: honojs
+name: HonoJS
+description: Hono -- lightweight web framework built on Web Standards for JavaScript runtimes such as Cloudflare Workers, Deno, Bun and Node.js.
+url: https://hono.dev
+dependencies:
+  - type: npm
+    name: hono
+    example: hono

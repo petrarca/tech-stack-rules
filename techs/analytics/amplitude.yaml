@@ -1,0 +1,22 @@
+tech: amplitude
+name: Amplitude Analytics
+description: Product analytics platform for tracking user behavior in web and mobile applications, with SDKs for several languages.
+url: https://amplitude.com
+dotenv:
+  - AMPLITUDE_
+dependencies:
+  - type: npm
+    name: amplitude-js
+    example: amplitude-js
+  - type: npm
+    name: "@amplitude/analytics-browser"
+    example: "@amplitude/analytics-browser"
+  - type: npm
+    name: "@analytics/amplitude"
+    example: "@analytics/amplitude"
+  - type: composer
+    name: zumba/amplitude-php
+    example: zumba/amplitude-php
+  - type: terraform.resource
+    name: airbyte_source_amplitude
+    example: airbyte_source_amplitude

@@ -1,0 +1,6 @@
+tech: kibana
+name: Kibana
+description: Data visualization and exploration UI of the Elastic Stack for Elasticsearch data.
+url: https://www.elastic.co/kibana
+dotenv:
+  - KIBANA_

@@ -1,0 +1,6 @@
+tech: sequelize
+name: Sequelize
+description: Sequelize -- promise-based ORM for Node.js supporting PostgreSQL, MySQL, MariaDB, SQLite and SQL Server.
+url: https://sequelize.org
+files:
+  - .sequelizerc

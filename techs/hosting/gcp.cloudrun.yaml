@@ -1,0 +1,17 @@
+tech: gcp.cloudrun
+name: Cloud Run
+description: Google Cloud Run, the Google Cloud managed platform for running stateless containers serverlessly.
+url: https://cloud.google.com/run
+dependencies:
+  - type: npm
+    name: "@google-cloud/run"
+    example: "@google-cloud/run"
+  - type: golang
+    name: cloud.google.com/go/run
+    example: cloud.google.com/go/run
+  - type: composer
+    name: google/cloud-run
+    example: google/cloud-run
+  - type: githubAction
+    name: google-github-actions/deploy-cloudrun
+    example: google-github-actions/deploy-cloudrun

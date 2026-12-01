@@ -1,0 +1,6 @@
+tech: concourseci
+name: Concourse CI
+description: Open-source continuous integration and delivery system based on pipelines of containerized tasks.
+url: https://concourse-ci.org
+files:
+  - concourse-ci

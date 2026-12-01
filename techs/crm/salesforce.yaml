@@ -1,0 +1,13 @@
+tech: salesforce
+name: Salesforce
+description: Cloud CRM platform with APIs for sales, service and marketing data, accessed via SDKs such as jsforce.
+url: https://www.salesforce.com
+dotenv:
+  - SALESFORCE_
+dependencies:
+  - type: terraform
+    name: registry.terraform.io/hashicorp/salesforce
+    example: registry.terraform.io/hashicorp/salesforce
+  - type: npm
+    name: jsforce
+    example: jsforce

@@ -1,0 +1,7 @@
+tech: asdf
+name: asdf
+description: asdf is a command-line version manager for multiple language runtimes, configured with .tool-versions.
+url: https://asdf-vm.com
+files:
+  - .tool-versions
+  - .asdfrc

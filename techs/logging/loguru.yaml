@@ -1,0 +1,8 @@
+tech: loguru
+name: Loguru
+description: Loguru is a Python logging library with a preconfigured logger.
+url: https://github.com/Delgan/loguru
+dependencies:
+  - type: pypi
+    name: loguru
+    example: loguru

@@ -1,0 +1,8 @@
+tech: antdicons
+name: Ant Design Icons
+description: Icon set of the Ant Design system, distributed as components for React and other frameworks.
+url: https://github.com/ant-design/ant-design-icons
+dependencies:
+  - type: npm
+    name: "@ant-design/icons"
+    example: "@ant-design/icons"

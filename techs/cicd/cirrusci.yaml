@@ -1,0 +1,7 @@
+tech: cirrusci
+name: CirrusCI
+description: Continuous integration service configured through .cirrus.yml.
+url: https://cirrus-ci.org
+files:
+  - .cirrus.yml
+  - .cirrus.yaml

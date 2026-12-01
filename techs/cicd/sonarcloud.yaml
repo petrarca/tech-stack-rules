@@ -1,0 +1,8 @@
+tech: sonarcloud
+name: SonarCloud
+description: Hosted code quality and security analysis service by SonarSource for repositories and pull requests.
+url: https://sonarcloud.io
+dependencies:
+  - type: githubAction
+    name: SonarSource/sonarcloud-github-action
+    example: SonarSource/sonarcloud-github-action

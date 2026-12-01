@@ -1,0 +1,8 @@
+tech: gorm
+name: GORM
+description: GORM -- ORM library for Go.
+url: https://gorm.io
+dependencies:
+  - type: golang
+    name: gorm.io/gorm
+    example: gorm.io/gorm

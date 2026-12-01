@@ -1,0 +1,8 @@
+tech: ada
+name: Ada
+description: Ada is a statically typed, structured programming language designed for safety-critical and embedded systems.
+url: https://www.adaic.org
+extensions:
+  - .ada
+  - .adb
+  - .ads

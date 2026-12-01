@@ -1,0 +1,8 @@
+tech: telegraf
+name: Telegraf
+description: InfluxData agent for collecting, processing and writing metrics and events via plugins.
+url: https://github.com/influxdata/telegraf
+dependencies:
+  - type: docker
+    name: telegraf
+    example: telegraf

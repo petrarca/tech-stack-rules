@@ -1,0 +1,11 @@
+tech: fastify
+name: Fastify
+description: Fastify -- low-overhead web framework for Node.js with schema-based validation.
+url: https://fastify.dev
+dependencies:
+  - type: npm
+    name: fastify
+    example: fastify
+  - type: npm
+    name: "@opentelemetry/instrumentation-fastify"
+    example: "@opentelemetry/instrumentation-fastify"

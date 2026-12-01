@@ -1,0 +1,8 @@
+tech: materialdesignicons
+name: Material Design Icons
+description: Community Material Design Icons set from Pictogrammers, here via the Iconify mdi package.
+url: https://pictogrammers.com/library/mdi/
+dependencies:
+  - type: npm
+    name: "@iconify-json/mdi"
+    example: "@iconify-json/mdi"

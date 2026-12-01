@@ -1,0 +1,20 @@
+tech: tdengine
+name: TDengine
+description: Open-source time-series database for IoT and industrial data, by TAOS Data.
+url: https://tdengine.com
+dependencies:
+  - type: docker
+    name: tdengine/tdengine
+    example: tdengine/tdengine
+  - type: npm
+    name: "@tdengine/rest"
+    example: "@tdengine/rest"
+  - type: npm
+    name: "@tdengine/client"
+    example: "@tdengine/client"
+  - type: golang
+    name: github.com/taosdata/driver-go/v3/taosSql
+    example: github.com/taosdata/driver-go/v3/taosSql
+  - type: cargo
+    name: taos
+    example: taos

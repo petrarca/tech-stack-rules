@@ -1,0 +1,11 @@
+tech: apache_age
+name: Apache AGE
+description: PostgreSQL extension adding graph database (openCypher) capabilities.
+url: https://age.apache.org
+aliases:
+  - Apache AGE
+  - AGE
+dependencies:
+  - type: docker
+    name: apache/age
+    example: apache/age

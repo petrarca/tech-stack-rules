@@ -1,0 +1,13 @@
+tech: os_ibm_power
+name: IBM Power
+description: IBM Power -- server platform with POWER processors running AIX, IBM i and Linux.
+url: https://www.ibm.com/power
+dotenv:
+  - IBM_POWER
+  - POWERPC
+  - PPC64
+  - AIX
+dependencies:
+  - type: maven
+    name: net.sf.jt400:jt400
+    example: net.sf.jt400:jt400

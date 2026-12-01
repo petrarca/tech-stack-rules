@@ -1,0 +1,8 @@
+tech: mapstruct
+name: MapStruct
+description: MapStruct is a Java annotation processor that generates type-safe bean mapping code.
+url: https://mapstruct.org
+dependencies:
+  - type: maven
+    name: /^org\.mapstruct.*/
+    example: org.mapstruct:mapstruct

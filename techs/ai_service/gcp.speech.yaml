@@ -1,0 +1,17 @@
+tech: gcp.speech
+name: Cloud Speech
+description: Google Cloud Speech-to-Text -- speech recognition service converting audio into text.
+url: https://cloud.google.com/speech-to-text
+dependencies:
+  - type: npm
+    name: "@google-cloud/speech"
+    example: "@google-cloud/speech"
+  - type: golang
+    name: cloud.google.com/go/speech
+    example: cloud.google.com/go/speech
+  - type: composer
+    name: google/cloud-speech
+    example: google/cloud-speech
+  - type: pypi
+    name: google-cloud-speech
+    example: google-cloud-speech

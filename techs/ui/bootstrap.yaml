@@ -1,0 +1,11 @@
+tech: bootstrap
+name: Bootstrap
+description: Open-source CSS framework with responsive grid, components and JavaScript plugins for web front ends.
+url: https://getbootstrap.com
+dependencies:
+  - type: npm
+    name: bootstrap
+    example: bootstrap
+  - type: npm
+    name: bootstrap-vue-next
+    example: bootstrap-vue-next

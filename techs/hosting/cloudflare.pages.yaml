@@ -1,0 +1,8 @@
+tech: cloudflare.pages
+name: Cloudflare Pages
+description: Cloudflare Pages, a Cloudflare platform for deploying and hosting static and full-stack web sites.
+url: https://www.cloudflare.com/products/pages/
+dependencies:
+  - type: githubAction
+    name: cloudflare/pages-action
+    example: cloudflare/pages-action

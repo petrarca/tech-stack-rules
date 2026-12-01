@@ -1,0 +1,11 @@
+tech: materialui
+name: Material UI
+description: MUI Material UI -- React component library implementing Google's Material Design.
+url: https://mui.com
+dependencies:
+  - type: npm
+    name: "@mui/material"
+    example: "@mui/material"
+  - type: npm
+    name: "@mui/types"
+    example: "@mui/types"

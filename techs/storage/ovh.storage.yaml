@@ -1,0 +1,8 @@
+tech: ovh.storage
+name: OVH Storage
+description: OVHcloud Object Storage, the object storage service of OVHcloud Public Cloud.
+url: https://www.ovhcloud.com/en/public-cloud/object-storage/
+dependencies:
+  - type: terraform.resource
+    name: ovh_cloud_project_region_storage_presign
+    example: ovh_cloud_project_region_storage_presign

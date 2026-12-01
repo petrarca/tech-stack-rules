@@ -1,0 +1,16 @@
+tech: swiftype
+name: Swiftype
+description: Swiftype Site Search -- Elastic's hosted website search service, with client libraries for several languages.
+dependencies:
+  - type: gem
+    name: site-search-ruby
+    example: site-search-ruby
+  - type: npm
+    name: "@elastic/site-search-node"
+    example: "@elastic/site-search-node"
+  - type: pypi
+    name: elastic-site-search
+    example: elastic-site-search
+  - type: composer
+    name: elastic/site-search
+    example: elastic/site-search

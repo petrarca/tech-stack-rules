@@ -1,0 +1,14 @@
+tech: neo4j
+name: Neo4j
+description: Graph database management system using the Cypher query language.
+url: https://neo4j.com
+dependencies:
+  - type: npm
+    name: neo4j-driver
+    example: neo4j-driver
+  - type: cargo
+    name: neo4rs
+    example: neo4rs
+  - type: gem
+    name: neo4j-ruby-driver
+    example: neo4j-ruby-driver

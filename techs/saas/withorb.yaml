@@ -1,0 +1,14 @@
+tech: withorb
+name: Orb
+description: Orb -- usage-based billing and pricing platform with an API and SDKs.
+url: https://www.withorb.com
+dependencies:
+  - type: pypi
+    name: orb-billing
+    example: orb-billing
+  - type: npm
+    name: orb-billing
+    example: orb-billing
+  - type: golang
+    name: github.com/orbcorp/orb-go
+    example: github.com/orbcorp/orb-go

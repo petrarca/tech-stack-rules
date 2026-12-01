@@ -1,0 +1,6 @@
+tech: css
+name: CSS
+description: CSS (Cascading Style Sheets) is the W3C stylesheet language for describing the presentation of HTML documents.
+url: https://www.w3.org/Style/CSS/
+extensions:
+  - .css

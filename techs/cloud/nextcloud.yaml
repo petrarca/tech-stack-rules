@@ -1,0 +1,14 @@
+tech: nextcloud
+name: Nextcloud
+description: Open-source self-hosted file sync, sharing and collaboration platform.
+url: https://nextcloud.com
+dependencies:
+  - type: docker
+    name: nextcloud/all-in-one
+    example: nextcloud/all-in-one
+  - type: docker
+    name: nextcloud
+    example: nextcloud
+  - type: docker
+    name: nextcloud/aio-nextcloud
+    example: nextcloud/aio-nextcloud

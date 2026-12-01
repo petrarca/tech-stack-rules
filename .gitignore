@@ -1,0 +1,4 @@
+# Built ruleset archives
+*.tar.gz
+dist/
+.DS_Store

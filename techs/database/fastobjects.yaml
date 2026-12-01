@@ -1,0 +1,7 @@
+tech: fastobjects
+name: FastObjects
+description: FastObjects -- an object database for Java (JDO) and C++ from Poet, later Versant.
+dependencies:
+  - type: maven
+    name: com.versant:jdo
+    example: com.versant:jdo

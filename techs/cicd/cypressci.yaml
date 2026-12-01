@@ -1,0 +1,17 @@
+tech: cypressci
+name: CypressCI
+description: Cypress end-to-end and component test framework for web applications, as run in CI pipelines.
+url: https://www.cypress.io
+dependencies:
+  - type: npm
+    name: cypress
+    example: cypress
+  - type: npm
+    name: gatsby-cypress
+    example: gatsby-cypress
+  - type: gem
+    name: cypress-on-rails
+    example: cypress-on-rails
+  - type: githubAction
+    name: cypress-io/github-action
+    example: cypress-io/github-action

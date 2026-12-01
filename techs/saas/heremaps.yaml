@@ -1,0 +1,10 @@
+tech: heremaps
+name: HERE Maps
+description: HERE -- location platform providing maps, routing and geocoding APIs and SDKs.
+url: https://www.here.com
+dotenv:
+  - HERE_MAPS_
+dependencies:
+  - type: npm
+    name: "@types/heremaps"
+    example: "@types/heremaps"

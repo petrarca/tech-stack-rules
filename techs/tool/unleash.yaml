@@ -1,0 +1,24 @@
+tech: unleash
+name: Unleash
+description: Feature-flag and toggle management platform for progressive rollout.
+url: https://www.getunleash.io
+aliases:
+  - Unleash
+dotenv:
+  - UNLEASH_
+dependencies:
+  - type: npm
+    name: unleash-client
+    example: unleash-client
+  - type: npm
+    name: "@unleash/proxy-client-react"
+    example: "@unleash/proxy-client-react"
+  - type: maven
+    name: io.getunleash:unleash-client-java
+    example: io.getunleash:unleash-client-java
+  - type: pypi
+    name: UnleashClient
+    example: UnleashClient
+  - type: docker
+    name: unleashorg/unleash-server
+    example: unleashorg/unleash-server

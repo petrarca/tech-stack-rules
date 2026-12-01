@@ -1,0 +1,11 @@
+tech: adonisjs
+name: AdonisJS
+description: AdonisJS -- TypeScript MVC web framework for Node.js.
+url: https://adonisjs.com
+dependencies:
+  - type: npm
+    name: adonisjs
+    example: adonisjs
+  - type: npm
+    name: "@adonisjs/core"
+    example: "@adonisjs/core"

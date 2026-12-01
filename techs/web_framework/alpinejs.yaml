@@ -1,0 +1,8 @@
+tech: alpinejs
+name: Alpine.js
+description: Lightweight JavaScript framework for adding reactive behavior directly in HTML markup.
+url: https://alpinejs.dev
+dependencies:
+  - type: npm
+    name: alpinejs
+    example: alpinejs

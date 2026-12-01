@@ -1,0 +1,29 @@
+tech: libsql
+name: libSQL
+description: Open-source fork of SQLite by Turso, adding features such as network access and replication.
+url: https://github.com/tursodatabase/libsql
+dependencies:
+  - type: npm
+    name: "@libsql/client"
+    example: "@libsql/client"
+  - type: golang
+    name: github.com/tursodatabase/go-libsql
+    example: github.com/tursodatabase/go-libsql
+  - type: golang
+    name: github.com/tursodatabase/libsql-client-go/libsql
+    example: github.com/tursodatabase/libsql-client-go/libsql
+  - type: pypi
+    name: libsql-experimental
+    example: libsql-experimental
+  - type: cargo
+    name: libsql
+    example: libsql
+  - type: composer
+    name: turso/libsql
+    example: turso/libsql
+  - type: gem
+    name: turso_libsql
+    example: turso_libsql
+  - type: gem
+    name: libsql_activerecord
+    example: libsql_activerecord

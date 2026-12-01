@@ -1,0 +1,8 @@
+tech: dependabot
+name: Dependabot
+description: GitHub service that opens pull requests to keep dependencies up to date and flags vulnerable versions.
+url: https://github.com/dependabot
+dependencies:
+  - type: githubAction
+    name: ahmadnassri/action-dependabot-auto-merge
+    example: ahmadnassri/action-dependabot-auto-merge

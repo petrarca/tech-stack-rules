@@ -1,0 +1,8 @@
+tech: solidjs
+name: Solid js
+description: SolidJS -- JavaScript UI library using fine-grained reactivity without a virtual DOM.
+url: https://www.solidjs.com
+dependencies:
+  - type: npm
+    name: solid-js
+    example: solid-js

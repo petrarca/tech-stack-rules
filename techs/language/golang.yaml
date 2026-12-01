@@ -1,0 +1,20 @@
+tech: golang
+name: Golang
+description: Go is a statically typed, compiled programming language designed at Google, with built-in concurrency.
+url: https://go.dev
+is_primary_tech: true
+dependencies:
+  - type: docker
+    name: golang
+    example: golang
+  - type: docker
+    name: circleci/golang
+    example: circleci/golang
+  - type: docker
+    name: bitnami/golang
+    example: bitnami/golang
+files:
+  - go.mod
+  - main.go
+extensions:
+  - .go

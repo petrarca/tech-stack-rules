@@ -1,0 +1,8 @@
+tech: doctrinephp
+name: Doctrine
+description: Doctrine ORM -- object-relational mapper for PHP based on the data mapper pattern.
+url: https://www.doctrine-project.org
+dependencies:
+  - type: composer
+    name: doctrine/orm
+    example: doctrine/orm

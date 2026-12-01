@@ -1,0 +1,7 @@
+tech: newtonsoftjson
+name: Newtonsoft.Json
+description: Newtonsoft.Json (Json.NET), a JSON framework for .NET.
+url: https://www.newtonsoft.com/json
+dependencies:
+  - type: nuget
+    name: Newtonsoft.Json.Schema

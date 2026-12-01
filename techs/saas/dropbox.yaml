@@ -1,0 +1,10 @@
+tech: dropbox
+name: Dropbox
+description: Dropbox -- cloud file storage and synchronization service with developer APIs.
+url: https://www.dropbox.com
+dotenv:
+  - DROPBOX_
+dependencies:
+  - type: composer
+    name: spatie/dropbox-api
+    example: spatie/dropbox-api

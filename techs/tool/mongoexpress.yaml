@@ -1,0 +1,8 @@
+tech: mongoexpress
+name: Mongo Express
+description: Mongo Express is a web-based MongoDB administration interface written in Node.js.
+url: https://github.com/mongo-express/mongo-express
+dependencies:
+  - type: docker
+    name: mongo-express
+    example: mongo-express

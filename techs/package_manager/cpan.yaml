@@ -1,0 +1,7 @@
+tech: cpan
+name: CPAN
+description: CPAN is the Comprehensive Perl Archive Network, the package repository for Perl modules, used here via cpanfile.
+url: https://www.cpan.org
+files:
+  - cpanfile
+  - cpanfile.snapshot

@@ -1,0 +1,17 @@
+tech: ruby
+name: Ruby
+description: Ruby is a dynamic, object-oriented, interpreted programming language.
+url: https://www.ruby-lang.org
+is_primary_tech: true
+dependencies:
+  - type: githubAction
+    name: ruby/setup-ruby
+    example: ruby/setup-ruby
+files:
+  - Gemfile
+  - Rakefile
+extensions:
+  - .rb
+  - .rbx
+  - .ru
+  - .ruby

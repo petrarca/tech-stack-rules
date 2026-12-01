@@ -1,0 +1,6 @@
+tech: platformsh
+name: Platform.sh
+description: Platform.sh, a platform-as-a-service for building, deploying and hosting web applications.
+url: https://upsun.com
+files:
+  - .platform.app.yaml

@@ -1,0 +1,20 @@
+tech: hetzner
+name: Hetzner
+description: Hetzner Cloud -- German hosting provider offering cloud servers, dedicated servers and storage.
+url: https://www.hetzner.com
+dependencies:
+  - type: terraform
+    name: registry.terraform.io/hetznercloud/hcloud
+    example: registry.terraform.io/hetznercloud/hcloud
+  - type: golang
+    name: github.com/hetznercloud/hcloud-go/v2/hcloud
+    example: github.com/hetznercloud/hcloud-go/v2/hcloud
+  - type: pypi
+    name: hcloud
+    example: hcloud
+  - type: composer
+    name: lkdevelopment/hetzner-cloud-php-sdk
+    example: lkdevelopment/hetzner-cloud-php-sdk
+  - type: gem
+    name: hetznercloud
+    example: hetznercloud

@@ -1,0 +1,13 @@
+tech: wikipedia
+name: Wikipedia
+description: Free online encyclopedia and its MediaWiki-based APIs for reading content.
+url: https://www.wikipedia.org
+dotenv:
+  - WIKIPEDIA_
+dependencies:
+  - type: pypi
+    name: wikipedia
+    example: wikipedia
+  - type: npm
+    name: wikipedia
+    example: wikipedia

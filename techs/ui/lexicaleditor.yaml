@@ -1,0 +1,8 @@
+tech: lexicaleditor
+name: Lexical Editor
+description: Lexical -- extensible JavaScript text editor framework from Meta.
+url: https://lexical.dev
+dependencies:
+  - type: npm
+    name: lexical
+    example: lexical

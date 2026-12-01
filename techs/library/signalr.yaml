@@ -1,0 +1,11 @@
+tech: signalr
+name: SignalR
+description: ASP.NET SignalR, a Microsoft library for real-time web communication between servers and clients.
+url: https://dotnet.microsoft.com/en-us/apps/aspnet/signalr
+dependencies:
+  - type: nuget
+    name: Microsoft.AspNetCore.SignalR
+  - type: nuget
+    name: Microsoft.AspNet.SignalR
+  - type: npm
+    name: "@microsoft/signalr"

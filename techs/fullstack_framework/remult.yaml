@@ -1,0 +1,8 @@
+tech: remult
+name: Remult
+description: Full-stack CRUD framework for TypeScript that shares entity models between backend and frontend.
+url: https://remult.dev
+dependencies:
+  - type: npm
+    name: remult
+    example: remult

@@ -1,0 +1,8 @@
+tech: yii2
+name: Yii2
+description: Yii 2 -- component-based PHP framework for developing web applications.
+url: https://www.yiiframework.com
+dependencies:
+  - type: composer
+    name: yiisoft/yii2
+    example: yiisoft/yii2

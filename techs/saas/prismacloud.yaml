@@ -1,0 +1,8 @@
+tech: prismacloud
+name: Prisma Cloud
+description: Prisma Cloud -- Palo Alto Networks cloud-native application protection platform for cloud security posture and workloads.
+url: https://www.paloaltonetworks.com/prisma/cloud
+dependencies:
+  - type: terraform
+    name: registry.terraform.io/PaloAltoNetworks/prismacloud
+    example: registry.terraform.io/PaloAltoNetworks/prismacloud

@@ -1,0 +1,4 @@
+# Settings of this dataset, for a tool that builds a ruleset from a commit of
+# the default branch rather than a release.
+# min_engine_version: the oldest engine version that interprets every rule.
+min_engine_version: v0.18.0

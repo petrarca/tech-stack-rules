@@ -1,0 +1,13 @@
+tech: groovy
+name: Groovy
+description: Apache Groovy is a dynamic programming language for the Java Virtual Machine, used for scripting and Gradle builds.
+url: https://groovy-lang.org
+extensions:
+  - .groovy
+  - .gvy
+  - .gy
+  - .gsh
+dependencies:
+  - type: gradle.plugin
+    name: groovy
+    example: groovy

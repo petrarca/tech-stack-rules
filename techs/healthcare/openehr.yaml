@@ -1,0 +1,31 @@
+tech: openehr
+name: OpenEHR
+description: openEHR, an open standard specification for electronic health records based on reference models and archetypes.
+url: https://www.openehr.org
+content:
+  # OpenEHR archetype identifiers
+  - type: regex
+    pattern: openEHR-EHR-(OBSERVATION|EVALUATION|ENTRY|ACTION|INSTRUCTION)
+    extensions: [.adl]
+  # OpenEHR archetype metadata
+  - type: regex
+    pattern: archetype_id|archetype_details|rm_type|concept_name
+    extensions: [.adl]
+dependencies:
+  # Java OpenEHR implementations
+  - type: maven
+    name: org.openehr:openehr-rm
+  - type: maven
+    name: org.openehr:openehr-am
+  - type: maven
+    name: org.openehr:openehr-knowledge
+  # ADL parsers
+  - type: maven
+    name: org.openehr.adl:adl-parser
+  - type: maven
+    name: org.openehr.adl:adl-serializer
+  # Python OpenEHR libraries
+  - type: pypi
+    name: pyehr
+  - type: pypi
+    name: openehr

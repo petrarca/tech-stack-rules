@@ -1,0 +1,7 @@
+tech: appveyor
+name: AppVeyor
+description: Hosted continuous integration and delivery service, configured through appveyor.yml, with Windows build support.
+url: https://www.appveyor.com
+files:
+  - .appveyor.yml
+  - .appveyor.yaml

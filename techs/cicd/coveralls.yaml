@@ -1,0 +1,23 @@
+tech: coveralls
+name: Coveralls
+description: Hosted service that tracks code coverage history and reports it on pull requests.
+url: https://coveralls.io
+dependencies:
+  - type: githubAction
+    name: coverallsapp/github-action
+    example: coverallsapp/github-action
+  - type: npm
+    name: node-coveralls
+    example: node-coveralls
+  - type: golang
+    name: goveralls
+    example: goveralls
+  - type: npm
+    name: php-coveralls
+    example: php-coveralls
+  - type: gem
+    name: coveralls
+    example: coveralls
+  - type: gem
+    name: coveralls_reborn
+    example: coveralls_reborn

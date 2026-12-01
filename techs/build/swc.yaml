@@ -1,0 +1,8 @@
+tech: swc
+name: SWC
+description: Rust-based compiler and bundler for JavaScript and TypeScript, used as a Babel replacement.
+url: https://swc.rs
+dependencies:
+  - type: npm
+    name: "@swc/core"
+    example: "@swc/core"

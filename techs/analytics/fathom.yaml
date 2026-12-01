@@ -1,0 +1,10 @@
+tech: fathom
+name: Fathom
+description: Privacy-focused, cookie-free hosted website analytics service.
+url: https://usefathom.com
+dotenv:
+  - FATHOM_
+dependencies:
+  - type: npm
+    name: fathom-client
+    example: fathom-client

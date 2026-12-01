@@ -1,0 +1,8 @@
+tech: htmx
+name: HTMX
+description: JavaScript library that gives HTML attributes access to Ajax, WebSockets and server-sent events for hypermedia-driven UIs.
+url: https://htmx.org
+dependencies:
+  - type: npm
+    name: htmx.org
+    example: htmx.org

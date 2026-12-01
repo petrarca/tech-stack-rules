@@ -1,0 +1,8 @@
+tech: litedb
+name: LiteDB
+description: Embedded serverless NoSQL document database for .NET, stored in a single file.
+url: https://www.litedb.org
+dependencies:
+  - type: nuget
+    name: LiteDB
+    example: LiteDB

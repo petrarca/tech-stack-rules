@@ -1,0 +1,16 @@
+tech: zendesk
+name: Zendesk
+description: Customer service and help desk ticketing platform with REST APIs.
+url: https://www.zendesk.com
+dotenv:
+  - ZENDESK_
+dependencies:
+  - type: npm
+    name: node-zendesk
+    example: node-zendesk
+  - type: gem
+    name: zendesk_api
+    example: zendesk_api
+  - type: composer
+    name: zendesk/zendesk_api_client_php
+    example: zendesk/zendesk_api_client_php

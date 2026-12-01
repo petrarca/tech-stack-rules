@@ -1,0 +1,10 @@
+tech: wiz
+name: Wiz
+description: Wiz, a cloud security platform (SaaS) for scanning and protecting cloud environments.
+url: https://www.wiz.io
+dotenv:
+  - WIZ_
+dependencies:
+  - type: terraform
+    name: registry.terraform.io/AxtonGrams/wiz
+    example: registry.terraform.io/AxtonGrams/wiz

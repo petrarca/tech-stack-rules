@@ -1,0 +1,17 @@
+tech: vercel.edge
+name: Vercel Edge
+description: Vercel edge runtime offerings (Edge Functions, Edge Config) for running code close to users on the Vercel platform.
+url: https://vercel.com/docs/functions/runtimes/edge
+dependencies:
+  - type: npm
+    name: "@vercel/edge"
+    example: "@vercel/edge"
+  - type: npm
+    name: "@vercel/edge-config"
+    example: "@vercel/edge-config"
+  - type: npm
+    name: "@vercel/edge-functions-ui"
+    example: "@vercel/edge-functions-ui"
+  - type: npm
+    name: "@edge-runtime/primitives"
+    example: "@edge-runtime/primitives"

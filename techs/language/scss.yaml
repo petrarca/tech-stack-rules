@@ -1,0 +1,6 @@
+tech: scss
+name: SCSS
+description: SCSS is the CSS-compatible syntax of the Sass stylesheet language that compiles to CSS.
+url: https://sass-lang.com
+extensions:
+  - .scss

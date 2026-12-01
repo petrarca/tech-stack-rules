@@ -1,0 +1,8 @@
+tech: expojs
+name: ExpoJS
+description: Expo -- a framework and platform for building React Native apps for Android, iOS and the web.
+url: https://expo.dev
+dependencies:
+  - type: npm
+    name: expo
+    example: expo

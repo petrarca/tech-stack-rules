@@ -1,0 +1,13 @@
+tech: twitch
+name: Twitch
+description: Live streaming platform and its APIs, including chat (IRC) integrations.
+url: https://www.twitch.tv
+dotenv:
+  - TWITCH_
+dependencies:
+  - type: npm
+    name: tmi.js
+    example: tmi.js
+  - type: npm
+    name: passport-twitch-strategy
+    example: passport-twitch-strategy

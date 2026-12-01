@@ -1,0 +1,9 @@
+tech: vcl
+name: VCL
+description: Visual Component Library -- Embarcadero's Delphi and C++Builder framework for native Windows GUI applications.
+url: https://docwiki.embarcadero.com/RADStudio/en/VCL_Overview
+dependencies:
+  - type: delphi
+    name: vcl
+  - type: delphi
+    name: /^vcl\./

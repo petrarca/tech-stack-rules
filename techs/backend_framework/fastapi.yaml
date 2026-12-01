@@ -1,0 +1,8 @@
+tech: fastapi
+name: FastAPI
+description: FastAPI -- Python web framework for building APIs based on type hints, Starlette and Pydantic.
+url: https://fastapi.tiangolo.com
+dependencies:
+  - type: pypi
+    name: fastapi
+    example: fastapi

@@ -1,0 +1,46 @@
+tech: paypal
+name: Paypal
+description: Online payment service with REST APIs and SDKs for checkout and money transfers.
+url: https://www.paypal.com
+dotenv:
+  - PAYPAL_
+dependencies:
+  - type: npm
+    name: "@paypal/paypal-js"
+    example: "@paypal/paypal-js"
+  - type: npm
+    name: paypal-rest-sdk
+    example: paypal-rest-sdk
+  - type: composer
+    name: paypal/rest-api-sdk-php
+    example: paypal/rest-api-sdk-php
+  - type: composer
+    name: srmklive/paypal
+    example: srmklive/paypal
+  - type: composer
+    name: omnipay/paypal
+    example: omnipay/paypal
+  - type: gem
+    name: paypal
+    example: paypal
+  - type: gem
+    name: paypal-sdk-rest
+    example: paypal-sdk-rest
+  - type: gem
+    name: paypal-express
+    example: paypal-express
+  - type: gem
+    name: paypal-sdk-core
+    example: paypal-sdk-core
+  - type: gem
+    name: paypal-sdk-merchant
+    example: paypal-sdk-merchant
+  - type: gem
+    name: paypal-checkout-sdk
+    example: paypal-checkout-sdk
+  - type: cargo
+    name: paypal-rs
+    example: paypal-rs
+  - type: golang
+    name: github.com/markbates/goth/providers/paypal
+    example: github.com/markbates/goth/providers/paypal

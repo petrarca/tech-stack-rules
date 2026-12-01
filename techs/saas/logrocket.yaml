@@ -1,0 +1,8 @@
+tech: logrocket
+name: LogRocket
+description: LogRocket -- frontend session replay and product analytics service.
+url: https://logrocket.com
+dependencies:
+  - type: npm
+    name: logrocket
+    example: logrocket

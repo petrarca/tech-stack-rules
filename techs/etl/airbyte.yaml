@@ -1,0 +1,8 @@
+tech: airbyte
+name: Airbyte
+description: Open-source data integration platform for ELT pipelines with a catalog of source and destination connectors.
+url: https://airbyte.com
+dependencies:
+  - type: terraform
+    name: registry.terraform.io/airbytehq/airbyte
+    example: registry.terraform.io/airbytehq/airbyte

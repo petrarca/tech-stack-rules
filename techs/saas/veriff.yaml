@@ -1,0 +1,14 @@
+tech: veriff
+name: Veriff
+description: Veriff -- online identity verification service with web and mobile SDKs.
+url: https://www.veriff.com
+dependencies:
+  - type: npm
+    name: "@veriff/js-sdk"
+    example: "@veriff/js-sdk"
+  - type: npm
+    name: "@veriff/incontext-sdk"
+    example: "@veriff/incontext-sdk"
+  - type: gem
+    name: veriff
+    example: veriff

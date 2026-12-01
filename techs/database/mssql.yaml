@@ -1,0 +1,30 @@
+tech: mssql
+name: SQL Server
+description: Microsoft SQL Server -- a relational database management system using the T-SQL dialect.
+url: https://www.microsoft.com/sql-server
+aliases:
+  - MS SQL
+  - Microsoft SQL Server
+  - MSSQL
+dependencies:
+  - type: gem
+    name: jdbc-mssql
+    example: jdbc-mssql
+  - type: npm
+    name: mssql
+    example: mssql
+  - type: npm
+    name: "@opentelemetry/instrumentation-tedious"
+    example: "@opentelemetry/instrumentation-tedious"
+  - type: nuget
+    name: Microsoft.EntityFrameworkCore.SqlServer
+    example: Microsoft.EntityFrameworkCore.SqlServer
+  - type: nuget
+    name: System.Data.SqlClient
+    example: System.Data.SqlClient
+  - type: nuget
+    name: Microsoft.Data.SqlClient
+    example: Microsoft.Data.SqlClient
+  - type: nuget
+    name: Hangfire.SqlServer
+    example: Hangfire.SqlServer

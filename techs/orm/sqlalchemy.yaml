@@ -1,0 +1,8 @@
+tech: sqlalchemy
+name: SQLAlchemy
+description: SQLAlchemy -- Python SQL toolkit and object-relational mapper.
+url: https://www.sqlalchemy.org
+dependencies:
+  - type: pypi
+    name: SQLAlchemy
+    example: SQLAlchemy

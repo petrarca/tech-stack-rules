@@ -1,0 +1,13 @@
+tech: zoom
+name: Zoom
+description: Video conferencing platform with meeting SDKs and APIs.
+url: https://zoom.us
+dotenv:
+  - ZOOM_
+dependencies:
+  - type: npm
+    name: "@zoom/meetingsdk"
+    example: "@zoom/meetingsdk"
+  - type: terraform.resource
+    name: airbyte_source_zoom
+    example: airbyte_source_zoom

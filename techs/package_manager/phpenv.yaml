@@ -1,0 +1,6 @@
+tech: phpenv
+name: phpenv
+description: phpenv is a version manager for installing and switching between PHP versions.
+url: https://github.com/phpenv/phpenv
+files:
+  - .php-version

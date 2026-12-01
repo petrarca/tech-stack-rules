@@ -1,0 +1,20 @@
+tech: aws.codebuild
+name: AWS Code Build
+description: AWS CodeBuild -- managed build service on AWS that compiles code, runs tests and produces artifacts.
+url: https://aws.amazon.com/codebuild/
+dependencies:
+  - type: npm
+    name: "@aws-sdk/client-codebuild"
+    example: "@aws-sdk/client-codebuild"
+  - type: cargo
+    name: aws-sdk-codebuild
+    example: aws-sdk-codebuild
+  - type: gem
+    name: aws-sdk-codebuild
+    example: aws-sdk-codebuild
+  - type: golang
+    name: github.com/aws/aws-sdk-go-v2/service/codebuild
+    example: github.com/aws/aws-sdk-go-v2/service/codebuild
+  - type: githubAction
+    name: aws-actions/aws-codebuild-run-build
+    example: aws-actions/aws-codebuild-run-build

@@ -1,0 +1,6 @@
+tech: nuget
+name: NuGet
+description: NuGet is the package manager for .NET.
+url: https://www.nuget.org
+files:
+  - .csproj

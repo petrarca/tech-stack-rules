@@ -1,0 +1,8 @@
+tech: teamspeak
+name: Teamspeak
+description: TeamSpeak is a voice-over-IP communication application with a self-hostable server.
+url: https://www.teamspeak.com
+dependencies:
+  - type: docker
+    name: teamspeak
+    example: teamspeak

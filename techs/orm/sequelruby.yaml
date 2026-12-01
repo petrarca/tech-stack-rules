@@ -1,0 +1,8 @@
+tech: sequelruby
+name: Sequel
+description: Sequel -- database toolkit and ORM for Ruby.
+url: https://sequel.jeremyevans.net
+dependencies:
+  - type: gem
+    name: sequel
+    example: sequel

@@ -1,0 +1,14 @@
+tech: jest
+name: Jest
+description: JavaScript testing framework with built-in assertions, mocking and snapshot testing.
+url: https://jestjs.io
+dependencies:
+  - type: npm
+    name: jest
+    example: jest
+  - type: npm
+    name: babel-jest
+    example: babel-jest
+  - type: npm
+    name: jest-cli
+    example: jest-cli

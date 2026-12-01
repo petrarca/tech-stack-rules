@@ -1,0 +1,7 @@
+tech: moq
+name: Moq
+description: Mocking library for .NET.
+url: https://github.com/devlooped/moq
+dependencies:
+  - type: nuget
+    name: Moq

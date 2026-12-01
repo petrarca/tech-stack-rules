@@ -1,0 +1,7 @@
+tech: wasp
+name: Wasp
+description: Full-stack web framework for React, Node.js and Prisma driven by a declarative configuration file (main.wasp).
+url: https://wasp.sh
+files:
+  - main.wasp
+  - main.wasp.ts

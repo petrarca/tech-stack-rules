@@ -1,0 +1,6 @@
+tech: dynatrace
+name: Dynatrace
+description: Observability and application performance monitoring platform for cloud environments.
+url: https://www.dynatrace.com
+dotenv:
+  - DYNATRACE_

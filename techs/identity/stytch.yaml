@@ -1,0 +1,17 @@
+tech: stytch
+name: Stytch
+description: Stytch, a hosted authentication and identity platform (SaaS) with APIs and SDKs.
+url: https://stytch.com
+dependencies:
+  - type: npm
+    name: stytch
+    example: stytch
+  - type: pypi
+    name: stytch
+    example: stytch
+  - type: golang
+    name: github.com/stytchauth/stytch-go/v16
+    example: github.com/stytchauth/stytch-go/v16
+  - type: gem
+    name: stytch
+    example: stytch

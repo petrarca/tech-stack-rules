@@ -1,0 +1,4 @@
+tech: railway.redis
+name: Railway Redis
+description: Redis database provisioned as a service on the Railway hosting platform.
+url: https://docs.railway.com/databases/redis

@@ -1,0 +1,17 @@
+tech: gcp.datastore
+name: Cloud Datastore
+description: Google Cloud managed NoSQL document database (now Firestore in Datastore mode).
+url: https://cloud.google.com/datastore
+dependencies:
+  - type: npm
+    name: "@google-cloud/datastore"
+    example: "@google-cloud/datastore"
+  - type: gem
+    name: google-cloud-datastore
+    example: google-cloud-datastore
+  - type: golang
+    name: cloud.google.com/go/datastore
+    example: cloud.google.com/go/datastore
+  - type: composer
+    name: google/cloud-datastore
+    example: google/cloud-datastore

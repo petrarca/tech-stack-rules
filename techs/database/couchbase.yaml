@@ -1,0 +1,23 @@
+tech: couchbase
+name: Couchbase
+description: Distributed NoSQL document database with key-value access and the SQL++ (N1QL) query language.
+url: https://www.couchbase.com
+dependencies:
+  - type: npm
+    name: couchbase
+    example: couchbase
+  - type: cargo
+    name: couchbase
+    example: couchbase
+  - type: gem
+    name: couchbase
+    example: couchbase
+  - type: terraform
+    name: registry.terraform.io/couchbasecloud/couchbasecapella
+    example: registry.terraform.io/couchbasecloud/couchbasecapella
+  - type: composer
+    name: couchbase/couchbase
+    example: couchbase/couchbase
+  - type: terraform.resource
+    name: airbyte_source_couchbase
+    example: airbyte_source_couchbase

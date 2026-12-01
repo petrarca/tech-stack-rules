@@ -1,0 +1,6 @@
+tech: rubocop
+name: Rubocop
+description: Static code analyzer, linter and formatter for Ruby based on the community style guide.
+url: https://rubocop.org
+files:
+  - .rubocop.yml

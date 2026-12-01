@@ -1,0 +1,11 @@
+tech: apiplatform
+name: Api Platform
+description: API Platform -- PHP framework, built on Symfony, for building REST and GraphQL APIs.
+url: https://api-platform.com
+dependencies:
+  - type: composer
+    name: api-platform/core
+    example: api-platform/core
+  - type: npm
+    name: "@api-platform/client"
+    example: "@api-platform/client"

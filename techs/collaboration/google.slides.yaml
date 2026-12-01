@@ -1,0 +1,11 @@
+tech: google.slides
+name: Google Slides
+description: Google online presentation application, integrated through the Google Slides API.
+url: https://workspace.google.com/products/slides/
+dependencies:
+  - type: npm
+    name: "@googleapis/slides"
+    example: "@googleapis/slides"
+  - type: gem
+    name: google-apis-slides_v1
+    example: google-apis-slides_v1

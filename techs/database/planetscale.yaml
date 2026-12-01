@@ -1,0 +1,8 @@
+tech: planetscale
+name: PlanetScale
+description: Managed serverless MySQL-compatible database platform built on Vitess, with database branching.
+url: https://planetscale.com
+dependencies:
+  - type: githubAction
+    name: planetscale/create-branch-action
+    example: planetscale/create-branch-action

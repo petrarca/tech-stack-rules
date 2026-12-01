@@ -1,0 +1,11 @@
+tech: electron
+name: Electron
+description: Framework for building cross-platform desktop applications with JavaScript, HTML and CSS on Chromium and Node.js.
+url: https://www.electronjs.org
+dependencies:
+  - type: npm
+    name: electron
+    example: electron
+  - type: githubAction
+    name: samuelmeuli/action-electron-builder
+    example: samuelmeuli/action-electron-builder

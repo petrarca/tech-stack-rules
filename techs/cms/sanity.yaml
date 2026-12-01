@@ -1,0 +1,8 @@
+tech: sanity
+name: Sanity
+description: Headless content platform with a customizable open-source editing studio and hosted content APIs.
+url: https://www.sanity.io
+dependencies:
+  - type: npm
+    name: sanity
+    example: sanity

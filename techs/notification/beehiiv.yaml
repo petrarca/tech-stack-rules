@@ -1,0 +1,10 @@
+tech: beehiiv
+name: Beehiiv
+description: Newsletter platform for publishing, growing and monetizing email newsletters, with an API and SDK.
+url: https://www.beehiiv.com
+dotenv:
+  - BEEHIIV_
+dependencies:
+  - type: npm
+    name: "@beehiiv/sdk"
+    example: "@beehiiv/sdk"

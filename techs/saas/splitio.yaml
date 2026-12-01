@@ -1,0 +1,11 @@
+tech: splitio
+name: Split
+description: Split -- feature flag and experimentation service with SDKs for many languages.
+url: https://www.split.io
+dependencies:
+  - type: golang
+    name: github.com/splitio/go-client/v6
+    example: github.com/splitio/go-client/v6
+  - type: gem
+    name: splitclient-rb
+    example: splitclient-rb

@@ -1,0 +1,8 @@
+tech: reacticons
+name: React Icons
+description: React Icons -- package bundling popular icon sets as React components.
+url: https://react-icons.github.io/react-icons/
+dependencies:
+  - type: npm
+    name: react-icons
+    example: react-icons

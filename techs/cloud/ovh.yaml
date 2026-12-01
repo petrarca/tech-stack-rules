@@ -1,0 +1,19 @@
+tech: ovh
+name: OVH
+description: OVHcloud -- French cloud provider offering public cloud, bare-metal servers and web hosting.
+url: https://www.ovhcloud.com
+dotenv:
+  - OVH_
+dependencies:
+  - type: terraform
+    name: registry.terraform.io/ovh/ovh
+    example: registry.terraform.io/ovh/ovh
+  - type: npm
+    name: "@ovh-api/api"
+    example: "@ovh-api/api"
+  - type: npm
+    name: "@ovhcloud/pulumi-ovh"
+    example: "@ovhcloud/pulumi-ovh"
+  - type: composer
+    name: ovh/ovh
+    example: ovh/ovh

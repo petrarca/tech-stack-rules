@@ -1,0 +1,8 @@
+tech: rails
+name: Rails
+description: Ruby on Rails -- server-side MVC web application framework for Ruby.
+url: https://rubyonrails.org
+dependencies:
+  - type: gem
+    name: rails
+    example: rails

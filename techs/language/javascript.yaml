@@ -1,0 +1,7 @@
+tech: javascript
+name: JavaScript
+description: JavaScript is a dynamic programming language standardized as ECMAScript, used in browsers and on servers via Node.js.
+extensions:
+  - .js
+  - .mjs
+  - .cjs

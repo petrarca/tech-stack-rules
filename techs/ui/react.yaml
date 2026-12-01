@@ -1,0 +1,9 @@
+tech: react
+name: React
+description: JavaScript library from Meta for building user interfaces from components.
+url: https://react.dev
+dependencies:
+  - type: npm
+    name: react
+    example: react
+is_primary_tech: true

@@ -1,0 +1,11 @@
+tech: firebase.firestore
+name: Firebase Firestore
+description: Google Firebase managed NoSQL document database with realtime synchronization for mobile and web apps.
+url: https://firebase.google.com/docs/firestore
+dependencies:
+  - type: composer
+    name: google/cloud-firestore
+    example: google/cloud-firestore
+  - type: terraform.resource
+    name: airbyte_destination_firestore
+    example: airbyte_destination_firestore

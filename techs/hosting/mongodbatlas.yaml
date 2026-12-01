@@ -1,0 +1,11 @@
+tech: mongodbatlas
+name: MongoDB Atlas
+description: MongoDB Atlas, the managed cloud database service for MongoDB.
+url: https://www.mongodb.com/atlas
+dependencies:
+  - type: terraform
+    name: registry.terraform.io/mongodb/mongodbatlas
+    example: registry.terraform.io/mongodb/mongodbatlas
+  - type: npm
+    name: "@pulumi/mongodbatlas"
+    example: "@pulumi/mongodbatlas"

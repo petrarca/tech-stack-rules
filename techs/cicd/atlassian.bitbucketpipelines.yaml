@@ -1,0 +1,6 @@
+tech: atlassian.bitbucketpipelines
+name: Bitbucket Pipelines
+description: CI/CD service built into Bitbucket Cloud, configured through bitbucket-pipelines.yml.
+url: https://bitbucket.org/product/features/pipelines
+files:
+  - bitbucket-pipeline.yml

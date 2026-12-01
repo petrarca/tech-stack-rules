@@ -1,0 +1,10 @@
+tech: logsnag
+name: LogSnag
+description: Hosted event tracking and notification service for monitoring product and application events.
+url: https://logsnag.com
+dotenv:
+  - LOGSNAG_
+dependencies:
+  - type: npm
+    name: logsnag
+    example: logsnag

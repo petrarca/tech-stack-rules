@@ -1,0 +1,6 @@
+tech: bash
+name: Bash
+description: Bash is the GNU Unix shell and command language used for interactive use and shell scripting.
+url: https://www.gnu.org/software/bash/
+extensions:
+  - .sh

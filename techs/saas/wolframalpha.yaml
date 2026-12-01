@@ -1,0 +1,10 @@
+tech: wolframalpha
+name: Wolfram Alpha
+description: Wolfram Alpha -- computational knowledge engine offering query APIs.
+url: https://www.wolframalpha.com
+dotenv:
+  - WOLFRAM_
+dependencies:
+  - type: pypi
+    name: wolframalpha
+    example: wolframalpha

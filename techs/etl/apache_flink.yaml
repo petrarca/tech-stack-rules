@@ -1,0 +1,8 @@
+tech: apache_flink
+name: Apache Flink
+description: Open-source distributed engine for stateful stream and batch data processing.
+url: https://flink.apache.org
+dependencies:
+  - type: docker
+    name: apache/flink
+    example: apache/flink

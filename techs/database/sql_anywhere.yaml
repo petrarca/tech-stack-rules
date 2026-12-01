@@ -1,0 +1,17 @@
+tech: sql_anywhere
+name: SQL Anywhere
+description: SAP SQL Anywhere -- an embeddable relational database for mobile, desktop and server applications.
+url: https://www.sap.com/products/data-cloud/sql-anywhere.html
+dependencies:
+  - type: docker
+    name: sap/sqlanywhere
+    example: sap/sqlanywhere
+  - type: npm
+    name: sqlanywhere
+    example: sqlanywhere
+  - type: pypi
+    name: sqlanywhere
+    example: sqlanywhere
+  - type: maven
+    name: com.sap.cloud.db.jdbc:ngdbc
+    example: com.sap.cloud.db.jdbc:ngdbc

@@ -1,0 +1,25 @@
+tech: freshdesk
+name: Freshdesk
+description: Freshworks customer support and help desk ticketing software with a REST API.
+url: https://www.freshworks.com/freshdesk/
+dotenv:
+  - FRESHDESK_
+dependencies:
+  - type: npm
+    name: freshdesk-api
+    example: freshdesk-api
+  - type: npm
+    name: freshdesk
+    example: freshdesk
+  - type: pypi
+    name: freshdesk
+    example: freshdesk
+  - type: gem
+    name: freshdesk_api
+    example: freshdesk_api
+  - type: composer
+    name: freshdesk/freshdesk-php
+    example: freshdesk/freshdesk-php
+  - type: golang
+    name: github.com/freshdesk/freshdesk-go
+    example: github.com/freshdesk/freshdesk-go

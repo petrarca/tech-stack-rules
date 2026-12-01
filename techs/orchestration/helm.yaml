@@ -1,0 +1,16 @@
+tech: helm
+name: Helm
+description: Helm -- package manager for Kubernetes using templated charts.
+url: https://helm.sh
+dependencies:
+  - type: terraform
+    name: registry.terraform.io/hashicorp/helm
+    example: registry.terraform.io/hashicorp/helm
+  - type: gem
+    name: helm-rb
+    example: helm-rb
+  - type: githubAction
+    name: azure/setup-helm
+    example: azure/setup-helm
+files:
+  - Chart.yaml

@@ -1,0 +1,34 @@
+tech: stripe
+name: Stripe
+description: Online payment processing platform with APIs and SDKs for payments, subscriptions and billing.
+url: https://stripe.com
+dotenv:
+  - STRIPE_
+dependencies:
+  - type: npm
+    name: stripe
+    example: stripe
+  - type: composer
+    name: stripe/stripe-php
+    example: stripe/stripe-php
+  - type: composer
+    name: laravel/cashier
+    example: laravel/cashier
+  - type: composer
+    name: omnipay/stripe
+    example: omnipay/stripe
+  - type: composer
+    name: cartalyst/stripe
+    example: cartalyst/stripe
+  - type: gem
+    name: stripe
+    example: stripe
+  - type: gem
+    name: stripe-rails
+    example: stripe-rails
+  - type: gem
+    name: stripe_event
+    example: stripe_event
+  - type: golang
+    name: github.com/stripe/stripe-go
+    example: github.com/stripe/stripe-go

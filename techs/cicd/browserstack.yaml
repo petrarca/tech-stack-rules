@@ -1,0 +1,14 @@
+tech: browserstack
+name: Browserstack
+description: Cloud testing platform that runs web and mobile app tests on real browsers and devices.
+url: https://www.browserstack.com
+dependencies:
+  - type: npm
+    name: browserstack
+    example: browserstack
+  - type: gem
+    name: browserstack-local
+    example: browserstack-local
+files:
+  - browserstack.json
+  - browserstack.yml

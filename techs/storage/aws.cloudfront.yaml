@@ -1,0 +1,31 @@
+tech: aws.cloudfront
+name: AWS CloudFront
+description: Amazon CloudFront, the AWS content delivery network (CDN) service.
+url: https://aws.amazon.com/cloudfront/
+dotenv:
+  - CLOUDFRONT_
+dependencies:
+  - type: npm
+    name: "@aws-cdk/aws-cloudfront"
+    example: "@aws-cdk/aws-cloudfront"
+  - type: npm
+    name: "@aws-sdk/client-cloudfront"
+    example: "@aws-sdk/client-cloudfront"
+  - type: cargo
+    name: aws-sdk-cloudfront
+    example: aws-sdk-cloudfront
+  - type: gem
+    name: aws-sdk-cloudfront
+    example: aws-sdk-cloudfront
+  - type: gem
+    name: cloudfront-signer
+    example: cloudfront-signer
+  - type: golang
+    name: github.com/aws/aws-sdk-go-v2/service/cloudfront
+    example: github.com/aws/aws-sdk-go-v2/service/cloudfront
+  - type: composer
+    name: dreamonkey/laravel-cloudfront-url-signer
+    example: dreamonkey/laravel-cloudfront-url-signer
+  - type: githubAction
+    name: chetan/invalidate-cloudfront-action
+    example: chetan/invalidate-cloudfront-action

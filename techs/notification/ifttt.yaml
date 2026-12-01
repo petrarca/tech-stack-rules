@@ -1,0 +1,6 @@
+tech: ifttt
+name: ifttt
+description: IFTTT (If This Then That) -- web service for connecting apps and devices through trigger-action automations and webhooks.
+url: https://ifttt.com
+dotenv:
+  - IFTTT

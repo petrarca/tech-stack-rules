@@ -1,0 +1,24 @@
+tech: firebase
+name: Firebase
+description: Google's app development platform with hosting, authentication, databases and app distribution services.
+url: https://firebase.google.com
+dotenv:
+  - FIREBASE_
+dependencies:
+  - type: gem
+    name: fastlane-plugin-firebase_app_distribution
+    example: fastlane-plugin-firebase_app_distribution
+  - type: cargo
+    name: firebase-rs
+    example: firebase-rs
+  - type: npm
+    name: firebase
+    example: firebase
+  - type: githubAction
+    name: w9jds/firebase-action
+    example: w9jds/firebase-action
+  - type: githubAction
+    name: wzieba/Firebase-Distribution-Github-Action
+    example: wzieba/Firebase-Distribution-Github-Action
+files:
+  - .firebaserc

@@ -1,0 +1,23 @@
+tech: aws.athena
+name: AWS Athena
+description: AWS serverless interactive query service for analyzing data in Amazon S3 with SQL.
+url: https://aws.amazon.com/athena/
+dependencies:
+  - type: npm
+    name: "@aws-cdk/aws-athena"
+    example: "@aws-cdk/aws-athena"
+  - type: npm
+    name: "@aws-sdk/client-athena"
+    example: "@aws-sdk/client-athena"
+  - type: cargo
+    name: aws-sdk-athena
+    example: aws-sdk-athena
+  - type: gem
+    name: aws-sdk-athena
+    example: aws-sdk-athena
+  - type: golang
+    name: github.com/aws/aws-sdk-go-v2/service/athena
+    example: github.com/aws/aws-sdk-go-v2/service/athena
+  - type: terraform.resource
+    name: airbyte_destination_aws_athena
+    example: airbyte_destination_aws_athena

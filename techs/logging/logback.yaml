@@ -1,0 +1,8 @@
+tech: logback
+name: Logback
+description: Logback is a logging framework for Java and the native implementation of the SLF4J API.
+url: https://logback.qos.ch
+dependencies:
+  - type: maven
+    name: /^ch\.qos\.logback:.*$/
+    example: ch.qos.logback:logback-classic

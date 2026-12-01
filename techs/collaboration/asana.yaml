@@ -1,0 +1,25 @@
+tech: asana
+name: Asana
+description: Hosted work and project management service for teams, with a REST API and client libraries.
+url: https://asana.com
+dotenv:
+  - ASANA_
+dependencies:
+  - type: npm
+    name: asana
+    example: asana
+  - type: pypi
+    name: asana
+    example: asana
+  - type: gem
+    name: asana
+    example: asana
+  - type: composer
+    name: asana/asana
+    example: asana/asana
+  - type: golang
+    name: github.com/Asana/go-asana
+    example: github.com/Asana/go-asana
+  - type: terraform.resource
+    name: airbyte_source_asana
+    example: airbyte_source_asana

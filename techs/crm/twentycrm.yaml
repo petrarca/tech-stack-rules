@@ -1,0 +1,8 @@
+tech: twentycrm
+name: Twenty CRM
+description: Twenty -- open-source CRM application, self-hostable via Docker.
+url: https://github.com/twentyhq/twenty
+dependencies:
+  - type: docker
+    name: twentycrm/twenty
+    example: twentycrm/twenty

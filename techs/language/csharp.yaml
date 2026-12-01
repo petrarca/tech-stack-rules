@@ -1,0 +1,13 @@
+tech: csharp
+name: C#
+description: C# is a statically typed, object-oriented programming language by Microsoft for the .NET platform.
+url: https://learn.microsoft.com/dotnet/csharp/
+extensions:
+  - .cs
+  - .cake
+  - .csx
+  - .linq
+dependencies:
+  - type: nuget
+    name: Microsoft.CSharp
+    example: Microsoft.CSharp

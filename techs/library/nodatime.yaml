@@ -1,0 +1,7 @@
+tech: nodatime
+name: NodaTime
+description: Noda Time, a date and time library for .NET.
+url: https://nodatime.org
+dependencies:
+  - type: nuget
+    name: NodaTime

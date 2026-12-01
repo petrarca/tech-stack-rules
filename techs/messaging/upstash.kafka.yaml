@@ -1,0 +1,9 @@
+tech: upstash.kafka
+name: Upstash Kafka
+description: Upstash Kafka -- serverless managed Apache Kafka service with an HTTP-based client.
+dotenv:
+  - UPSTASH_KAFKA_
+dependencies:
+  - type: npm
+    name: "@upstash/kafka"
+    example: "@upstash/kafka"

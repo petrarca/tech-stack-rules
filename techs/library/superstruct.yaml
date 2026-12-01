@@ -1,0 +1,8 @@
+tech: superstruct
+name: Superstruct
+description: Superstruct, a library for validating data structures in JavaScript and TypeScript.
+url: https://github.com/ianstormtaylor/superstruct
+dependencies:
+  - type: npm
+    name: superstruct
+    example: superstruct

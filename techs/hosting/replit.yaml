@@ -1,0 +1,7 @@
+tech: replit
+name: Replit
+description: Replit, a browser-based development environment and hosting platform.
+url: https://replit.com
+files:
+  - .replit
+  - replit.nix

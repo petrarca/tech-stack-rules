@@ -1,0 +1,11 @@
+tech: h2
+name: H2 Database
+description: Embeddable relational database written in Java, supporting in-memory and file-based modes via JDBC.
+url: https://h2database.com
+dependencies:
+  - type: maven
+    name: com.h2database:h2
+    example: com.h2database:h2
+  - type: gradle
+    name: com.h2database:h2
+    example: com.h2database:h2

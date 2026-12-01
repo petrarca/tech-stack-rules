@@ -1,0 +1,11 @@
+tech: cheshirecat
+name: Cheshire Cat AI
+description: Open-source Python framework for building custom AI agents on top of language models, extensible through plugins.
+url: https://github.com/cheshire-cat-ai/core
+dependencies:
+  - type: pypi
+    name: cheshire-cat-ai
+    example: cheshire-cat-ai
+  - type: docker
+    name: ghcr.io/cheshire-cat-ai/core
+    example: ghcr.io/cheshire-cat-ai/core

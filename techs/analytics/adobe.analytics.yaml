@@ -1,0 +1,10 @@
+tech: adobe.analytics
+name: Adobe Analytics
+description: Adobe Experience Cloud service for web and mobile analytics, with APIs and SDKs for reporting and data collection.
+url: https://business.adobe.com/products/adobe-analytics.html
+dotenv:
+  - ADOBE_ANALYTICS_
+dependencies:
+  - type: npm
+    name: "@adobe/aio-lib-analytics"
+    example: "@adobe/aio-lib-analytics"

@@ -1,0 +1,11 @@
+tech: cockroachdb
+name: CockroachDB
+description: Distributed SQL database with PostgreSQL wire compatibility, designed for horizontal scaling and resilience.
+url: https://www.cockroachlabs.com
+dependencies:
+  - type: terraform
+    name: registry.terraform.io/cockroachdb/cockroach
+    example: registry.terraform.io/cockroachdb/cockroach
+  - type: composer
+    name: nbj/cockroachdb-laravel
+    example: nbj/cockroachdb-laravel

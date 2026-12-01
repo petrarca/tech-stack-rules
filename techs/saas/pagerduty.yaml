@@ -1,0 +1,25 @@
+tech: pagerduty
+name: Pagerduty
+description: PagerDuty -- incident response and on-call management service.
+url: https://www.pagerduty.com
+dotenv:
+  - PAGERDUTY_
+dependencies:
+  - type: npm
+    name: "@pagerduty/pdjs"
+    example: "@pagerduty/pdjs"
+  - type: terraform
+    name: registry.terraform.io/PagerDuty/pagerduty
+    example: registry.terraform.io/PagerDuty/pagerduty
+  - type: cargo
+    name: pagerduty-rs
+    example: pagerduty-rs
+  - type: gem
+    name: pagerduty
+    example: pagerduty
+  - type: composer
+    name: adilbaig/pagerduty
+    example: adilbaig/pagerduty
+  - type: npm
+    name: "@pulumi/pagerduty"
+    example: "@pulumi/pagerduty"

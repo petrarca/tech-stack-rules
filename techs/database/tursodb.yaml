@@ -1,0 +1,10 @@
+tech: tursodb
+name: Turso
+description: Turso -- a managed database platform built on libSQL, a fork of SQLite.
+url: https://turso.tech
+dotenv:
+  - TURSO_
+dependencies:
+  - type: npm
+    name: "@tursodatabase/api"
+    example: "@tursodatabase/api"

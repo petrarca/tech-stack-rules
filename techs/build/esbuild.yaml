@@ -1,0 +1,8 @@
+tech: esbuild
+name: Esbuild
+description: JavaScript and TypeScript bundler and minifier written in Go.
+url: https://esbuild.github.io
+dependencies:
+  - type: npm
+    name: esbuild
+    example: esbuild

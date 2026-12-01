@@ -1,0 +1,11 @@
+tech: browerbase
+name: Browserbase
+description: Cloud service that runs headless browsers for web automation and AI agents, with SDKs for several languages.
+url: https://www.browserbase.com
+dependencies:
+  - type: composer
+    name: "@browserbasehq/sdk"
+    example: "@browserbasehq/sdk"
+  - type: pypi
+    name: browserbase
+    example: browserbase

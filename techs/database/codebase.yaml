@@ -1,0 +1,8 @@
+tech: codebase
+name: Codebase
+description: CodeBase -- an embeddable xBase (dBASE-compatible) database engine library from Sequiter.
+url: https://github.com/MPSystemsServices/CodeBase-for-DBF
+dependencies:
+  - type: nuget
+    name: CodeBase
+    example: CodeBase

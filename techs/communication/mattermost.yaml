@@ -1,0 +1,14 @@
+tech: mattermost
+name: Mattermost
+description: Open-source self-hostable team chat and collaboration platform.
+url: https://mattermost.com
+dependencies:
+  - type: npm
+    name: mattermost-client
+    example: mattermost-client
+  - type: npm
+    name: "@mattermost/client"
+    example: "@mattermost/client"
+  - type: npm
+    name: hubot-matteruser
+    example: hubot-matteruser

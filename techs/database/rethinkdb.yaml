@@ -1,0 +1,20 @@
+tech: rethinkdb
+name: RethinkDB
+description: Open-source JSON document database with realtime change feeds.
+url: https://rethinkdb.com
+dependencies:
+  - type: docker
+    name: rethinkdb
+    example: rethinkdb
+  - type: npm
+    name: rethinkdb
+    example: rethinkdb
+  - type: composer
+    name: danielmewes/php-rql
+    example: danielmewes/php-rql
+  - type: gem
+    name: rethinkdb
+    example: rethinkdb
+  - type: golang
+    name: github.com/rethinkdb/rethinkdb-go
+    example: github.com/rethinkdb/rethinkdb-go

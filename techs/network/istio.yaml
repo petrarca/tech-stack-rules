@@ -1,0 +1,8 @@
+tech: istio
+name: Istio
+description: Open-source service mesh for Kubernetes providing traffic management, security and observability via Envoy proxies.
+url: https://istio.io
+dependencies:
+  - type: docker
+    name: /^(docker\.io\/)?istio\/(pilot|proxyv2)$/
+    example: istio/proxyv2

@@ -1,0 +1,35 @@
+tech: datadome
+name: DataDome
+description: DataDome, a bot protection and online fraud detection service (SaaS).
+url: https://datadome.co
+dependencies:
+  - type: npm
+    name: "@datadome/fraud-sdk-node"
+    example: "@datadome/fraud-sdk-node"
+  - type: npm
+    name: "@datadome/node-module"
+    example: "@datadome/node-module"
+  - type: npm
+    name: "@datadome/react-native-datadome"
+    example: "@datadome/react-native-datadome"
+  - type: npm
+    name: "@datadome/datadome-react-native-navigation"
+    example: "@datadome/datadome-react-native-navigation"
+  - type: pypi
+    name: datadome-fraud-sdk-python
+    example: datadome-fraud-sdk-python
+  - type: composer
+    name: datadome/fraud-sdk-symfony
+    example: datadome/fraud-sdk-symfony
+  - type: composer
+    name: datadome/fraud-sdk-laravel
+    example: datadome/fraud-sdk-laravel
+  - type: gem
+    name: datadome_fraud_sdk_ruby
+    example: datadome_fraud_sdk_ruby
+  - type: golang
+    name: github.com/datadome/fraud-sdk-go-package
+    example: github.com/datadome/fraud-sdk-go-package
+  - type: composer
+    name: DataDomeServiceProvider
+    example: DataDomeServiceProvider

@@ -1,0 +1,14 @@
+tech: unplugin
+name: unplugin
+description: unplugin is a unified plugin system for JavaScript build tools such as Vite, Rollup, webpack and esbuild.
+url: https://github.com/unjs/unplugin
+dependencies:
+  - type: npm
+    name: unplugin-dts
+    example: unplugin-dts
+  - type: npm
+    name: unplugin-icons
+    example: unplugin-icons
+  - type: npm
+    name: unplugin-vue-components
+    example: unplugin-vue-components

@@ -1,0 +1,8 @@
+tech: scaleway.elasticmetal
+name: Scaleway Elastic Metal
+description: Scaleway Elastic Metal, bare-metal servers provisioned on demand from Scaleway.
+url: https://www.scaleway.com/en/elastic-metal/
+dependencies:
+  - type: terraform.resource
+    name: scaleway_baremetal_server
+    example: scaleway_baremetal_server

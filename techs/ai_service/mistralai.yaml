@@ -1,0 +1,25 @@
+tech: mistralai
+name: Mistral AI
+description: Mistral AI -- AI company offering open-weight and hosted large language models through an API.
+url: https://mistral.ai
+dotenv:
+  - MISTRAL
+dependencies:
+  - type: npm
+    name: "@ai-sdk/mistral"
+    example: "@ai-sdk/mistral"
+  - type: npm
+    name: genkitx-mistral
+    example: genkitx-mistral
+  - type: pypi
+    name: mistralai
+    example: mistralai
+  - type: npm
+    name: "@mistralai/mistralai"
+    example: "@mistralai/mistralai"
+  - type: golang
+    name: github.com/gage-technologies/mistral-go
+    example: github.com/gage-technologies/mistral-go
+  - type: pypi
+    name: langchain-mistralai
+    example: langchain-mistralai

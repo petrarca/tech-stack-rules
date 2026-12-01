@@ -1,0 +1,16 @@
+tech: polarsh
+name: Polar
+description: Polar -- an open-source merchant-of-record billing platform for developers selling digital products and subscriptions.
+url: https://polar.sh
+dotenv:
+  - POLARSH_
+dependencies:
+  - type: pypi
+    name: polar-sdk
+    example: polar-sdk
+  - type: composer
+    name: polar-sh/sdk
+    example: polar-sh/sdk
+  - type: golang
+    name: github.com/polarsource/polar-go
+    example: github.com/polarsource/polar-go

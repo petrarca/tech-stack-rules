@@ -1,0 +1,10 @@
+tech: astro
+name: Astro
+description: Astro -- web framework for content-driven websites using an islands architecture and static site generation.
+url: https://astro.build
+dependencies:
+  - type: npm
+    name: astro
+    example: astro
+files:
+  - astro.config.mjs

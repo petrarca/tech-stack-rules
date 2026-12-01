@@ -1,0 +1,11 @@
+tech: google.gmail
+name: Gmail
+description: Google email service, integrated through the Gmail API.
+url: https://workspace.google.com/products/gmail/
+dependencies:
+  - type: npm
+    name: "@googleapis/gmail"
+    example: "@googleapis/gmail"
+  - type: gem
+    name: google-apis-gmail_v1
+    example: google-apis-gmail_v1

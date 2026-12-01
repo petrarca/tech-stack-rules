@@ -1,0 +1,10 @@
+tech: miro
+name: Miro
+description: Hosted online collaborative whiteboard service, with a REST API and SDKs.
+url: https://miro.com
+dotenv:
+  - MIRO_
+dependencies:
+  - type: npm
+    name: "@mirohq/miro-api"
+    example: "@mirohq/miro-api"

@@ -1,0 +1,10 @@
+tech: squareup
+name: Square
+description: Square -- a payment and commerce platform with APIs for payments, orders and point-of-sale.
+url: https://developer.squareup.com
+dotenv:
+  - SQUARE_
+dependencies:
+  - type: composer
+    name: square/square
+    example: square/square

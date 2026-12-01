@@ -1,0 +1,5 @@
+# Detected by java component detector (internal/scanner/components/java/)
+tech: maven
+name: Apache Maven
+description: Build automation and dependency management tool for Java projects, configured through pom.xml.
+url: https://maven.apache.org

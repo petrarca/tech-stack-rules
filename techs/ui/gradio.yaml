@@ -1,0 +1,8 @@
+tech: gradio
+name: Gradio
+description: Python library for building web UIs and demos for machine learning models and data applications.
+url: https://www.gradio.app
+dependencies:
+  - type: pypi
+    name: gradio
+    example: gradio

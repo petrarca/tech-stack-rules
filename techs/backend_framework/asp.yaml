@@ -1,0 +1,9 @@
+tech: asp
+name: ASP
+description: ASP.NET on the .NET Framework (System.Web) -- Microsoft web application framework for Web Forms, MVC and Web API.
+url: https://dotnet.microsoft.com/en-us/apps/aspnet
+dependencies:
+  - type: nuget
+    name: /^Microsoft\.AspNet/
+  - type: nuget
+    name: /^System\.Web/

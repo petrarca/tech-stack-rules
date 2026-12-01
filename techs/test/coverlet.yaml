@@ -1,0 +1,8 @@
+tech: coverlet
+name: Coverlet
+description: Cross-platform code coverage library and tool for .NET.
+url: https://github.com/coverlet-coverage/coverlet
+dependencies:
+  - type: nuget
+    name: /^coverlet\..*/
+    example: coverlet.collector

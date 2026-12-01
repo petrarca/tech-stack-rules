@@ -1,0 +1,11 @@
+tech: discourse
+name: Discourse
+description: Open-source discussion forum and community platform built with Ruby on Rails.
+url: https://www.discourse.org
+dependencies:
+  - type: docker
+    name: bitnami/discourse
+    example: bitnami/discourse
+  - type: docker
+    name: discourse/base
+    example: discourse/base

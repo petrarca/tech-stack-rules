@@ -1,0 +1,8 @@
+tech: webpack
+name: Webpack
+description: Module bundler for JavaScript applications and their assets.
+url: https://webpack.js.org
+dependencies:
+  - type: npm
+    name: webpack
+    example: webpack

@@ -1,0 +1,8 @@
+tech: consul
+name: Consul
+description: HashiCorp tool for service discovery, health checking, key-value configuration and service mesh.
+url: https://github.com/hashicorp/consul
+dependencies:
+  - type: docker
+    name: consul
+    example: consul

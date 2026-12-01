@@ -1,0 +1,44 @@
+tech: keycloak
+name: Keycloak
+description: Keycloak, an open-source identity and access management server supporting OpenID Connect, OAuth 2.0 and SAML.
+url: https://www.keycloak.org
+dotenv:
+  - KEYCLOAK_
+  - KEYCLOAK_
+dependencies:
+  - type: maven
+    name: org.keycloak:keycloak-core
+    example: org.keycloak:keycloak-core
+  - type: maven
+    name: org.keycloak:keycloak-spring-boot-starter
+    example: org.keycloak:keycloak-spring-boot-starter
+  - type: maven
+    name: org.keycloak:keycloak-admin-client
+    example: org.keycloak:keycloak-admin-client
+  - type: npm
+    name: keycloak-js
+    example: keycloak-js
+  - type: npm
+    name: "@keycloak/keycloak-admin-client"
+    example: "@keycloak/keycloak-admin-client"
+  - type: pypi
+    name: python-keycloak
+    example: python-keycloak
+  - type: pypi
+    name: keycloak
+    example: keycloak
+  - type: gem
+    name: keycloak-admin
+    example: keycloak-admin
+  - type: golang
+    name: github.com/keycloak/keycloak-go
+    example: github.com/keycloak/keycloak-go
+  - type: terraform
+    name: registry.terraform.io/mrparkers/keycloak
+    example: registry.terraform.io/mrparkers/keycloak
+  - type: docker
+    name: quay.io/keycloak/keycloak
+    example: quay.io/keycloak/keycloak
+  - type: docker
+    name: keycloak/keycloak
+    example: keycloak/keycloak

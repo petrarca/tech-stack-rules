@@ -1,0 +1,6 @@
+tech: poetry
+name: Poetry
+description: Poetry is a Python dependency management and packaging tool using pyproject.toml and poetry.lock.
+url: https://python-poetry.org
+files:
+  - poetry.lock

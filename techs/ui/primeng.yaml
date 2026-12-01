@@ -1,0 +1,7 @@
+tech: primeng
+name: PrimeNG
+description: UI component library for Angular.
+url: https://primeng.org
+dependencies:
+  - type: npm
+    name: primeng

@@ -1,0 +1,14 @@
+tech: gcp.dialogflow
+name: Cloud Dialogflow
+description: Google Cloud Dialogflow -- conversational AI service for building chatbots and voice agents.
+url: https://cloud.google.com/dialogflow
+dependencies:
+  - type: npm
+    name: "@google-cloud/dialogflow"
+    example: "@google-cloud/dialogflow"
+  - type: golang
+    name: cloud.google.com/go/dialogflow
+    example: cloud.google.com/go/dialogflow
+  - type: composer
+    name: google/cloud-dialogflow
+    example: google/cloud-dialogflow

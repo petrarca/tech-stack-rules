@@ -1,0 +1,9 @@
+tech: exposed
+name: Exposed
+description: Exposed -- Kotlin SQL library and ORM by JetBrains with a typesafe DSL and DAO API.
+url: https://github.com/JetBrains/Exposed
+dependencies:
+  - type: maven
+    name: /^org\.jetbrains\.exposed:/
+  - type: gradle
+    name: /^org\.jetbrains\.exposed:/

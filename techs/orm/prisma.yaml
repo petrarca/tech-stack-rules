@@ -1,0 +1,10 @@
+tech: prisma
+name: Prisma
+description: Prisma -- ORM for Node.js and TypeScript with a declarative schema and generated type-safe client.
+url: https://www.prisma.io
+dependencies:
+  - type: npm
+    name: prisma
+    example: prisma
+files:
+  - schema.prisma

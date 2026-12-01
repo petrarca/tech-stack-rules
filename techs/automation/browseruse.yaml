@@ -1,0 +1,8 @@
+tech: browseruse
+name: Browser Use
+description: Open-source Python library that lets LLM-based AI agents control a web browser.
+url: https://github.com/browser-use/browser-use
+dependencies:
+  - type: pypi
+    name: browser-use
+    example: browser-use

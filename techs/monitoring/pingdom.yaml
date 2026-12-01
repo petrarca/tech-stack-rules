@@ -1,0 +1,10 @@
+tech: pingdom
+name: Pingdom
+description: Website uptime and performance monitoring service.
+url: https://www.pingdom.com
+dotenv:
+  - PINGDOM_
+dependencies:
+  - type: terraform
+    name: registry.terraform.io/russellcardullo/pingdom
+    example: registry.terraform.io/russellcardullo/pingdom

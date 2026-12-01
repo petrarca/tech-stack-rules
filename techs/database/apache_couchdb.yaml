@@ -1,0 +1,11 @@
+tech: apache_couchdb
+name: Apache CouchDB
+description: Document-oriented NoSQL database storing JSON documents, with an HTTP API and multi-master replication.
+url: https://couchdb.apache.org
+dependencies:
+  - type: docker
+    name: apache/couchdb
+    example: apache/couchdb
+  - type: composer
+    name: doctrine/couchdb
+    example: doctrine/couchdb

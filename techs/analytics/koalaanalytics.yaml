@@ -1,0 +1,8 @@
+tech: koalaanalytics
+name: Koala Analytics
+description: Hosted B2B website analytics service identifying visitor accounts and buying intent, with a browser SDK.
+url: https://getkoala.com
+dependencies:
+  - type: npm
+    name: "@getkoala/browser"
+    example: "@getkoala/browser"

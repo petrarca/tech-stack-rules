@@ -1,0 +1,11 @@
+tech: codecov
+name: Codecov
+description: Hosted service that collects and reports code coverage results from CI builds.
+url: https://about.codecov.io
+dependencies:
+  - type: githubAction
+    name: codecov/codecov-action
+    example: codecov/codecov-action
+files:
+  - .codecov.yml
+  - codecov.yml

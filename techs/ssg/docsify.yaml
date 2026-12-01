@@ -1,0 +1,8 @@
+tech: docsify
+name: Docsify
+description: Docsify -- documentation site generator that renders Markdown files in the browser at runtime.
+url: https://docsify.js.org
+dependencies:
+  - type: npm
+    name: docsify-cli
+    example: docsify-cli

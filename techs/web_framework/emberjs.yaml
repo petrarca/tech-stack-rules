@@ -1,0 +1,19 @@
+tech: emberjs
+name: Ember
+description: Ember.js -- opinionated JavaScript framework for building web applications, with Ember CLI and Ember Data.
+url: https://emberjs.com
+dependencies:
+  - type: npm
+    name: ember-cli
+    example: ember-cli
+  - type: npm
+    name: ember
+    example: ember
+  - type: npm
+    name: ember-data
+    example: ember-data
+  - type: npm
+    name: ember-source
+    example: ember-source
+files:
+  - ember-cli-build.js

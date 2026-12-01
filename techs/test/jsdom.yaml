@@ -1,0 +1,11 @@
+tech: jsdom
+name: jsdom
+description: JavaScript implementation of web standards (DOM, HTML) for Node.js, used to test browser code.
+url: https://github.com/jsdom/jsdom
+dependencies:
+  - type: npm
+    name: jsdom
+    example: jsdom
+  - type: npm
+    name: "@types/jsdom"
+    example: "@types/jsdom"

@@ -1,0 +1,13 @@
+tech: airtable
+name: Airtable
+description: Hosted spreadsheet-database hybrid for building collaborative data tables and apps, with a REST API.
+url: https://www.airtable.com
+dotenv:
+  - AIRTABLE_
+dependencies:
+  - type: npm
+    name: airtable
+    example: airtable
+  - type: composer
+    name: sleiman/airtable-php
+    example: sleiman/airtable-php

@@ -1,0 +1,14 @@
+tech: zookeeper
+name: Zookeeper
+description: Apache ZooKeeper -- centralized coordination service for configuration, naming and synchronization in distributed systems.
+url: https://zookeeper.apache.org
+dependencies:
+  - type: cargo
+    name: zookeeper
+    example: zookeeper
+  - type: gem
+    name: zookeeper
+    example: zookeeper
+  - type: composer
+    name: sparkinfluence/zookeeper
+    example: sparkinfluence/zookeeper

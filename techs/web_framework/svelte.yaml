@@ -1,0 +1,20 @@
+tech: svelte
+name: Svelte
+description: Compiler-based JavaScript UI framework that turns .svelte components into efficient JavaScript.
+url: https://svelte.dev
+files:
+  - svelte.config.js
+  - svelte.config.mjs
+  - svelte.config.cjs
+extensions:
+  - .svelte
+dependencies:
+  - type: npm
+    name: svelte
+    example: svelte
+  - type: npm
+    name: "@sveltejs/kit"
+    example: "@sveltejs/kit"
+  - type: npm
+    name: /^@sveltejs/.*/
+    example: "@sveltejs/adapter-auto"

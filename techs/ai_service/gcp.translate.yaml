@@ -1,0 +1,26 @@
+tech: gcp.translate
+name: Google Translate
+description: Google Translate / Google Cloud Translation -- machine translation service and APIs.
+url: https://cloud.google.com/translate
+dependencies:
+  - type: npm
+    name: "@google-cloud/translate"
+    example: "@google-cloud/translate"
+  - type: npm
+    name: google-translate-api-browser
+    example: google-translate-api-browser
+  - type: npm
+    name: "@vitalets/google-translate-api"
+    example: "@vitalets/google-translate-api"
+  - type: npm
+    name: "@iamtraction/google-translate"
+    example: "@iamtraction/google-translate"
+  - type: golang
+    name: cloud.google.com/go/translate
+    example: cloud.google.com/go/translate
+  - type: composer
+    name: google/cloud-translate
+    example: google/cloud-translate
+  - type: pypi
+    name: google-cloud-translate
+    example: google-cloud-translate

@@ -1,0 +1,8 @@
+tech: aws.fargate
+name: AWS Fargate
+description: AWS Fargate, a serverless compute engine for running containers on Amazon ECS and EKS.
+url: https://aws.amazon.com/fargate/
+dependencies:
+  - type: githubAction
+    name: aws-actions/amazon-eks-fargate
+    example: aws-actions/amazon-eks-fargate

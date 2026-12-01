@@ -1,0 +1,10 @@
+tech: tauri
+name: Tauri
+description: Framework for building small cross-platform desktop and mobile apps with a web frontend and a Rust backend.
+url: https://tauri.app
+dependencies:
+  - type: cargo
+    name: tauri
+    example: tauri
+files:
+  - tauri.conf.js

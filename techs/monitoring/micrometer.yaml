@@ -1,0 +1,13 @@
+tech: micrometer
+name: Micrometer
+description: JVM application metrics facade with pluggable monitoring backends.
+url: https://micrometer.io
+aliases:
+  - Micrometer
+dependencies:
+  - type: maven
+    name: io.micrometer:micrometer-core
+    example: io.micrometer:micrometer-core
+  - type: maven
+    name: io.micrometer:micrometer-registry-prometheus
+    example: io.micrometer:micrometer-registry-prometheus

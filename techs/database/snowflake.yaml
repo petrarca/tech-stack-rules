@@ -1,0 +1,23 @@
+tech: snowflake
+name: Snowflake
+description: Cloud data platform and data warehouse service queried with SQL.
+url: https://www.snowflake.com
+dependencies:
+  - type: terraform
+    name: registry.terraform.io/Snowflake-Labs/snowflake
+    example: registry.terraform.io/Snowflake-Labs/snowflake
+  - type: cargo
+    name: snowflake
+    example: snowflake
+  - type: cargo
+    name: rs-snowflake
+    example: rs-snowflake
+  - type: npm
+    name: "@pulumi/snowflake"
+    example: "@pulumi/snowflake"
+  - type: gem
+    name: sequel-snowflake
+    example: sequel-snowflake
+  - type: terraform.resource
+    name: airbyte_destination_snowflake
+    example: airbyte_destination_snowflake

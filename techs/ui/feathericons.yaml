@@ -1,0 +1,14 @@
+tech: feathericons
+name: Feather Icons
+description: Open-source collection of simply designed SVG icons, with React and React Native wrappers.
+url: https://feathericons.com
+dependencies:
+  - type: npm
+    name: feather-icons
+    example: feather-icons
+  - type: npm
+    name: react-feather
+    example: react-feather
+  - type: npm
+    name: react-native-feather
+    example: react-native-feather

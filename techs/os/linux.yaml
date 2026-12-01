@@ -1,0 +1,10 @@
+tech: os_linux
+name: Linux
+description: Open-source Unix-like operating system kernel and the distributions built on it.
+url: https://www.kernel.org
+dotenv:
+  - LINUX
+dependencies:
+  - type: pypi
+    name: systemd
+    example: systemd

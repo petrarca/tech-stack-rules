@@ -1,0 +1,4 @@
+tech: azure.aks
+name: Azure Kubernetes
+description: Azure Kubernetes Service (AKS), the Microsoft Azure managed Kubernetes service.
+url: https://azure.microsoft.com/en-us/products/kubernetes-service

@@ -1,0 +1,8 @@
+tech: picocli
+name: picocli
+description: picocli is a Java library for building command-line applications with annotation-based argument parsing.
+url: https://picocli.info
+dependencies:
+  - type: maven
+    name: info.picocli:picocli
+    example: info.picocli:picocli

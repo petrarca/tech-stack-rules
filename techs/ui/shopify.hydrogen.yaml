@@ -1,0 +1,8 @@
+tech: shopify.hydrogen
+name: Shopify Hydrogen
+description: Shopify React-based framework for building headless commerce storefronts.
+url: https://hydrogen.shopify.dev
+dependencies:
+  - type: npm
+    name: "@shopify/hydrogen"
+    example: "@shopify/hydrogen"

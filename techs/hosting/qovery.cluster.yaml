@@ -1,0 +1,8 @@
+tech: qovery.cluster
+name: Qovery Cluster
+description: Qovery cluster, a Kubernetes cluster managed by the Qovery deployment platform on the user's cloud account.
+url: https://www.qovery.com/docs/configuration/clusters
+dependencies:
+  - type: terraform.resource
+    name: qovery_cluster
+    example: qovery_cluster

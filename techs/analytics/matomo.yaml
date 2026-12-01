@@ -1,0 +1,13 @@
+tech: matomo
+name: Matomo
+description: Open-source web analytics platform written in PHP, self-hostable or available as a hosted service.
+url: https://matomo.org
+dotenv:
+  - MATOMO
+dependencies:
+  - type: docker
+    name: matomo
+    example: matomo
+  - type: docker
+    name: bitnami/matomo
+    example: bitnami/matomo

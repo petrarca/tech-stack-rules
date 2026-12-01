@@ -1,0 +1,17 @@
+tech: mergedev
+name: Merge.dev
+description: Merge -- unified API platform for integrating with HR, ATS, accounting, CRM and other SaaS categories.
+url: https://www.merge.dev
+dependencies:
+  - type: pypi
+    name: MergePythonClient
+    example: MergePythonClient
+  - type: pypi
+    name: MergePythonSDK
+    example: MergePythonSDK
+  - type: golang
+    name: github.com/merge-api/merge-go-client
+    example: github.com/merge-api/merge-go-client
+  - type: gem
+    name: merge_ruby_client
+    example: merge_ruby_client

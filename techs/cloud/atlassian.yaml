@@ -1,0 +1,8 @@
+tech: atlassian
+name: Atlassian
+description: Atlassian cloud products (Jira, Confluence, Bitbucket) and their APIs.
+url: https://www.atlassian.com
+dependencies:
+  - type: pypi
+    name: atlassian-python-api
+    example: atlassian-python-api

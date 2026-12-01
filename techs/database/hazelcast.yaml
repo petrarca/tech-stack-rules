@@ -1,0 +1,9 @@
+tech: hazelcast
+name: Hazelcast
+description: Distributed in-memory data grid and computing platform for Java and other languages.
+url: https://hazelcast.com
+dependencies:
+  - type: maven
+    name: com.hazelcast:hazelcast
+  - type: maven
+    name: com.hazelcast:hazelcast-client

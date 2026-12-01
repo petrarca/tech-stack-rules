@@ -1,0 +1,20 @@
+tech: neondb
+name: NeonDB
+description: Neon -- a serverless PostgreSQL service with separated storage and compute and database branching.
+url: https://neon.tech
+dependencies:
+  - type: npm
+    name: "@neondatabase/serverless"
+    example: "@neondatabase/serverless"
+  - type: npm
+    name: "@neondatabase/api-client"
+    example: "@neondatabase/api-client"
+  - type: npm
+    name: "@prisma/adapter-neon"
+    example: "@prisma/adapter-neon"
+  - type: docker
+    name: neondatabase/neon
+    example: neondatabase/neon
+  - type: pypi
+    name: neon-api
+    example: neon-api

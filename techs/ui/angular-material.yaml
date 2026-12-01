@@ -1,0 +1,9 @@
+tech: angular-material
+name: Angular Material
+description: Material Design UI component library and Component Dev Kit (CDK) for Angular.
+url: https://github.com/angular/components
+dependencies:
+  - type: npm
+    name: "@angular/material"
+  - type: npm
+    name: "@angular/cdk"

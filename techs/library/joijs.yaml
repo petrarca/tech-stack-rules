@@ -1,0 +1,8 @@
+tech: joijs
+name: Joi
+description: Joi, a schema description and data validation library for JavaScript.
+url: https://joi.dev
+dependencies:
+  - type: npm
+    name: joi
+    example: joi

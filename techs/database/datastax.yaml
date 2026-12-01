@@ -1,0 +1,14 @@
+tech: datastax
+name: Datastax
+description: DataStax Astra DB -- a managed database service built on Apache Cassandra, with vector search support.
+url: https://www.ibm.com/products/datastax
+dependencies:
+  - type: terraform
+    name: registry.terraform.io/datastax/astra
+    example: registry.terraform.io/datastax/astra
+  - type: terraform.resource
+    name: airbyte_destination_astra
+    example: airbyte_destination_astra
+  - type: composer
+    name: datastax/php-driver
+    example: datastax/php-driver

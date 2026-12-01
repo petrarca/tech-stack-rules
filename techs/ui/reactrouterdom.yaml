@@ -1,0 +1,11 @@
+tech: reactrouterdom
+name: React Router
+description: Routing library for React applications, covering client-side routing and framework features.
+url: https://reactrouter.com
+dependencies:
+  - type: npm
+    name: react-router-dom
+    example: react-router-dom
+  - type: npm
+    name: react-router
+    example: react-router

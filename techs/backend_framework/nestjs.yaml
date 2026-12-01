@@ -1,0 +1,10 @@
+tech: nestjs
+name: NestJS
+description: NestJS -- TypeScript framework for building server-side Node.js applications with a modular architecture.
+url: https://nestjs.com
+dependencies:
+  - type: npm
+    name: "@nestjs/cli"
+    example: "@nestjs/cli"
+files:
+  - nest-cli.json

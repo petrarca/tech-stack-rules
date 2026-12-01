@@ -1,0 +1,130 @@
+tech: opentelemetry
+name: OpenTelemetry
+description: Vendor-neutral CNCF observability framework of APIs, SDKs and tools for generating and exporting traces, metrics and logs.
+url: https://opentelemetry.io
+dotenv:
+  - OTEL_
+dependencies:
+  - type: npm
+    name: "@opentelemetry/core"
+    example: "@opentelemetry/core"
+  - type: npm
+    name: "@opentelemetry/api"
+    example: "@opentelemetry/api"
+  - type: npm
+    name: "@opentelemetry/sdk-node"
+    example: "@opentelemetry/sdk-node"
+  - type: npm
+    name: "@opentelemetry/semantic-conventions"
+    example: "@opentelemetry/semantic-conventions"
+  - type: npm
+    name: "@sentry/opentelemetry-node"
+    example: "@sentry/opentelemetry-node"
+  - type: docker
+    name: otel/opentelemetry-collector-contrib
+    example: otel/opentelemetry-collector-contrib
+  - type: docker
+    name: otel/opentelemetry-collector
+    example: otel/opentelemetry-collector
+  - type: docker
+    name: otel/opentelemetry-operator
+    example: otel/opentelemetry-operator
+  - type: golang
+    name: go.opentelemetry.io/otel
+    example: go.opentelemetry.io/otel
+  - type: composer
+    name: open-telemetry/sdk
+    example: open-telemetry/sdk
+  - type: pypi
+    name: opentelemetry-distro
+    example: opentelemetry-distro
+  - type: pypi
+    name: opentelemetry-api
+    example: opentelemetry-api
+  - type: pypi
+    name: opentelemetry-sdk
+    example: opentelemetry-sdk
+  - type: pypi
+    name: opentelemetry-exporter-otlp
+    example: opentelemetry-exporter-otlp
+  - type: pypi
+    name: opentelemetry-exporter-jaeger
+    example: opentelemetry-exporter-jaeger
+  - type: pypi
+    name: opentelemetry-exporter-prometheus
+    example: opentelemetry-exporter-prometheus
+  - type: pypi
+    name: opentelemetry-instrumentation
+    example: opentelemetry-instrumentation
+  - type: pypi
+    name: opentelemetry-instrumentation-flask
+    example: opentelemetry-instrumentation-flask
+  - type: pypi
+    name: opentelemetry-instrumentation-django
+    example: opentelemetry-instrumentation-django
+  - type: pypi
+    name: opentelemetry-instrumentation-fastapi
+    example: opentelemetry-instrumentation-fastapi
+  - type: pypi
+    name: opentelemetry-instrumentation-requests
+    example: opentelemetry-instrumentation-requests
+  - type: pypi
+    name: opentelemetry-instrumentation-sqlalchemy
+    example: opentelemetry-instrumentation-sqlalchemy
+  - type: pypi
+    name: opentelemetry-instrumentation-celery
+    example: opentelemetry-instrumentation-celery
+  - type: pypi
+    name: opentelemetry-instrumentation-psycopg2
+    example: opentelemetry-instrumentation-psycopg2
+  - type: maven
+    name: io.opentelemetry.instrumentation:opentelemetry-instrumentation-bom
+    example: io.opentelemetry.instrumentation:opentelemetry-instrumentation-bom
+  - type: maven
+    name: io.opentelemetry:opentelemetry-api
+    example: io.opentelemetry:opentelemetry-api
+  - type: maven
+    name: io.opentelemetry:opentelemetry-sdk
+    example: io.opentelemetry:opentelemetry-sdk
+  - type: maven
+    name: io.opentelemetry:opentelemetry-exporter-otlp
+    example: io.opentelemetry:opentelemetry-exporter-otlp
+  - type: maven
+    name: io.opentelemetry.semconv:opentelemetry-semconv
+    example: io.opentelemetry.semconv:opentelemetry-semconv
+  - type: maven
+    name: io.opentelemetry:opentelemetry-javaagent
+    example: io.opentelemetry:opentelemetry-javaagent
+  - type: gem
+    name: opentelemetry-sdk
+    example: opentelemetry-sdk
+  - type: gem
+    name: sentry-opentelemetry
+    example: sentry-opentelemetry
+  - type: cargo
+    name: opentelemetry
+    example: opentelemetry
+  - type: githubAction
+    name: plengauer/Thoth
+    example: plengauer/Thoth
+  - type: golang
+    name: github.com/getsentry/sentry-go/otel
+    example: github.com/getsentry/sentry-go/otel
+  - type: nuget
+    name: OpenTelemetry.Exporter.OpenTelemetryProtocol
+    example: OpenTelemetry.Exporter.OpenTelemetryProtocol
+  - type: nuget
+    name: OpenTelemetry.Extensions.Hosting
+    example: OpenTelemetry.Extensions.Hosting
+  - type: nuget
+    name: OpenTelemetry.Instrumentation.AspNetCore
+    example: OpenTelemetry.Instrumentation.AspNetCore
+  - type: nuget
+    name: OpenTelemetry.Instrumentation.GrpcNetClient
+    example: OpenTelemetry.Instrumentation.GrpcNetClient
+  - type: nuget
+    name: OpenTelemetry.Instrumentation.Http
+    example: OpenTelemetry.Instrumentation.Http
+  - type: nuget
+    name: OpenTelemetry.Instrumentation.Runtime
+    example: OpenTelemetry.Instrumentation.Runtime

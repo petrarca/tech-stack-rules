@@ -1,0 +1,6 @@
+tech: yarn
+name: Yarn
+description: Yarn is a package manager for Node.js and JavaScript projects.
+url: https://yarnpkg.com
+files:
+  - yarn.lock

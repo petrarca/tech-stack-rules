@@ -1,0 +1,11 @@
+tech: apachetika
+name: Tika
+description: Apache Tika is a Java toolkit for detecting and extracting text and metadata from many file formats.
+url: https://tika.apache.org
+dependencies:
+  - type: docker
+    name: apache/tika
+    example: apache/tika
+  - type: pypi
+    name: tika
+    example: tika

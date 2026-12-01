@@ -1,0 +1,17 @@
+tech: kaniko
+name: Kaniko
+description: Builds container images from a Dockerfile inside a container or cluster, without a Docker daemon.
+url: https://github.com/GoogleContainerTools/kaniko
+aliases:
+  - Kaniko
+dependencies:
+  - type: docker
+    name: gcr.io/kaniko-project/executor
+    example: gcr.io/kaniko-project/executor
+content:
+  - pattern: 'gcr\.io/kaniko-project/executor'
+    files:
+      - "*.yaml"
+      - "*.yml"
+      - .gitlab-ci.yml
+      - .gitlab-ci.yaml

@@ -1,0 +1,4 @@
+tech: healthchecksio
+name: Healthchecks.io
+description: Cron job and scheduled task monitoring service that alerts when expected pings do not arrive.
+url: https://healthchecks.io

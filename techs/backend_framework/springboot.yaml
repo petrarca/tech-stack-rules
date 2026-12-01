@@ -1,0 +1,11 @@
+tech: springboot
+name: Spring Boot
+description: Spring Boot -- convention-over-configuration framework for building stand-alone Spring applications on the JVM.
+url: https://spring.io/projects/spring-boot
+dependencies:
+  - type: maven
+    name: /^org\.springframework\.boot:.*/
+    example: org.springframework.boot:spring-boot-starter
+  - type: docker
+    name: springboot
+    example: springboot

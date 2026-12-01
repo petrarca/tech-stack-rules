@@ -1,0 +1,6 @@
+tech: nvm
+name: nvm
+description: nvm (Node Version Manager) is a shell script for installing and switching between Node.js versions.
+url: https://github.com/nvm-sh/nvm
+files:
+  - .nvmrc

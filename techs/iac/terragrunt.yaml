@@ -1,0 +1,7 @@
+tech: terragrunt
+name: Terragrunt
+description: Thin wrapper around Terraform/OpenTofu for keeping configurations DRY and managing multiple modules and environments.
+url: https://github.com/gruntwork-io/terragrunt
+files:
+  - terragrunt.hcl
+  - terragrunt.hcl.json

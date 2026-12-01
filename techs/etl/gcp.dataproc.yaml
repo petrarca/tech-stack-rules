@@ -1,0 +1,14 @@
+tech: gcp.dataproc
+name: Cloud Dataproc
+description: Managed Google Cloud service for running Apache Spark and Hadoop clusters.
+url: https://cloud.google.com/dataproc
+dependencies:
+  - type: npm
+    name: "@google-cloud/dataproc"
+    example: "@google-cloud/dataproc"
+  - type: golang
+    name: cloud.google.com/go/dataproc
+    example: cloud.google.com/go/dataproc
+  - type: composer
+    name: google/cloud-dataproc
+    example: google/cloud-dataproc

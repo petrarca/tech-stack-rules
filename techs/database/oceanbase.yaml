@@ -1,0 +1,8 @@
+tech: oceanbase
+name: Oceanbase
+description: Distributed relational database with MySQL compatibility, developed by Ant Group.
+url: https://www.oceanbase.com
+dependencies:
+  - type: docker
+    name: oceanbase/oceanbase-ce
+    example: oceanbase/oceanbase-ce

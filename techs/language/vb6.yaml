@@ -1,0 +1,12 @@
+tech: vb6
+name: Visual Basic 6.0
+description: Visual Basic 6.0 is Microsoft's legacy event-driven programming language and IDE for COM-based Windows applications.
+url: https://learn.microsoft.com/en-us/previous-versions/visualstudio/visual-basic-6/visual-basic-6.0-documentation
+aliases:
+  - VB6
+  - Visual Basic 6
+extensions:
+  - .vbp
+  - .frm
+  - .bas
+  - .cls

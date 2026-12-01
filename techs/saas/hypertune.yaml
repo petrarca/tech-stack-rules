@@ -1,0 +1,8 @@
+tech: hypertune
+name: Hypertune
+description: Hypertune -- type-safe feature flag, A/B testing and configuration service for TypeScript.
+url: https://www.hypertune.com
+dependencies:
+  - type: npm
+    name: hypertune
+    example: hypertune

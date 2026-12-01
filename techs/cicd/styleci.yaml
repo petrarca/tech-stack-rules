@@ -1,0 +1,7 @@
+tech: styleci
+name: StyleCI
+description: Hosted service that checks and fixes PHP code style on repositories, configured through .styleci.yml.
+url: https://styleci.io
+files:
+  - .styleci.yml
+  - .styleci.yaml

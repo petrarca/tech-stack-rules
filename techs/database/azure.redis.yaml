@@ -1,0 +1,17 @@
+tech: azure.redis
+name: Azure Redis
+description: Microsoft Azure managed Redis-compatible in-memory cache service.
+url: https://azure.microsoft.com/en-us/products/cache
+dependencies:
+  - type: gem
+    name: azure_mgmt_redis
+    example: azure_mgmt_redis
+  - type: cargo
+    name: azure_mgmt_redis
+    example: azure_mgmt_redis
+  - type: npm
+    name: "@azure/arm-redis"
+    example: "@azure/arm-redis"
+  - type: golang
+    name: github.com/Azure/azure-sdk-for-go/sdk/resourcemanager/redis/armredis/v2
+    example: github.com/Azure/azure-sdk-for-go/sdk/resourcemanager/redis/armredis/v2

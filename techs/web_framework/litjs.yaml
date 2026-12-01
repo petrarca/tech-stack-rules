@@ -1,0 +1,8 @@
+tech: litjs
+name: Lit
+description: Lit -- JavaScript library from Google for building fast, lightweight web components.
+url: https://lit.dev
+dependencies:
+  - type: npm
+    name: lit
+    example: lit

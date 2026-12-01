@@ -1,0 +1,11 @@
+tech: payloadcms
+name: Payload
+description: Open-source headless content management system and application framework built with TypeScript and Node.js.
+url: https://payloadcms.com
+dependencies:
+  - type: npm
+    name: payload
+    example: payload
+  - type: npm
+    name: "@payload/plugin-seo"
+    example: "@payload/plugin-seo"

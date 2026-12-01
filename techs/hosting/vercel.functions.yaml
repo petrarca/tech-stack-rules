@@ -1,0 +1,11 @@
+tech: vercel.functions
+name: Vercel Functions
+description: Vercel Functions, the serverless function runtime of the Vercel hosting platform.
+url: https://vercel.com/docs/functions
+dependencies:
+  - type: npm
+    name: "@vercel/functions"
+    example: "@vercel/functions"
+  - type: npm
+    name: "@vercel/og"
+    example: "@vercel/og"

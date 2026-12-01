@@ -1,0 +1,20 @@
+tech: aws.efs
+name: AWS File System
+description: Amazon EFS (Elastic File System), the AWS managed network file system service.
+url: https://aws.amazon.com/efs/
+dependencies:
+  - type: npm
+    name: "@aws-cdk/aws-efs"
+    example: "@aws-cdk/aws-efs"
+  - type: npm
+    name: "@aws-sdk/client-efs"
+    example: "@aws-sdk/client-efs"
+  - type: cargo
+    name: aws-sdk-efs
+    example: aws-sdk-efs
+  - type: gem
+    name: aws-sdk-efs
+    example: aws-sdk-efs
+  - type: golang
+    name: github.com/aws/aws-sdk-go-v2/service/efs
+    example: github.com/aws/aws-sdk-go-v2/service/efs

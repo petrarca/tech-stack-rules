@@ -1,0 +1,16 @@
+tech: docker
+name: Docker
+description: Platform for building, shipping and running applications in containers, including Dockerfiles, Docker Engine and Compose.
+url: https://www.docker.com
+dependencies:
+  - type: githubAction
+    name: docker/login-action
+    example: docker/login-action
+  - type: npm
+    name: "@pulumi/docker"
+    example: "@pulumi/docker"
+files:
+  - .dockerignore
+  - Dockerfile
+  - docker-compose.yml
+  - docker-compose.yaml

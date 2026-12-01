@@ -1,0 +1,6 @@
+# Detected by dotnet component detector (internal/scanner/components/dotnet/)
+tech: dotnet
+name: .NET
+description: Microsoft's cross-platform developer platform and runtime for C#, F# and Visual Basic applications.
+url: https://dotnet.microsoft.com
+is_primary_tech: true

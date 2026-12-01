@@ -1,0 +1,20 @@
+tech: lemonsqueezy
+name: Lemon Squeezy
+description: Merchant-of-record payment and subscription platform for selling digital products and software.
+url: https://www.lemonsqueezy.com
+dotenv:
+  - LEMON_SQUEEZY_
+  - LEMONSQUEEZY_
+dependencies:
+  - type: npm
+    name: lemonsqueezy.ts
+    example: lemonsqueezy.ts
+  - type: gem
+    name: lemonsqueezy
+    example: lemonsqueezy
+  - type: golang
+    name: github.com/NdoleStudio/lemonsqueezy-go
+    example: github.com/NdoleStudio/lemonsqueezy-go
+  - type: composer
+    name: lemonsqueezy/laravel
+    example: lemonsqueezy/laravel

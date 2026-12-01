@@ -1,0 +1,11 @@
+tech: parceljs
+name: Parcel
+description: Zero-configuration bundler for web applications.
+url: https://parceljs.org
+dependencies:
+  - type: npm
+    name: parcel
+    example: parcel
+  - type: npm
+    name: "@parcel/core"
+    example: "@parcel/core"

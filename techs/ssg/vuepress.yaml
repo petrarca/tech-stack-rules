@@ -1,0 +1,13 @@
+tech: vuepress
+name: VuePress
+description: VuePress -- Vue-powered static site generator for documentation.
+url: https://vuepress.vuejs.org
+dependencies:
+  - type: npm
+    name: vuepress
+    example: vuepress
+  - type: npm
+    name: "@vuepress/core"
+    example: "@vuepress/core"
+files:
+  - .vuepress

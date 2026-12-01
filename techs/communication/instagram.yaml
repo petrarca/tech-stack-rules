@@ -1,0 +1,6 @@
+tech: instagram
+name: Instagram
+description: Meta's photo and video sharing social network and its APIs.
+url: https://www.instagram.com
+dotenv:
+  - INSTAGRAM_

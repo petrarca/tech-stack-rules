@@ -1,0 +1,17 @@
+tech: bootstrapicons
+name: Bootstrap Icons
+description: Open-source SVG icon library from the Bootstrap project.
+url: https://icons.getbootstrap.com
+dependencies:
+  - type: npm
+    name: bootstrap-icons
+    example: bootstrap-icons
+  - type: npm
+    name: react-bootstrap-icons
+    example: react-bootstrap-icons
+  - type: npm
+    name: "@iconify-json/bi"
+    example: "@iconify-json/bi"
+  - type: npm
+    name: svelte-bootstrap-icons
+    example: svelte-bootstrap-icons

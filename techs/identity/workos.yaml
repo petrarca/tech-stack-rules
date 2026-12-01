@@ -1,0 +1,31 @@
+tech: workos
+name: WorkOS
+description: WorkOS, a developer platform (SaaS) providing APIs for enterprise SSO, directory sync and user management.
+url: https://workos.com
+dotenv:
+  - WORKOS_
+dependencies:
+  - type: npm
+    name: "@workos-inc/node"
+    example: "@workos-inc/node"
+  - type: golang
+    name: github.com/workos/workos-go
+    example: github.com/workos/workos-go
+  - type: gem
+    name: workos
+    example: workos
+  - type: gem
+    name: omniauth-workos
+    example: omniauth-workos
+  - type: gem
+    name: ueberauth_workos
+    example: ueberauth_workos
+  - type: pypi
+    name: workos
+    example: workos
+  - type: composer
+    name: workos/workos-php
+    example: workos/workos-php
+  - type: pypi
+    name: django-workos
+    example: django-workos

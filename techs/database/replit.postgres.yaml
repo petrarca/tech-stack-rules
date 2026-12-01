@@ -1,0 +1,4 @@
+tech: replit.postgres
+name: Replit Postgres
+description: PostgreSQL database provisioned for applications on the Replit platform.
+url: https://docs.replit.com/features/data-and-storage/sql-database

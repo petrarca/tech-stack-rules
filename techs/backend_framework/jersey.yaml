@@ -1,0 +1,15 @@
+tech: jersey
+name: Jersey
+description: Eclipse Jersey -- reference implementation of JAX-RS (Jakarta RESTful Web Services) for Java.
+url: https://eclipse-ee4j.github.io/jersey/
+aliases:
+  - JAX-RS
+  - Jersey (JAX-RS)
+dependencies:
+  - type: maven
+    name: /^org\.glassfish\.jersey\./
+    example: org.glassfish.jersey.core:jersey-server
+  - type: maven
+    name: jakarta.ws.rs:jakarta.ws.rs-api
+  - type: maven
+    name: javax.ws.rs:javax.ws.rs-api

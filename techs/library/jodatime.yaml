@@ -1,0 +1,7 @@
+tech: jodatime
+name: JodaTime
+description: Joda-Time, a date and time library for Java.
+url: https://www.joda.org/joda-time/
+dependencies:
+  - type: maven
+    name: joda-time:joda-time

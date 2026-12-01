@@ -1,0 +1,8 @@
+tech: sandpackeditor
+name: Sandpack
+description: CodeSandbox toolkit of React components for embedding live, editable code playgrounds in web pages.
+url: https://sandpack.codesandbox.io
+dependencies:
+  - type: npm
+    name: "@codesandbox/sandpack-react"
+    example: "@codesandbox/sandpack-react"

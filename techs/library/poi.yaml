@@ -1,0 +1,8 @@
+tech: poi
+name: POI
+description: Apache POI, a Java library for reading and writing Microsoft Office file formats.
+url: https://poi.apache.org
+dependencies:
+  - type: maven
+    name: /^org\.apache\.poi:.*$/
+    example: org.apache.poi:poi

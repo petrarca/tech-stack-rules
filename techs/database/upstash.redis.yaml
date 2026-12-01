@@ -1,0 +1,10 @@
+tech: upstash.redis
+name: Upstash Redis
+description: Upstash serverless Redis-compatible database accessed over HTTP.
+url: https://upstash.com
+dotenv:
+  - UPSTASH_REDIS_
+dependencies:
+  - type: npm
+    name: "@upstash/redis"
+    example: "@upstash/redis"

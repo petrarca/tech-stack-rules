@@ -1,0 +1,6 @@
+tech: revenuecat
+name: RevenueCat
+description: In-app purchase and subscription management service for mobile apps.
+url: https://www.revenuecat.com
+dotenv:
+  - REVENUECAT_

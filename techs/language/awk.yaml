@@ -1,0 +1,8 @@
+tech: awk
+name: AWK
+description: AWK is a pattern-scanning and text-processing language standardized in POSIX, with implementations such as gawk and mawk.
+extensions:
+  - .awk
+  - .gawk
+  - .mawk
+  - .nawk

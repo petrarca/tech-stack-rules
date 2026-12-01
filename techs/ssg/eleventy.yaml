@@ -1,0 +1,15 @@
+tech: eleventy
+name: Eleventy
+description: Eleventy (11ty) -- JavaScript static site generator supporting multiple template languages.
+url: https://www.11ty.dev
+dependencies:
+  - type: npm
+    name: "@11ty/eleventy"
+    example: "@11ty/eleventy"
+  - type: githubAction
+    name: TartanLlama/actions-eleventy
+    example: TartanLlama/actions-eleventy
+files:
+  - .eleventy.js
+  - eleventy.config.js
+  - eleventy.config.cjs

@@ -1,0 +1,23 @@
+tech: drupal
+name: Drupal
+description: Drupal -- open-source PHP content management framework built on Symfony components, known for structured content types, granular access control and Composer-managed modules.
+url: https://www.drupal.org
+dependencies:
+  - type: docker
+    name: drupal
+    example: drupal
+  - type: composer
+    name: drupal/core
+    example: drupal/core
+  - type: composer
+    name: drupal/core-recommended
+    example: drupal/core-recommended
+  - type: composer
+    name: drupal/drupal-extension
+    example: drupal/drupal-extension
+  - type: composer
+    name: webflo/drupal-finder
+    example: webflo/drupal-finder
+  - type: composer
+    name: mglaman/phpstan-drupal
+    example: mglaman/phpstan-drupal

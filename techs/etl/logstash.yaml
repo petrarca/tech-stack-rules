@@ -1,0 +1,32 @@
+tech: logstash
+name: Logstash
+description: Server-side data processing pipeline of the Elastic Stack that ingests, transforms and ships logs and events.
+url: https://www.elastic.co/logstash
+dependencies:
+  - type: docker
+    name: logstash
+    example: logstash
+  - type: npm
+    name: bunyan-logstash-tcp
+    example: bunyan-logstash-tcp
+  - type: gem
+    name: logstash-event
+    example: logstash-event
+  - type: gem
+    name: logstash-logger
+    example: logstash-logger
+  - type: gem
+    name: logstash-output-sqs
+    example: logstash-output-sqs
+  - type: gem
+    name: logstash-filter-translate
+    example: logstash-filter-translate
+  - type: gem
+    name: logstash-output-stastd
+    example: logstash-output-stastd
+  - type: golang
+    name: github.com/elastic/beats/libbeat/outputs/logstash
+    example: github.com/elastic/beats/libbeat/outputs/logstash
+  - type: golang
+    name: github.com/bshuster-repo/logrus-logstash-hook
+    example: github.com/bshuster-repo/logrus-logstash-hook

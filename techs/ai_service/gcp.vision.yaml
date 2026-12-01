@@ -1,0 +1,17 @@
+tech: gcp.vision
+name: Cloud Vision
+description: Google Cloud Vision API -- image analysis service for labeling, OCR and object detection.
+url: https://cloud.google.com/vision
+dependencies:
+  - type: npm
+    name: "@google-cloud/vision"
+    example: "@google-cloud/vision"
+  - type: golang
+    name: cloud.google.com/go/vision
+    example: cloud.google.com/go/vision
+  - type: composer
+    name: google/cloud-vision
+    example: google/cloud-vision
+  - type: pypi
+    name: google-cloud-vision
+    example: google-cloud-vision

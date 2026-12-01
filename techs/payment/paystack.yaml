@@ -1,0 +1,6 @@
+tech: paystack
+name: Paystack
+description: Payment processing service for African businesses, with APIs for online and offline payments.
+url: https://paystack.com
+dotenv:
+  - PAYSTACK_

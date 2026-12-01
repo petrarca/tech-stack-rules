@@ -1,0 +1,8 @@
+tech: sas
+name: SAS
+description: SAS -- analytics software suite; detected through the SAS Viya platform client libraries.
+url: https://www.sas.com
+dependencies:
+  - type: pypi
+    name: sasviya
+    example: sasviya

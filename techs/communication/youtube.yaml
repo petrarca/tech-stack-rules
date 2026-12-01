@@ -1,0 +1,13 @@
+tech: youtube
+name: Youtube
+description: Google's video sharing platform and its Data API and related client libraries.
+url: https://www.youtube.com
+dotenv:
+  - YOUTUBE_
+dependencies:
+  - type: pypi
+    name: youtube-transcript-api
+    example: youtube-transcript-api
+  - type: pypi
+    name: pytube
+    example: pytube

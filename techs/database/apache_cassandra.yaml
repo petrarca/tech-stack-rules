@@ -1,0 +1,14 @@
+tech: apache_cassandra
+name: Apache Cassandra
+description: Distributed wide-column NoSQL database designed for high availability across many nodes.
+url: https://cassandra.apache.org
+dependencies:
+  - type: cargo
+    name: discord-cassandra-cpp
+    example: discord-cassandra-cpp
+  - type: cargo
+    name: cassandra-cpp
+    example: cassandra-cpp
+  - type: npm
+    name: "@opentelemetry/instrumentation-cassandra-driver"
+    example: "@opentelemetry/instrumentation-cassandra-driver"

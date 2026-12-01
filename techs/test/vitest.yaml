@@ -1,0 +1,11 @@
+tech: vitest
+name: Vitest
+description: Vite-native test framework for JavaScript and TypeScript with a Jest-compatible API.
+url: https://vitest.dev
+dependencies:
+  - type: npm
+    name: vitest
+    example: vitest
+files:
+  - vitest.config.js
+  - vitest.config.ts

@@ -1,0 +1,8 @@
+tech: mslogger
+name: Microsoft Logger
+description: Microsoft.Extensions.Logging is the logging abstraction and provider framework of .NET.
+url: https://learn.microsoft.com/en-us/dotnet/core/extensions/logging/overview
+dependencies:
+  - type: nuget
+    name: /^Microsoft\.Extensions\.Logging.*$/
+    example: Microsoft.Extensions.Logging

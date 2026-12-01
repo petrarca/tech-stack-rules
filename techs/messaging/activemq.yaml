@@ -1,0 +1,30 @@
+tech: activemq
+name: Apache ActiveMQ
+description: Open-source JMS/AMQP message broker (Classic and Artemis).
+url: https://activemq.apache.org
+aliases:
+  - ActiveMQ
+  - ActiveMQ Artemis
+  - Artemis
+dotenv:
+  - ACTIVEMQ_
+  - ARTEMIS_
+dependencies:
+  - type: maven
+    name: org.apache.activemq:activemq-client
+    example: org.apache.activemq:activemq-client
+  - type: maven
+    name: org.apache.activemq:artemis-jms-client
+    example: org.apache.activemq:artemis-jms-client
+  - type: maven
+    name: org.apache.activemq:artemis-server
+    example: org.apache.activemq:artemis-server
+  - type: docker
+    name: apache/activemq-artemis
+    example: apache/activemq-artemis
+  - type: docker
+    name: rmohr/activemq
+    example: rmohr/activemq
+  - type: npm
+    name: activemq
+    example: activemq

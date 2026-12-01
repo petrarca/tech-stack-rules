@@ -1,0 +1,20 @@
+tech: storyblok
+name: Storyblok
+description: Headless content management system (SaaS) with a visual editor and content APIs.
+url: https://www.storyblok.com
+dependencies:
+  - type: npm
+    name: storyblok
+    example: storyblok
+  - type: composer
+    name: storyblok/php-content-api-client
+    example: storyblok/php-content-api-client
+  - type: composer
+    name: storyblok/php-client
+    example: storyblok/php-client
+  - type: pypi
+    name: storyblok
+    example: storyblok
+  - type: gem
+    name: storyblok
+    example: storyblok

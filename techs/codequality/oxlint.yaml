@@ -1,0 +1,10 @@
+tech: oxlint
+name: OxLint
+description: JavaScript and TypeScript linter written in Rust, part of the Oxc project.
+url: https://oxc.rs
+dependencies:
+  - type: npm
+    name: oxlint
+    example: oxlint
+files:
+  - .oxlintrc.json

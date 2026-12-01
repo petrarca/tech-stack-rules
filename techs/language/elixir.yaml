@@ -1,0 +1,10 @@
+tech: elixir
+name: Elixir
+description: Elixir is a dynamic, functional programming language running on the Erlang virtual machine (BEAM).
+url: https://elixir-lang.org
+is_primary_tech: true
+files:
+  - mix.exs
+extensions:
+  - .ex
+  - .exs

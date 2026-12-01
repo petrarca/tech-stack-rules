@@ -1,0 +1,14 @@
+tech: commercetools
+name: Commercetools
+description: Headless, API-first commerce platform (SaaS) with SDKs for building e-commerce applications.
+url: https://commercetools.com
+dependencies:
+  - type: npm
+    name: "@commercetools/platform-sdk"
+    example: "@commercetools/platform-sdk"
+  - type: npm
+    name: "@commercetools/sdk-client-v2"
+    example: "@commercetools/sdk-client-v2"
+  - type: npm
+    name: "@commercetools/sdk-middleware-http"
+    example: "@commercetools/sdk-middleware-http"

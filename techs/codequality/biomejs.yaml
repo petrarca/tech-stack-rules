@@ -1,0 +1,11 @@
+tech: biomejs
+name: Biome JS
+description: Toolchain for web projects that formats and lints JavaScript, TypeScript, JSON and CSS, written in Rust.
+url: https://biomejs.dev
+dependencies:
+  - type: npm
+    name: "@biomejs/biome"
+    example: "@biomejs/biome"
+files:
+  - biome.json
+  - biome.jsonc

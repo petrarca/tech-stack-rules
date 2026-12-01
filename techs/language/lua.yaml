@@ -1,0 +1,6 @@
+tech: lua
+name: Lua
+description: Lua is a lightweight, embeddable scripting language.
+url: https://www.lua.org
+extensions:
+  - .lua

@@ -1,0 +1,19 @@
+tech: gcp.vertex
+name: Vertex AI
+description: Google Cloud Vertex AI -- managed machine learning and generative AI platform, including access to Gemini models.
+url: https://cloud.google.com/vertex-ai
+dotenv:
+  - VERTEX_AI
+dependencies:
+  - type: npm
+    name: "@ai-sdk/google-vertex"
+    example: "@ai-sdk/google-vertex"
+  - type: npm
+    name: "@google-cloud/vertexai"
+    example: "@google-cloud/vertexai"
+  - type: npm
+    name: "@langchain/google-vertexai"
+    example: "@langchain/google-vertexai"
+  - type: pypi
+    name: vertexai
+    example: vertexai

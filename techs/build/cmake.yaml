@@ -1,0 +1,8 @@
+tech: cmake
+name: CMake
+description: Cross-platform build system generator, mainly for C and C++ projects, configured through CMakeLists.txt files.
+url: https://cmake.org
+files:
+  - CMakeLists.txt
+extensions:
+  - .cmake

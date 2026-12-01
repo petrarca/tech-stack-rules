@@ -1,0 +1,13 @@
+tech: woocommerce
+name: WooCommerce
+description: Open-source e-commerce plugin for WordPress.
+url: https://woocommerce.com
+dotenv:
+  - WOOCOMMERCE_
+dependencies:
+  - type: composer
+    name: automattic/woocommerce
+    example: automattic/woocommerce
+  - type: terraform.resource
+    name: airbyte_source_woocommerce
+    example: airbyte_source_woocommerce

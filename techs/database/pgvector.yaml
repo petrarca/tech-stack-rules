@@ -1,0 +1,12 @@
+tech: pgvector
+name: PgVector
+description: PostgreSQL extension for storing embeddings and performing vector similarity search.
+url: https://github.com/pgvector/pgvector
+type: database
+dependencies:
+  - type: nuget
+    name: Pgvector
+    example: Pgvector
+  - type: nuget
+    name: Pgvector.EntityFrameworkCore
+    example: Pgvector.EntityFrameworkCore

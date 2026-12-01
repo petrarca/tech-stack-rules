@@ -1,0 +1,10 @@
+tech: angular
+name: Angular
+description: TypeScript-based web application framework from Google.
+url: https://angular.dev
+dependencies:
+  - type: npm
+    name: /^@angular\//
+    example: "@angular/core"
+files:
+  - angular.json

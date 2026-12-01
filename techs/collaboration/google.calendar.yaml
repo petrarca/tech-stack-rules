@@ -1,0 +1,20 @@
+tech: google.calendar
+name: Google Calendar
+description: Google calendar service, integrated through the Google Calendar API and client libraries.
+url: https://calendar.google.com
+dependencies:
+  - type: npm
+    name: "@googleapis/calendar"
+    example: "@googleapis/calendar"
+  - type: composer
+    name: spatie/laravel-google-calendar
+    example: spatie/laravel-google-calendar
+  - type: gem
+    name: google-apis-calendar_v3
+    example: google-apis-calendar_v3
+  - type: gem
+    name: google_calendar
+    example: google_calendar
+  - type: pypi
+    name: langchain-google-calendar-tools
+    example: langchain-google-calendar-tools

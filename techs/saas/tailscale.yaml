@@ -1,0 +1,14 @@
+tech: tailscale
+name: Tailscale
+description: Tailscale -- mesh VPN service based on WireGuard for connecting devices and services.
+url: https://tailscale.com
+dependencies:
+  - type: githubAction
+    name: tailscale/github-action
+    example: tailscale/github-action
+  - type: githubAction
+    name: tailscale/gitops-acl-action
+    example: tailscale/gitops-acl-action
+  - type: npm
+    name: "@pulumi/tailscale"
+    example: "@pulumi/tailscale"

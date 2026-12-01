@@ -1,0 +1,3 @@
+tech: gcp.containerregistry
+name: Cloud Container Registry
+description: Google Container Registry, the earlier Google Cloud container image registry, superseded by Artifact Registry.

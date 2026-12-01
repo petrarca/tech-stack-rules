@@ -1,0 +1,20 @@
+tech: aws.polly
+name: AWS Polly
+description: Amazon Polly -- AWS text-to-speech service that converts text into synthesized speech.
+url: https://aws.amazon.com/polly/
+dependencies:
+  - type: npm
+    name: "@aws-sdk/client-polly"
+    example: "@aws-sdk/client-polly"
+  - type: npm
+    name: "@aws-cdk/aws-polly"
+    example: "@aws-cdk/aws-polly"
+  - type: cargo
+    name: aws-sdk-polly
+    example: aws-sdk-polly
+  - type: gem
+    name: aws-sdk-polly
+    example: aws-sdk-polly
+  - type: golang
+    name: github.com/aws/aws-sdk-go-v2/service/polly
+    example: github.com/aws/aws-sdk-go-v2/service/polly

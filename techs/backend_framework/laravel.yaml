@@ -1,0 +1,10 @@
+tech: laravel
+name: Laravel
+description: Laravel -- PHP web application framework with MVC architecture and the Artisan command-line tool.
+url: https://laravel.com
+dependencies:
+  - type: composer
+    name: laravel/framework
+    example: laravel/framework
+files:
+  - artisan

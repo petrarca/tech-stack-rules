@@ -1,0 +1,7 @@
+tech: swiftpm
+name: Swift Package Manager
+description: Swift Package Manager is the official tool for managing Swift code distribution and dependencies.
+url: https://www.swift.org/documentation/package-manager/
+files:
+  - Package.swift
+  - Package.resolved

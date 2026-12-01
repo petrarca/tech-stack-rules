@@ -1,0 +1,8 @@
+tech: elysiajs
+name: ElysiaJS
+description: Elysia -- TypeScript web framework for the Bun runtime.
+url: https://elysiajs.com
+dependencies:
+  - type: npm
+    name: elysia
+    example: elysia

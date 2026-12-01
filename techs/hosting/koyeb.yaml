@@ -1,0 +1,11 @@
+tech: koyeb
+name: Koyeb
+description: Koyeb, a serverless platform for deploying applications, containers and APIs.
+url: https://www.koyeb.com
+dependencies:
+  - type: npm
+    name: koyeb-api-client
+    example: koyeb-api-client
+files:
+  - .koyeb.yaml
+  - Dockerfile.koyeb

@@ -1,0 +1,17 @@
+tech: db2
+name: IBM DB2
+description: IBM's relational database management system family for Linux, Unix, Windows and mainframe platforms.
+url: https://www.ibm.com/db2
+dependencies:
+  - type: docker
+    name: ibmcom/db2
+    example: ibmcom/db2
+  - type: pypi
+    name: ibm_db
+    example: ibm_db
+  - type: npm
+    name: ibm_db
+    example: ibm_db
+  - type: maven
+    name: com.ibm.db2:jcc
+    example: com.ibm.db2:jcc

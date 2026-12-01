@@ -1,0 +1,11 @@
+tech: equinix
+name: Equinix
+description: Data center, interconnection and bare-metal cloud (Equinix Metal) provider.
+url: https://www.equinix.com
+dependencies:
+  - type: terraform
+    name: registry.terraform.io/equinix/equinix
+    example: registry.terraform.io/equinix/equinix
+  - type: terraform
+    name: registry.terraform.io/equinix/metal
+    example: registry.terraform.io/equinix/metal

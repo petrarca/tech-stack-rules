@@ -1,0 +1,8 @@
+tech: rollup
+name: Rollup
+description: Module bundler for JavaScript that compiles ES modules into libraries or applications.
+url: https://rollupjs.org
+dependencies:
+  - type: npm
+    name: rollup
+    example: rollup

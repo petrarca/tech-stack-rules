@@ -1,0 +1,8 @@
+tech: bogus
+name: Bogus
+description: .NET library for generating fake test data, ported from faker.js.
+url: https://github.com/bchavez/Bogus
+dependencies:
+  - type: nuget
+    name: Bogus
+    example: Bogus

@@ -1,0 +1,7 @@
+tech: pydanticai
+name: PydanticAI
+description: Python agent framework from the Pydantic team for building type-safe applications with large language models.
+url: https://ai.pydantic.dev
+dependencies:
+  - type: pypi
+    name: /^pydantic-ai/

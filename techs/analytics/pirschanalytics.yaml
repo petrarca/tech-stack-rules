@@ -1,0 +1,17 @@
+tech: pirschanalytics
+name: Pirsch Analytics
+description: Privacy-friendly, cookie-free hosted web analytics service with server-side SDKs.
+url: https://pirsch.io
+dependencies:
+  - type: npm
+    name: pirsch-sdk
+    example: pirsch-sdk
+  - type: gem
+    name: pirsch_api
+    example: pirsch_api
+  - type: composer
+    name: pirsch-analytics/sdk
+    example: pirsch-analytics/sdk
+  - type: golang
+    name: github.com/pirsch-analytics/pirsch-go-sdk/v2
+    example: github.com/pirsch-analytics/pirsch-go-sdk/v2

@@ -1,0 +1,14 @@
+tech: msaccess
+name: Microsoft Access
+description: Microsoft Access -- a desktop relational database management system using the Jet/ACE file format.
+url: https://www.microsoft.com/en-us/microsoft-365/access
+extensions:
+  - .mdb
+  - .accdb
+dependencies:
+  - type: nuget
+    name: /^System\.Data\.OleDb/
+  - type: pypi
+    name: pyodbc
+  - type: pypi
+    name: access-parser

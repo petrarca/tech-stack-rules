@@ -1,0 +1,13 @@
+tech: rspack
+name: Rspack
+description: JavaScript bundler written in Rust, compatible with the webpack configuration and plugin ecosystem.
+url: https://rspack.dev
+dependencies:
+  - type: npm
+    name: rspack
+    example: rspack
+  - type: npm
+    name: "@rspack/core"
+    example: "@rspack/core"
+files:
+  - rspack.config.js

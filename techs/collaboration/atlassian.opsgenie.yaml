@@ -1,0 +1,11 @@
+tech: atlassian.opsgenie
+name: Atlassian OpsGenie
+description: Atlassian incident management and on-call alerting service.
+url: https://www.atlassian.com/software/opsgenie
+dependencies:
+  - type: npm
+    name: opsgenie-sdk
+    example: opsgenie-sdk
+  - type: npm
+    name: "@pulumi/opsgenie"
+    example: "@pulumi/opsgenie"

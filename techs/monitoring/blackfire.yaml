@@ -1,0 +1,13 @@
+tech: blackfire
+name: Blackfire
+description: Application performance profiling and monitoring service, mainly for PHP and Python.
+url: https://www.blackfire.io
+dotenv:
+  - BLACKFIRE_
+dependencies:
+  - type: composer
+    name: blackfire/php-sdk
+    example: blackfire/php-sdk
+  - type: docker
+    name: blackfire/blackfire
+    example: blackfire/blackfire

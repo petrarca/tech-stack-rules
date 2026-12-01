@@ -1,0 +1,25 @@
+tech: ollama
+name: Ollama
+description: Ollama -- tool for running large language models locally behind a local HTTP API.
+url: https://ollama.com
+dotenv:
+  - OLLAMA_
+dependencies:
+  - type: npm
+    name: "@langchain/ollama"
+    example: "@langchain/ollama"
+  - type: npm
+    name: ollama-ai-provider
+    example: ollama-ai-provider
+  - type: npm
+    name: genkitx-ollama
+    example: genkitx-ollama
+  - type: npm
+    name: ollama
+    example: ollama
+  - type: pypi
+    name: langchain-ollama
+    example: langchain-ollama
+  - type: pypi
+    name: ollama
+    example: ollama

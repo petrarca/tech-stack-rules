@@ -1,0 +1,11 @@
+tech: google.tasks
+name: Google Tasks
+description: Google task list service, integrated through the Google Tasks API.
+url: https://workspace.google.com/products/tasks/
+dependencies:
+  - type: npm
+    name: "@googleapis/tasks"
+    example: "@googleapis/tasks"
+  - type: gem
+    name: google-apis-tasks_v1
+    example: google-apis-tasks_v1

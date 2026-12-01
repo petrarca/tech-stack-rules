@@ -1,0 +1,8 @@
+tech: vercel.analytics
+name: Vercel Analytics
+description: Vercel web analytics service for sites deployed on Vercel, integrated via the @vercel/analytics package.
+url: https://vercel.com/docs/analytics
+dependencies:
+  - type: npm
+    name: "@vercel/analytics"
+    example: "@vercel/analytics"

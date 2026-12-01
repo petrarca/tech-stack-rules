@@ -1,0 +1,11 @@
+tech: duckdb
+name: DuckDB
+description: In-process analytical SQL database management system with a columnar engine.
+url: https://duckdb.org
+dependencies:
+  - type: npm
+    name: duckdb
+    example: duckdb
+  - type: terraform.resource
+    name: airbyte_destination_duckdb
+    example: airbyte_destination_duckdb

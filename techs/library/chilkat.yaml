@@ -1,0 +1,23 @@
+tech: chilkat
+name: Chilkat
+description: Chilkat, a commercial multi-language component library for internet protocols, encryption and file formats.
+url: https://www.chilkatsoft.com
+dependencies:
+  - type: nuget
+    name: Chilkat
+    example: Chilkat
+  - type: maven
+    name: com.chilkatsoft:chilkat
+    example: com.chilkatsoft:chilkat
+  - type: pypi
+    name: chilkat
+    example: chilkat
+  - type: npm
+    name: chilkat
+    example: chilkat
+  - type: gem
+    name: chilkat
+    example: chilkat
+  - type: golang
+    name: github.com/nicpottier/chilkat
+    example: github.com/nicpottier/chilkat

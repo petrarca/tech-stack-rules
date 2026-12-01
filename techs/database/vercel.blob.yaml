@@ -1,0 +1,8 @@
+tech: vercel.blob
+name: Vercel Blob
+description: Vercel's object storage service for files, accessed via the @vercel/blob SDK.
+url: https://vercel.com/docs/storage/vercel-blob
+dependencies:
+  - type: npm
+    name: "@vercel/blob"
+    example: "@vercel/blob"

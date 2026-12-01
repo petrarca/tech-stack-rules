@@ -1,0 +1,8 @@
+tech: arktype
+name: ArkType
+description: TypeScript runtime validation library with type-level syntax mirroring TypeScript types.
+url: https://arktype.io
+dependencies:
+  - type: npm
+    name: arktype
+    example: arktype

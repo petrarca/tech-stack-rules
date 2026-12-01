@@ -1,0 +1,14 @@
+tech: apideck
+name: Apideck
+description: Unified API platform providing a single API and SDKs for integrating with many SaaS applications.
+url: https://www.apideck.com
+dependencies:
+  - type: composer
+    name: apideck-libraries/sdk-php
+    example: apideck-libraries/sdk-php
+  - type: pypi
+    name: apideck-unify
+    example: apideck-unify
+  - type: golang
+    name: github.com/apideck-libraries/sdk-go
+    example: github.com/apideck-libraries/sdk-go

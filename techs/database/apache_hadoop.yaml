@@ -1,0 +1,11 @@
+tech: apache_hadoop
+name: Apache Hadoop
+description: Framework for distributed storage (HDFS) and batch processing (MapReduce, YARN) of large datasets on clusters.
+url: https://hadoop.apache.org
+dependencies:
+  - type: docker
+    name: apache/hadoop
+    example: apache/hadoop
+  - type: gem
+    name: hadoop-metrics2
+    example: hadoop-metrics2

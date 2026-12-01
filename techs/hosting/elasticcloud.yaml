@@ -1,0 +1,8 @@
+tech: elasticcloud
+name: Elastic Cloud
+description: Elastic Cloud, the hosted Elasticsearch and Elastic Stack service from Elastic.
+url: https://www.elastic.co/cloud
+dependencies:
+  - type: terraform
+    name: registry.terraform.io/elastic/ec
+    example: registry.terraform.io/elastic/ec

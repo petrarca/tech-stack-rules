@@ -1,0 +1,17 @@
+tech: d3js
+name: D3.js
+description: JavaScript library for producing data-driven visualizations with SVG, Canvas and HTML.
+url: https://d3js.org
+dependencies:
+  - type: npm
+    name: d3
+    example: d3
+  - type: npm
+    name: d3-shape
+    example: d3-shape
+  - type: npm
+    name: "@types/d3"
+    example: "@types/d3"
+  - type: npm
+    name: "@types/d3-shape"
+    example: "@types/d3-shape"

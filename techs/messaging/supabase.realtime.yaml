@@ -1,0 +1,14 @@
+tech: supabase.realtime
+name: Supabase Realtime
+description: Supabase Realtime -- Elixir server broadcasting PostgreSQL changes, presence and messages to clients over WebSockets.
+url: https://github.com/supabase/realtime
+dependencies:
+  - type: npm
+    name: "@supabase/realtime-js"
+    example: "@supabase/realtime-js"
+  - type: docker
+    name: bitnami/supabase-realtime
+    example: bitnami/supabase-realtime
+  - type: docker
+    name: supabase/realtime
+    example: supabase/realtime

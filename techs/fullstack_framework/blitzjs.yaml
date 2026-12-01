@@ -1,0 +1,8 @@
+tech: blitzjs
+name: Blitzjs
+description: Full-stack React framework built on Next.js with a zero-API data layer for Node.js applications.
+url: https://blitzjs.com
+dependencies:
+  - type: npm
+    name: blitz
+    example: blitz

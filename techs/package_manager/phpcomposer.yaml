@@ -1,0 +1,6 @@
+tech: phpcomposer
+name: Composer
+description: Composer is the dependency manager for PHP, using composer.json.
+url: https://getcomposer.org
+files:
+  - composer.json

@@ -1,0 +1,13 @@
+tech: mkdocs
+name: MkDocs
+description: MkDocs -- Python static site generator for project documentation written in Markdown.
+url: https://www.mkdocs.org
+dependencies:
+  - type: pypi
+    name: mkdocs
+    example: mkdocs
+  - type: docker
+    name: squidfunk/mkdocs-material
+    example: squidfunk/mkdocs-material
+files:
+  - mkdocs.yml

@@ -1,0 +1,13 @@
+tech: facebook
+name: Facebook
+description: Meta's social network and its APIs (Graph API, Marketing API, login).
+url: https://www.facebook.com
+dotenv:
+  - FACEBOOK_
+dependencies:
+  - type: npm
+    name: facebook-nodejs-business-sdk
+    example: facebook-nodejs-business-sdk
+  - type: npm
+    name: passport-facebook
+    example: passport-facebook

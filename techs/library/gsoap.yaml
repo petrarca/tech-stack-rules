@@ -1,0 +1,7 @@
+tech: gsoap
+name: gSOAP
+description: gSOAP, a C/C++ toolkit for SOAP/XML web services generated from WSDL and XML schema definitions.
+url: https://www.genivia.com/dev.html
+extensions:
+  - .wsdl
+  - .xsd

@@ -1,0 +1,13 @@
+tech: docusaurus
+name: Docusaurus
+description: Docusaurus -- React-based static site generator for documentation websites.
+url: https://docusaurus.io
+dependencies:
+  - type: npm
+    name: "@docusaurus/core"
+    example: "@docusaurus/core"
+  - type: npm
+    name: docusaurus
+    example: docusaurus
+files:
+  - docusaurus.config.js

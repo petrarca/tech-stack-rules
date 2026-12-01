@@ -1,0 +1,82 @@
+tech: oracle
+name: Oracle Database
+description: Oracle's relational database management system, accessed via SQL and PL/SQL.
+url: https://www.oracle.com/database/
+dotenv:
+  - ORACLE_
+  - ORACLE_SID
+  - ORACLE_HOME
+  - ORACLE_HOST
+  - ORACLE_PORT
+  - ORACLE_SERVICE
+  - ORACLE_DB
+dependencies:
+  - type: npm
+    name: oracledb
+    example: oracledb
+  - type: npm
+    name: "@opentelemetry/instrumentation-oracledb"
+    example: "@opentelemetry/instrumentation-oracledb"
+  - type: pypi
+    name: cx_Oracle
+    example: cx_Oracle
+  - type: pypi
+    name: oracledb
+    example: oracledb
+  - type: pypi
+    name: python-oracledb
+    example: python-oracledb
+  - type: pypi
+    name: django-oracle
+    example: django-oracle
+  - type: maven
+    name: /^com\.oracle\.(database\.)?jdbc:/
+    example: com.oracle.database.jdbc:ojdbc8
+  - type: gem
+    name: ruby-oci8
+    example: ruby-oci8
+  - type: gem
+    name: ruby-oci8
+    example: ruby-oci8
+  - type: golang
+    name: godror
+    example: godror
+  - type: golang
+    name: github.com/sijms/go-ora
+    example: github.com/sijms/go-ora
+  - type: composer
+    name: oci8
+    example: oci8
+  - type: composer
+    name: oracle-instantclient
+    example: oracle-instantclient
+  - type: docker
+    name: oracle/database
+    example: oracle/database
+  - type: docker
+    name: container-registry.oracle.com/database/express
+    example: container-registry.oracle.com/database/express
+  - type: docker
+    name: container-registry.oracle.com/database/enterprise
+    example: container-registry.oracle.com/database/enterprise
+  - type: docker
+    name: gvenzl/oracle-xe
+    example: gvenzl/oracle-xe
+  - type: terraform
+    name: registry.terraform.io/oracle-terraform-modules/oci/database
+    example: registry.terraform.io/oracle-terraform-modules/oci/database
+  - type: terraform
+    name: registry.terraform.io/oracle/oci/database
+    example: registry.terraform.io/oracle/oci/database
+  - type: terraform.resource
+    name: oci_database_autonomous_database
+    example: oci_database_autonomous_database
+  - type: terraform.resource
+    name: oci_database_db_system
+    example: oci_database_db_system
+files:
+  - tnsnames.ora
+  - sqlnet.ora
+  - listener.ora
+  - init.ora
+  - spfile*.ora

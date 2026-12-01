@@ -1,0 +1,35 @@
+tech: nats
+name: Nats
+description: NATS -- open-source messaging system for publish-subscribe, request-reply and streaming (JetStream).
+url: https://nats.io
+dependencies:
+  - type: docker
+    name: nats
+    example: nats
+  - type: docker
+    name: nats-streaming
+    example: nats-streaming
+  - type: docker
+    name: bitnami/nats
+    example: bitnami/nats
+  - type: npm
+    name: nats
+    example: nats
+  - type: composer
+    name: repejota/nats
+    example: repejota/nats
+  - type: gem
+    name: nats-pure
+    example: nats-pure
+  - type: gem
+    name: nats
+    example: nats
+  - type: golang
+    name: github.com/nats-io/nats.go
+    example: github.com/nats-io/nats.go
+  - type: golang
+    name: github.com/nats-io/stan.go
+    example: github.com/nats-io/stan.go
+  - type: cargo
+    name: nats
+    example: nats

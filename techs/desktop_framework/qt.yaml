@@ -1,0 +1,21 @@
+tech: qt
+name: Qt Framework
+description: Cross-platform C++ application and GUI framework, with qmake, Qt Designer .ui files and QML.
+url: https://www.qt.io
+content:
+  # Qt project files (.pro)
+  - pattern: '^QT\s*[+:]='
+    extensions: [.pro, .pri]
+  # Qt UI files (.ui)
+  - pattern: '<ui\s+version='
+    extensions: [.ui]
+  # CMake Qt patterns
+  - pattern: 'Qt[0-9]::'
+    files: [CMakeLists.txt]
+  - pattern: 'QT_VERSION'
+    files: [CMakeLists.txt]
+  - pattern: 'find_package\s*\(\s*Qt[0-9]'
+    files: [CMakeLists.txt]
+  # Visual C++ projects built with the Qt VS Tools
+  - pattern: '<(QtModules|QtInstall)>|QtMsBuild'
+    extensions: [.vcxproj]

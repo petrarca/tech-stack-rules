@@ -1,0 +1,8 @@
+tech: java
+name: Java
+description: Java is a statically typed, object-oriented programming language running on the Java Virtual Machine.
+is_primary_tech: true
+extensions:
+  - .java
+  - .jav
+  - .jsh

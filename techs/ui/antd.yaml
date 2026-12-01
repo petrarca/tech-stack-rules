@@ -1,0 +1,11 @@
+tech: antd
+name: Ant Design
+description: Ant Design -- enterprise UI design system and React component library, with a Vue port (ant-design-vue).
+url: https://ant.design
+dependencies:
+  - type: npm
+    name: antd
+    example: antd
+  - type: npm
+    name: ant-design-vue
+    example: ant-design-vue

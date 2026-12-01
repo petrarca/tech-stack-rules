@@ -1,0 +1,23 @@
+tech: aws.ec2
+name: AWS Compute
+description: Amazon EC2 (Elastic Compute Cloud), the AWS service for virtual machine compute capacity.
+url: https://aws.amazon.com/ec2/
+dependencies:
+  - type: npm
+    name: "@aws-cdk/aws-ec2"
+    example: "@aws-cdk/aws-ec2"
+  - type: npm
+    name: "@aws-sdk/client-ec2"
+    example: "@aws-sdk/client-ec2"
+  - type: cargo
+    name: aws-sdk-ec2
+    example: aws-sdk-ec2
+  - type: gem
+    name: aws-sdk-ec2
+    example: aws-sdk-ec2
+  - type: golang
+    name: github.com/aws/aws-sdk-go-v2/service/ec2
+    example: github.com/aws/aws-sdk-go-v2/service/ec2
+  - type: githubAction
+    name: bitovi/github-actions-deploy-docker-to-ec2
+    example: bitovi/github-actions-deploy-docker-to-ec2

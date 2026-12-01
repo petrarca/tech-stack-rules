@@ -1,0 +1,8 @@
+tech: apache_iceberg
+name: Apache Iceberg
+description: Open table format for large analytic datasets, used with engines such as Spark, Trino and Flink.
+url: https://iceberg.apache.org
+dependencies:
+  - type: docker
+    name: apache/spark-iceberg
+    example: apache/spark-iceberg

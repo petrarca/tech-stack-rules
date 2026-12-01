@@ -1,0 +1,8 @@
+tech: rekaui
+name: Reka UI
+description: Reka UI (formerly Radix Vue) -- unstyled, accessible UI component library for Vue.
+url: https://reka-ui.com
+dependencies:
+  - type: npm
+    name: reka-ui
+    example: reka-ui

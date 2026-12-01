@@ -1,0 +1,8 @@
+tech: ultracite
+name: Ultracite
+description: Ultracite is a zero-configuration linting and formatting preset for JavaScript and TypeScript projects.
+url: https://www.ultracite.ai
+dependencies:
+  - type: npm
+    name: ultracite
+    example: ultracite

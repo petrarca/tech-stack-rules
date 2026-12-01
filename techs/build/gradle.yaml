@@ -1,0 +1,5 @@
+# Detected by java component detector (internal/scanner/components/java/)
+tech: gradle
+name: Gradle
+description: Build automation tool for the JVM ecosystem (Java, Kotlin, Groovy, Android), configured with Groovy or Kotlin scripts.
+url: https://gradle.org

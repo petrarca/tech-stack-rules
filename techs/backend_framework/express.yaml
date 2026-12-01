@@ -1,0 +1,8 @@
+tech: express
+name: Express
+description: Express -- minimal web application framework for Node.js.
+url: https://expressjs.com
+dependencies:
+  - type: npm
+    name: express
+    example: express

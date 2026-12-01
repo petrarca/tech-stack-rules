@@ -1,0 +1,6 @@
+tech: github.actions
+name: Github Actions
+description: CI/CD and workflow automation built into GitHub, configured through YAML workflows in .github/workflows.
+url: https://github.com/features/actions
+files:
+  - .github/workflows

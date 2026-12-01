@@ -1,0 +1,11 @@
+tech: ctree
+name: c-tree
+description: FairCom c-tree -- an embeddable database engine offering ISAM record access and SQL interfaces.
+url: https://www.faircom.com/products/db
+dependencies:
+  - type: nuget
+    name: FairCom.CtreeDb
+    example: FairCom.CtreeDb
+  - type: maven
+    name: com.faircom:ctree-jdbc
+    example: com.faircom:ctree-jdbc

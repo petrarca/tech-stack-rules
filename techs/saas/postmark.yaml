@@ -1,0 +1,17 @@
+tech: postmark
+name: Postmark
+description: Postmark -- transactional email delivery service with an API and SMTP.
+url: https://postmarkapp.com
+dependencies:
+  - type: npm
+    name: postmark
+    example: postmark
+  - type: gem
+    name: postmark-rails
+    example: postmark-rails
+  - type: gem
+    name: postmark
+    example: postmark
+  - type: composer
+    name: wildbit/postmark-php
+    example: wildbit/postmark-php

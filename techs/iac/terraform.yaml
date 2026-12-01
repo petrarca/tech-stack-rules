@@ -1,0 +1,27 @@
+tech: terraform
+name: Terraform
+description: HashiCorp infrastructure-as-code tool that provisions resources from declarative HCL configuration through providers.
+url: https://github.com/hashicorp/terraform
+dependencies:
+  - type: githubAction
+    name: hashicorp/setup-terraform
+    example: hashicorp/setup-terraform
+  - type: githubAction
+    name: hashicorp/terraform-cdk-action
+    example: hashicorp/terraform-cdk-action
+  - type: npm
+    name: cdktf
+    example: cdktf
+  - type: golang
+    name: github.com/hashicorp/terraform-plugin-sdk/v2
+    example: github.com/hashicorp/terraform-plugin-sdk/v2
+  - type: pypi
+    name: cdktf
+    example: cdktf
+files:
+  - .terraform
+  - .terraform.lock.hcl
+  - main.tf
+  - variables.tf
+extensions:
+  - .tf

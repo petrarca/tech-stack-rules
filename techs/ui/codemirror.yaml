@@ -1,0 +1,8 @@
+tech: codemirror
+name: CodeMirror
+description: Open-source code editor component for the browser, written in JavaScript.
+url: https://codemirror.net
+dependencies:
+  - type: npm
+    name: codemirror
+    example: codemirror

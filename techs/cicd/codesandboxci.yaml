@@ -1,0 +1,4 @@
+tech: codesandboxci
+name: CodeSandboxCI
+description: CodeSandbox CI -- GitHub integration of CodeSandbox that builds pull requests into browser sandboxes for review.
+url: https://codesandbox.io/docs/learn/integrations/github-app

@@ -1,0 +1,13 @@
+tech: akamai
+name: Akamai
+description: Content delivery network, edge security and cloud computing provider, including the former Linode cloud.
+url: https://www.akamai.com
+dotenv:
+  - AKAMAI_
+dependencies:
+  - type: terraform
+    name: registry.terraform.io/akamai/akamai
+    example: registry.terraform.io/akamai/akamai
+  - type: npm
+    name: akamai-edgegrid
+    example: akamai-edgegrid

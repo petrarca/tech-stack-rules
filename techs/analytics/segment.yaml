@@ -1,0 +1,25 @@
+tech: segment
+name: Segment
+description: Twilio customer data platform that collects analytics events and routes them to downstream tools.
+url: https://segment.com
+dotenv:
+  - SEGMENT_
+dependencies:
+  - type: npm
+    name: analytics-node
+    example: analytics-node
+  - type: pypi
+    name: analytics-python
+    example: analytics-python
+  - type: gem
+    name: segment-analytics
+    example: segment-analytics
+  - type: composer
+    name: segmentio/analytics-php
+    example: segmentio/analytics-php
+  - type: golang
+    name: github.com/segmentio/analytics-go
+    example: github.com/segmentio/analytics-go
+  - type: npm
+    name: "@analytics/segment"
+    example: "@analytics/segment"

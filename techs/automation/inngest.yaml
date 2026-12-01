@@ -1,0 +1,16 @@
+tech: inngest
+name: Inngest
+description: Event-driven durable workflow and background job platform with SDKs for TypeScript, Python and Go.
+url: https://www.inngest.com
+dotenv:
+  - INNGEST_
+dependencies:
+  - type: npm
+    name: inngest
+    example: inngest
+  - type: golang
+    name: github.com/inngest/inngestgo
+    example: github.com/inngest/inngestgo
+  - type: pypi
+    name: inngest
+    example: inngest

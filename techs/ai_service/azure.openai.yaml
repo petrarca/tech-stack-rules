@@ -1,0 +1,11 @@
+tech: azure.openai
+name: Azure Openai
+description: Azure OpenAI Service -- Microsoft Azure hosting of OpenAI models behind Azure endpoints and SDKs.
+url: https://azure.microsoft.com/en-us/products/ai-foundry/models/openai
+dependencies:
+  - type: npm
+    name: "@ai-sdk/azure"
+    example: "@ai-sdk/azure"
+  - type: npm
+    name: genkitx-azure-openai
+    example: genkitx-azure-openai

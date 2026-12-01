@@ -1,0 +1,80 @@
+tech: graphql
+name: GraphQL
+description: GraphQL -- query language and runtime specification for APIs, with server and client libraries in many languages.
+url: https://graphql.org
+dependencies:
+  - type: maven
+    name: io.smallrye:smallrye-graphql-client
+    example: io.smallrye:smallrye-graphql-client
+  - type: maven
+    name: /^com.graphql-java.*$/
+    example: com.graphql-java:graphql-java
+  - type: npm
+    name: graphql
+    example: graphql
+  - type: npm
+    name: /^graphql-.*$/
+    example: graphql-tools
+  - type: npm
+    name: /^@apollo\/.*/
+    example: "@apollo/client"
+  - type: npm
+    name: urql
+    example: urql
+  - type: npm
+    name: /^@urql\/.*/
+    example: "@urql/vue"
+  - type: npm
+    name: relay-runtime
+    example: relay-runtime
+  - type: npm
+    name: react-relay
+    example: react-relay
+  - type: npm
+    name: /^@graphql-codegen\/.*/
+    example: "@graphql-codegen/cli"
+  - type: npm
+    name: /^@graphql-tools\/.*/
+    example: "@graphql-tools/utils"
+  - type: npm
+    name: type-graphql
+    example: type-graphql
+  - type: npm
+    name: nexus
+    example: nexus
+  - type: npm
+    name: graphql-yoga
+    example: graphql-yoga
+  - type: npm
+    name: /^@graphql-yoga\/.*/
+    example: "@graphql-yoga/node"
+  - type: npm
+    name: mercurius
+    example: mercurius
+  - type: pypi
+    name: graphql-core
+    example: graphql-core
+  - type: pypi
+    name: gql
+    example: gql
+  - type: pypi
+    name: /^graphene.*$/
+    example: graphene
+  - type: pypi
+    name: /^strawberry-graphql.*$/
+    example: strawberry-graphql
+  - type: pypi
+    name: ariadne
+    example: ariadne
+  - type: pypi
+    name: tartiflette
+    example: tartiflette
+  - type: pypi
+    name: tartiflette-aiohttp
+    example: tartiflette-aiohttp
+  - type: nuget
+    name: /^GraphQL.*/
+    example: GraphQL
+  - type: nuget
+    name: StrawberryShake.Server
+    example: StrawberryShake.Server

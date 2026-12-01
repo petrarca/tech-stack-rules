@@ -1,0 +1,17 @@
+tech: gcp.artifactregistry
+name: Cloud Artifact Registry
+description: Google Artifact Registry, the Google Cloud service for storing container images and language packages.
+url: https://cloud.google.com/artifact-registry
+dependencies:
+  - type: npm
+    name: "@google-cloud/artifact-registry"
+    example: "@google-cloud/artifact-registry"
+  - type: npm
+    name: google-artifactregistry-auth
+    example: google-artifactregistry-auth
+  - type: golang
+    name: cloud.google.com/go/artifactregistry
+    example: cloud.google.com/go/artifactregistry
+  - type: gem
+    name: google-cloud-artifact_registry
+    example: google-cloud-artifact_registry

@@ -1,0 +1,13 @@
+tech: cache_objectscript
+name: Cache ObjectScript
+description: ObjectScript is the programming language of the InterSystems Cache and IRIS data platforms.
+url: https://docs.intersystems.com/irislatest/csp/docbook/DocBook.UI.Page.cls?KEY=GCOS_intro
+content:
+  # Cache/IRIS package.xml files (only if they contain Cache/IRIS content)
+  - type: regex
+    pattern: generator="Cache"|generator=".*Cache.*"|generator=".*IRIS.*"
+    files: [package.xml]
+  # Cache ObjectScript routine files
+  - type: regex
+    pattern: ^///.*ROUTINE|^ROUTINE\s+\w+|;\s*Cache ObjectScript
+    extensions: [.int, .mac]

@@ -1,0 +1,6 @@
+tech: linkedin
+name: Linkedin
+description: Professional social network and its APIs for sign-in, sharing and marketing.
+url: https://www.linkedin.com
+dotenv:
+  - LINKEDIN_

@@ -1,0 +1,6 @@
+tech: bazaar
+name: Bazaar
+description: GNU Bazaar, a distributed version control system.
+url: https://launchpad.net/bzr
+files:
+  - .bzrignore

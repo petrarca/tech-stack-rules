@@ -1,0 +1,8 @@
+tech: yousign
+name: Yousign
+description: Yousign -- European electronic signature service with an API.
+url: https://yousign.com
+dependencies:
+  - type: composer
+    name: androk/yousign-api
+    example: androk/yousign-api

@@ -1,0 +1,8 @@
+tech: upstash.qstash
+name: Upstash QStash
+description: Upstash QStash -- serverless HTTP-based message queue and task scheduling service.
+url: https://upstash.com/docs/qstash
+dependencies:
+  - type: npm
+    name: "@upstash/qstash"
+    example: "@upstash/qstash"

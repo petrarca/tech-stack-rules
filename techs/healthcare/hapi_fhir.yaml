@@ -1,0 +1,17 @@
+tech: hapi_fhir
+name: HAPI FHIR
+description: HAPI FHIR — the open-source Java implementation of the HL7 FHIR standard.
+url: https://hapifhir.io
+aliases:
+  - HAPI FHIR
+  - HAPI HL7
+dependencies:
+  - type: maven
+    name: ca.uhn.hapi.fhir:hapi-fhir-base
+    example: ca.uhn.hapi.fhir:hapi-fhir-base
+  - type: maven
+    name: ca.uhn.hapi.fhir:hapi-fhir-structures-r4
+    example: ca.uhn.hapi.fhir:hapi-fhir-structures-r4
+  - type: maven
+    name: ca.uhn.hapi.fhir:hapi-fhir-structures-dstu3
+    example: ca.uhn.hapi.fhir:hapi-fhir-structures-dstu3

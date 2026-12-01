@@ -1,0 +1,10 @@
+tech: scaleway.mq
+name: Scaleway M&Q
+description: Scaleway Messaging and Queuing -- managed NATS, SQS-compatible and SNS-compatible messaging services on Scaleway cloud.
+dependencies:
+  - type: terraform.resource
+    name: scaleway_mnq_namespace
+    example: scaleway_mnq_namespace
+  - type: terraform.resource
+    name: scaleway_mnq_queue
+    example: scaleway_mnq_queue

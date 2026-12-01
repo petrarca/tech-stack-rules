@@ -1,0 +1,9 @@
+tech: pydantic
+name: Pydantic
+description: Python data validation and settings library based on type hints.
+url: https://docs.pydantic.dev
+dependencies:
+  - type: pypi
+    name: pydantic
+  - type: pypi
+    name: pydantic-settings

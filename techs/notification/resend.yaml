@@ -1,0 +1,28 @@
+tech: resend
+name: Resend
+description: Email sending API service for developers, with SDKs for many languages.
+url: https://resend.com
+dotenv:
+  - RESEND_
+dependencies:
+  - type: npm
+    name: resend
+    example: resend
+  - type: composer
+    name: resend/resend-php
+    example: resend/resend-php
+  - type: composer
+    name: resend/resend-laravel
+    example: resend/resend-laravel
+  - type: pypi
+    name: resend
+    example: resend
+  - type: gem
+    name: resend
+    example: resend
+  - type: golang
+    name: github.com/resend/resend-go/v2
+    example: github.com/resend/resend-go/v2
+  - type: cargo
+    name: resend-rs
+    example: resend-rs

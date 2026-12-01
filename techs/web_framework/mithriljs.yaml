@@ -1,0 +1,8 @@
+tech: mithriljs
+name: Mithril
+description: Mithril.js -- small client-side JavaScript framework for single-page applications with built-in routing and XHR.
+url: https://mithril.js.org
+dependencies:
+  - type: npm
+    name: mithril
+    example: mithril

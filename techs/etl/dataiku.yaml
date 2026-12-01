@@ -1,0 +1,8 @@
+tech: dataiku
+name: Dataiku
+description: Data science and machine learning platform for building data pipelines, analytics and models.
+url: https://www.dataiku.com
+dependencies:
+  - type: pypi
+    name: dataiku
+    example: dataiku

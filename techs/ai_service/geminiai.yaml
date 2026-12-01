@@ -1,0 +1,22 @@
+tech: geminiai
+name: Gemini AI
+description: Google Gemini -- family of multimodal large language models accessed through the Gemini API and Google Gen AI SDKs.
+url: https://ai.google.dev
+dotenv:
+  - GEMINI_
+dependencies:
+  - type: pypi
+    name: genai
+    example: genai
+  - type: npm
+    name: "@google/genai"
+    example: "@google/genai"
+  - type: npm
+    name: gemini-ai
+    example: gemini-ai
+  - type: pypi
+    name: langchain-google-genai
+    example: langchain-google-genai
+  - type: pypi
+    name: google-generativeai
+    example: google-generativeai

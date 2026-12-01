@@ -1,0 +1,14 @@
+tech: hubspot
+name: HubSpot
+description: CRM and marketing automation platform offered as a SaaS service with APIs and client SDKs.
+url: https://www.hubspot.com
+dependencies:
+  - type: composer
+    name: hubspot/hubspot-php
+    example: hubspot/hubspot-php
+  - type: composer
+    name: hubspot/api-client
+    example: hubspot/api-client
+  - type: npm
+    name: "@analytics/hubspot"
+    example: "@analytics/hubspot"

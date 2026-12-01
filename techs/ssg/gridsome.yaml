@@ -1,0 +1,10 @@
+tech: gridsome
+name: Gridsome
+description: Gridsome -- Vue.js static site generator using a GraphQL data layer.
+url: https://gridsome.org
+dependencies:
+  - type: npm
+    name: gridsome
+    example: gridsome
+files:
+  - gridsome.config.js

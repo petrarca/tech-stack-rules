@@ -1,0 +1,14 @@
+tech: aws.cognito
+name: AWS Cognito
+description: Amazon Cognito, the AWS service for user sign-up, sign-in and identity management.
+url: https://aws.amazon.com/cognito/
+dependencies:
+  - type: golang
+    name: github.com/aws/aws-sdk-go-v2/service/cognitoidentityprovider
+    example: github.com/aws/aws-sdk-go-v2/service/cognitoidentityprovider
+  - type: npm
+    name: "@aws-sdk/client-cognito-identity-provider"
+    example: "@aws-sdk/client-cognito-identity-provider"
+  - type: gem
+    name: aws-sdk-cognitoidentityprovider
+    example: aws-sdk-cognitoidentityprovider

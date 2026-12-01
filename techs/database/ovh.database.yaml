@@ -1,0 +1,8 @@
+tech: ovh.database
+name: OVH Database
+description: OVHcloud managed database service for engines such as PostgreSQL, MySQL and MongoDB.
+url: https://www.ovhcloud.com/en/public-cloud/databases/
+dependencies:
+  - type: terraform.resource
+    name: ovh_cloud_project_database
+    example: ovh_cloud_project_database

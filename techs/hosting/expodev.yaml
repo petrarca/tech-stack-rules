@@ -1,0 +1,10 @@
+tech: expodev
+name: Expo.dev
+description: Expo Application Services (expo.dev), a hosted platform for building, submitting and updating React Native apps.
+url: https://expo.dev
+dependencies:
+  - type: githubAction
+    name: expo/expo-github-action
+    example: expo/expo-github-action
+files:
+  - expo.dev

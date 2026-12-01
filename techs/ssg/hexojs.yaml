@@ -1,0 +1,8 @@
+tech: hexojs
+name: HexoJS
+description: Hexo -- Node.js static site generator for blogs, using Markdown.
+url: https://hexo.io
+dependencies:
+  - type: npm
+    name: hexo
+    example: hexo

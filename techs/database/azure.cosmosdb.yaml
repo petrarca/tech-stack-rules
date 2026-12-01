@@ -1,0 +1,23 @@
+tech: azure.cosmosdb
+name: Azure Cosmos DB
+description: Microsoft Azure globally distributed multi-model NoSQL database service.
+url: https://azure.microsoft.com/products/cosmos-db/
+dependencies:
+  - type: gem
+    name: azure_mgmt_cosmosdb
+    example: azure_mgmt_cosmosdb
+  - type: cargo
+    name: azure_mgmt_cosmosdb
+    example: azure_mgmt_cosmosdb
+  - type: npm
+    name: "@azure/arm-cosmosdb"
+    example: "@azure/arm-cosmosdb"
+  - type: npm
+    name: "@azure/cosmos"
+    example: "@azure/cosmos"
+  - type: golang
+    name: github.com/Azure/azure-sdk-for-go/sdk/resourcemanager/cosmos/armcosmos
+    example: github.com/Azure/azure-sdk-for-go/sdk/resourcemanager/cosmos/armcosmos
+  - type: terraform.resource
+    name: airbyte_destination_cosmosdb
+    example: airbyte_destination_cosmosdb

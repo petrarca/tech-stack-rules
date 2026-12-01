@@ -1,0 +1,9 @@
+tech: jqueryui
+name: jQuery UI
+description: Set of user interface widgets, interactions and effects built on top of jQuery.
+url: https://jqueryui.com
+dependencies:
+  - type: npm
+    name: jquery-ui
+  - type: npm
+    name: /^@types\/jquery-ui/

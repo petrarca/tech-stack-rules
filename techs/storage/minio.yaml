@@ -1,0 +1,17 @@
+tech: minio
+name: MinIO
+description: MinIO, an open-source S3-compatible object storage server.
+url: https://min.io
+dependencies:
+  - type: docker
+    name: minio/minio
+    example: minio/minio
+  - type: pypi
+    name: minio
+    example: minio
+  - type: npm
+    name: minio
+    example: minio
+  - type: golang
+    name: github.com/minio/minio-go/v7
+    example: github.com/minio/minio-go/v7

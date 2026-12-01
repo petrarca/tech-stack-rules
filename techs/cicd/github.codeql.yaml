@@ -1,0 +1,8 @@
+tech: github.codeql
+name: GitHub CodeQL
+description: GitHub semantic code analysis engine that queries code as data to find security vulnerabilities.
+url: https://codeql.github.com
+dependencies:
+  - type: githubAction
+    name: github/codeql-action/analyze
+    example: github/codeql-action/analyze

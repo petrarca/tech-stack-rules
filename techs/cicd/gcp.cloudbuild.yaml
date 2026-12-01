@@ -1,0 +1,17 @@
+tech: gcp.cloudbuild
+name: Cloud Build
+description: Google Cloud Build -- managed build and CI/CD service on Google Cloud.
+url: https://cloud.google.com/build
+dependencies:
+  - type: npm
+    name: "@google-cloud/cloudbuild"
+    example: "@google-cloud/cloudbuild"
+  - type: golang
+    name: cloud.google.com/go/cloudbuild
+    example: cloud.google.com/go/cloudbuild
+  - type: composer
+    name: google/cloud-build
+    example: google/cloud-build
+  - type: pypi
+    name: google-cloud-build
+    example: google-cloud-build

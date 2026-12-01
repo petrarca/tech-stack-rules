@@ -1,0 +1,23 @@
+tech: aws.elasticache
+name: AWS ElastiCache
+description: AWS managed in-memory caching service compatible with Redis, Valkey and Memcached.
+url: https://aws.amazon.com/elasticache/
+dependencies:
+  - type: npm
+    name: "@aws-cdk/aws-elasticache"
+    example: "@aws-cdk/aws-elasticache"
+  - type: npm
+    name: "@aws-sdk/client-elasticache"
+    example: "@aws-sdk/client-elasticache"
+  - type: cargo
+    name: aws-sdk-elasticache
+    example: aws-sdk-elasticache
+  - type: gem
+    name: aws-sdk-elasticache
+    example: aws-sdk-elasticache
+  - type: golang
+    name: github.com/aws/aws-sdk-go-v2/service/elasticache
+    example: github.com/aws/aws-sdk-go-v2/service/elasticache
+  - type: composer
+    name: atyagi/elasticache-laravel
+    example: atyagi/elasticache-laravel

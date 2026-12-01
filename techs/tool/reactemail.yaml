@@ -1,0 +1,8 @@
+tech: reactemail
+name: React Email
+description: React Email is a collection of React components and tooling for building HTML emails.
+url: https://react.email
+dependencies:
+  - type: npm
+    name: react-email
+    example: react-email

@@ -1,0 +1,14 @@
+tech: prestashop
+name: Prestashop
+description: Open-source e-commerce platform written in PHP.
+url: https://prestashop.com
+dependencies:
+  - type: composer
+    name: prestashop/ps_facetedsearch
+    example: prestashop/ps_facetedsearch
+  - type: composer
+    name: prestashop/ps_shoppingcart
+    example: prestashop/ps_shoppingcart
+  - type: composer
+    name: prestashop/ps_currencyselector
+    example: prestashop/ps_currencyselector

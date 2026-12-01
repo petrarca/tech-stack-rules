@@ -1,0 +1,5 @@
+tech: rubyenv
+name: rubyenv
+description: Ruby version managers such as rbenv or rvm, detected via the .ruby-version file.
+files:
+  - .ruby-version

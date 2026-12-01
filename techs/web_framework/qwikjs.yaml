@@ -1,0 +1,8 @@
+tech: qwikjs
+name: Qwik
+description: Qwik -- JavaScript web framework built around resumability to minimize JavaScript loaded on startup.
+url: https://qwik.dev
+dependencies:
+  - type: npm
+    name: builder.io/qwik
+    example: builder.io/qwik

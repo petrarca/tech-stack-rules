@@ -1,0 +1,8 @@
+tech: scaleway.redis
+name: Scaleway Redis
+description: Scaleway managed Redis database service.
+url: https://www.scaleway.com/en/managed-database-for-redistm/
+dependencies:
+  - type: terraform.resource
+    name: scaleway_redis_cluster
+    example: scaleway_redis_cluster

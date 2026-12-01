@@ -1,0 +1,10 @@
+tech: jenkins
+name: Jenkins
+description: Open-source automation server for continuous integration and delivery, extended through plugins.
+url: https://www.jenkins.io
+dependencies:
+  - type: gem
+    name: jenkins_api_client
+    example: jenkins_api_client
+files:
+  - .jenkins

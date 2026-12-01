@@ -1,0 +1,10 @@
+tech: useautumn
+name: Use Autumn
+description: Autumn -- an open-source pricing and billing layer on top of Stripe for SaaS applications.
+url: https://useautumn.com
+dotenv:
+  - AUTUMN_
+dependencies:
+  - type: npm
+    name: autumn-js
+    example: autumn-js

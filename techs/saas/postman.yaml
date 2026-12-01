@@ -1,0 +1,19 @@
+tech: postman
+name: Postman
+description: Postman -- API development and testing platform, with Newman as its command-line collection runner.
+url: https://www.postman.com
+aliases:
+  - Newman
+dependencies:
+  - type: npm
+    name: postman-collection
+    example: postman-collection
+  - type: npm
+    name: postman-request
+    example: postman-request
+  - type: npm
+    name: newman
+    example: newman
+  - type: npm
+    name: postman-cli
+    example: postman-cli

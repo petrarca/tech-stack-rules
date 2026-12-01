@@ -1,0 +1,16 @@
+tech: os_ios
+name: iOS
+description: Apple's mobile operating system for iPhone and its app development platform.
+url: https://www.apple.com/ios/
+dotenv:
+  - IOS
+files:
+  - "*.xcodeproj"
+  - "Info.plist"
+dependencies:
+  - type: swift
+    name: UIKit
+    example: UIKit
+  - type: swift
+    name: SwiftUI
+    example: SwiftUI

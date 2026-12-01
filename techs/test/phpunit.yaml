@@ -1,0 +1,10 @@
+tech: phpunit
+name: PHPUnit
+description: Unit testing framework for PHP.
+url: https://phpunit.de
+dependencies:
+  - type: composer
+    name: phpunit/phpunit
+    example: phpunit/phpunit
+files:
+  - phpunit.xml.dist

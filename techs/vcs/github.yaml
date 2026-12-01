@@ -1,0 +1,46 @@
+tech: github
+name: GitHub
+description: GitHub, a hosted platform for Git repositories, code review, issues and CI/CD.
+url: https://github.com
+files:
+  - .github
+dependencies:
+  - type: terraform
+    name: registry.terraform.io/integrations/github
+    example: registry.terraform.io/integrations/github
+  - type: pypi
+    name: PyGithub
+    example: PyGithub
+  - type: pypi
+    name: ghapi
+    example: ghapi
+  - type: npm
+    name: "@octokit/rest"
+    example: "@octokit/rest"
+  - type: npm
+    name: "@octokit/core"
+    example: "@octokit/core"
+  - type: npm
+    name: "@actions/github"
+    example: "@actions/github"
+  - type: golang
+    name: github.com/google/go-github
+    example: github.com/google/go-github
+  - type: gem
+    name: octokit
+    example: octokit
+  - type: cargo
+    name: octocrab
+    example: octocrab
+  - type: npm
+    name: octokit
+    example: octokit
+  - type: npm
+    name: "@pulumi/github"
+    example: "@pulumi/github"
+  - type: composer
+    name: knplabs/github-api
+    example: knplabs/github-api
+  - type: terraform.resource
+    name: airbyte_source_github
+    example: airbyte_source_github

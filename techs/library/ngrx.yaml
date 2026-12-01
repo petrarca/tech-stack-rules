@@ -1,0 +1,15 @@
+tech: ngrx
+name: NgRx
+description: NgRx, a reactive state management library for Angular applications built on RxJS.
+url: https://ngrx.io
+dependencies:
+  - type: npm
+    name: "@ngrx/store"
+  - type: npm
+    name: "@ngrx/effects"
+  - type: npm
+    name: "@ngrx/entity"
+  - type: npm
+    name: "@ngrx/router-store"
+  - type: npm
+    name: "@ngrx/component-store"

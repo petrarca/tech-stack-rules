@@ -1,0 +1,8 @@
+tech: radixicons
+name: Radix Icons
+description: Set of 15x15 SVG icons from the Radix project, distributed as React components.
+url: https://github.com/radix-ui/icons
+dependencies:
+  - type: npm
+    name: "@radix-ui/react-icons"
+    example: "@radix-ui/react-icons"

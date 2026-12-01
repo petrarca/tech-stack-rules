@@ -1,0 +1,7 @@
+tech: pub
+name: Pub
+description: Pub is the package manager for Dart and Flutter, using pubspec.yaml.
+url: https://pub.dev
+files:
+  - pubspec.yaml
+  - pubspec.lock

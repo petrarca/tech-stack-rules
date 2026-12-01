@@ -1,0 +1,13 @@
+tech: meteorjs
+name: Meteor
+description: Full-stack JavaScript platform for building web and mobile applications on Node.js.
+url: https://www.meteor.com
+dependencies:
+  - type: npm
+    name: meteor
+    example: meteor
+  - type: npm
+    name: meteor-node-stubs
+    example: meteor-node-stubs
+files:
+  - .meteor

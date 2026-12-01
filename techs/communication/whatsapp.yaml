@@ -1,0 +1,16 @@
+tech: whatsapp
+name: WhatsApp
+description: Meta's messaging service and its Business API and client libraries.
+url: https://www.whatsapp.com
+dotenv:
+  - WHATSAPP_
+dependencies:
+  - type: npm
+    name: whatsapp-web.js
+    example: whatsapp-web.js
+  - type: npm
+    name: "@neoxr/wb"
+    example: "@neoxr/wb"
+  - type: npm
+    name: whatsapp-business
+    example: whatsapp-business

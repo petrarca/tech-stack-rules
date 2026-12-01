@@ -1,0 +1,8 @@
+tech: stenciljs
+name: Stencil
+description: Compiler from Ionic for building reusable web components with TypeScript and JSX.
+url: https://stenciljs.com
+dependencies:
+  - type: npm
+    name: "@stencil/core"
+    example: "@stencil/core"

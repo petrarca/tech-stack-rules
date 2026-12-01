@@ -1,0 +1,44 @@
+tech: novu
+name: Novu
+description: Novu -- open-source notification infrastructure for in-app, email, SMS, push and chat notifications.
+url: https://novu.co
+dependencies:
+  - type: npm
+    name: "@novu/notification-center-vue"
+    example: "@novu/notification-center-vue"
+  - type: npm
+    name: "@novu/notification-center"
+    example: "@novu/notification-center"
+  - type: npm
+    name: "@novu/notification-center-angular"
+    example: "@novu/notification-center-angular"
+  - type: npm
+    name: "@novu/node"
+    example: "@novu/node"
+  - type: composer
+    name: unicodeveloper/novu
+    example: unicodeveloper/novu
+  - type: composer
+    name: novu/novu-laravel
+    example: novu/novu-laravel
+  - type: pypi
+    name: novu
+    example: novu
+  - type: gem
+    name: novu
+    example: novu
+  - type: golang
+    name: github.com/novuhq/go-novu
+    example: github.com/novuhq/go-novu
+  - type: docker
+    name: ghcr.io/novuhq/novu/api
+    example: ghcr.io/novuhq/novu/api
+  - type: docker
+    name: ghcr.io/novuhq/novu/ws
+    example: ghcr.io/novuhq/novu/ws
+  - type: docker
+    name: ghcr.io/novuhq/novu/widget
+    example: ghcr.io/novuhq/novu/widget
+  - type: docker
+    name: ghcr.io/novuhq/novu/web
+    example: ghcr.io/novuhq/novu/web

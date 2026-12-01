@@ -1,0 +1,35 @@
+tech: appsignal
+name: AppSignal
+description: Application performance monitoring and error tracking service with agents for Ruby, Elixir, Node.js and Python.
+url: https://www.appsignal.com
+dependencies:
+  - type: npm
+    name: appsignal
+    example: appsignal
+  - type: gem
+    name: appsignal
+    example: appsignal
+  - type: pypi
+    name: appsignal
+    example: appsignal
+  - type: npm
+    name: "@appsignal/nodejs"
+    example: "@appsignal/nodejs"
+  - type: npm
+    name: "@appsignal/javascript"
+    example: "@appsignal/javascript"
+  - type: npm
+    name: "@appsignal/react"
+    example: "@appsignal/react"
+  - type: npm
+    name: "@appsignal/angular"
+    example: "@appsignal/angular"
+  - type: npm
+    name: "@appsignal/vue"
+    example: "@appsignal/vue"
+  - type: npm
+    name: "@appsignal/ember"
+    example: "@appsignal/ember"
+  - type: docker
+    name: appsignal/collector
+    example: appsignal/collector

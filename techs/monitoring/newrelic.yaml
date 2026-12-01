@@ -1,0 +1,25 @@
+tech: newrelic
+name: New Relic
+description: Observability platform for application performance monitoring, infrastructure metrics, logs and traces.
+url: https://newrelic.com
+dotenv:
+  - NEW_RELIC_
+dependencies:
+  - type: npm
+    name: newrelic
+    example: newrelic
+  - type: terraform
+    name: registry.terraform.io/newrelic/newrelic
+    example: registry.terraform.io/newrelic/newrelic
+  - type: gem
+    name: newrelic_rpm
+    example: newrelic_rpm
+  - type: composer
+    name: ekino/newrelic-bundle
+    example: ekino/newrelic-bundle
+  - type: composer
+    name: intouch/newrelic
+    example: intouch/newrelic
+  - type: npm
+    name: "@pulumi/newrelic"
+    example: "@pulumi/newrelic"

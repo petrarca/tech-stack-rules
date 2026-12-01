@@ -1,0 +1,10 @@
+tech: clicksend
+name: ClickSend
+description: Business messaging service for sending SMS, MMS, voice and email via API.
+url: https://www.clicksend.com
+dotenv:
+  - CLICKSEND_
+dependencies:
+  - type: npm
+    name: clicksend
+    example: clicksend

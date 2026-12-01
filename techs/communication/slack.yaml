@@ -1,0 +1,46 @@
+tech: slack
+name: Slack
+description: Team messaging platform with APIs for bots, apps and workflow integrations.
+url: https://slack.com
+dotenv:
+  - SLACK_
+dependencies:
+  - type: npm
+    name: "@slack/web-api"
+    example: "@slack/web-api"
+  - type: terraform
+    name: registry.terraform.io/pablovarela/slack
+    example: registry.terraform.io/pablovarela/slack
+  - type: cargo
+    name: slack-morphism
+    example: slack-morphism
+  - type: gem
+    name: slack-ruby-client
+    example: slack-ruby-client
+  - type: composer
+    name: laravel/slack-notification-channel
+    example: laravel/slack-notification-channel
+  - type: githubAction
+    name: slackapi/slack-github-action
+    example: slackapi/slack-github-action
+  - type: githubAction
+    name: 8398a7/action-slack
+    example: 8398a7/action-slack
+  - type: composer
+    name: jolicode/slack-php-api
+    example: jolicode/slack-php-api
+  - type: composer
+    name: maknz/slack
+    example: maknz/slack
+  - type: composer
+    name: alek13/slack
+    example: alek13/slack
+  - type: golang
+    name: github.com/slack-go/slack
+    example: github.com/slack-go/slack
+  - type: docker
+    name: kasmweb/slack
+    example: kasmweb/slack
+  - type: npm
+    name: "@pulumi/slack"
+    example: "@pulumi/slack"

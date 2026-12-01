@@ -1,0 +1,10 @@
+tech: mintlify
+name: Mintlify
+description: Mintlify -- hosted documentation platform that builds docs sites from Markdown and MDX.
+url: https://mintlify.com
+dependencies:
+  - type: npm
+    name: mintlify
+    example: mintlify
+files:
+  - mint.json

@@ -1,0 +1,9 @@
+tech: swing
+name: Java Swing
+description: GUI widget toolkit for Java desktop applications, part of the Java standard library (javax.swing).
+url: https://docs.oracle.com/javase/tutorial/uiswing/
+dependencies:
+  - type: maven
+    name: /^javax\.swing/
+  - type: gradle
+    name: /^javax\.swing/

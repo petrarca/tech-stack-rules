@@ -1,0 +1,10 @@
+tech: hotjar
+name: Hotjar
+description: Website behavior analytics service providing heatmaps, session recordings and user feedback surveys.
+url: https://www.hotjar.com
+dotenv:
+  - HOTJAR_
+dependencies:
+  - type: npm
+    name: "@hotjar/browser"
+    example: "@hotjar/browser"

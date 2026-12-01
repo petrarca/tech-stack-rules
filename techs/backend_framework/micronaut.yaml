@@ -1,0 +1,8 @@
+tech: micronaut
+name: Micronaut
+description: Micronaut -- JVM framework for microservices and serverless applications with compile-time dependency injection.
+url: https://micronaut.io
+dependencies:
+  - type: maven
+    name: /^io\.micronaut:/
+    example: io.micronaut:micronaut-inject

@@ -1,0 +1,15 @@
+tech: circleci
+name: CircleCI
+description: Hosted continuous integration and delivery platform, configured through .circleci/config.yml.
+url: https://circleci.com
+dependencies:
+  - type: gem
+    name: circleci
+    example: circleci
+  - type: githubAction
+    name: CircleCI-Public/trigger-circleci-pipeline-action
+    example: CircleCI-Public/trigger-circleci-pipeline-action
+files:
+  - .circleci
+  - circle.yml
+  - circle.yaml

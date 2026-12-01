@@ -1,0 +1,13 @@
+tech: renovate
+name: Renovate
+description: Dependency update tool that opens pull requests for outdated dependencies across many package managers.
+url: https://github.com/renovatebot/renovate
+dependencies:
+  - type: npm
+    name: renovate
+    example: renovate
+files:
+  - .renovaterc.json
+  - .renovaterc
+  - renovate.json
+  - renovate.json5

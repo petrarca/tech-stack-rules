@@ -1,0 +1,10 @@
+tech: cef4delphi
+name: CEF4Delphi
+description: Delphi and Lazarus component library for embedding the Chromium browser via the Chromium Embedded Framework (CEF).
+url: https://github.com/salvadordf/CEF4Delphi
+dependencies:
+  # Delphi package dependencies
+  - type: delphi
+    name: DCPCrypt
+  - type: delphi
+    name: CEF4Delphi

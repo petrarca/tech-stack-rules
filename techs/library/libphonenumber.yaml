@@ -1,0 +1,53 @@
+tech: libphonenumber
+name: libphonenumber
+description: libphonenumber, a Google library for parsing, formatting and validating international phone numbers.
+url: https://github.com/google/libphonenumber
+dependencies:
+  - type: maven
+    name: /^com\.googlecode\.libphonenumber:.*$/
+    example: com.googlecode.libphonenumber:libphonenumber
+  - type: npm
+    name: "google-libphonenumber"
+    example: google-libphonenumber
+  - type: npm
+    name: "@google/libphonenumber"
+    example: "@google/libphonenumber"
+  - type: pypi
+    name: phonenumbers
+    example: phonenumbers
+  - type: pypi
+    name: "phonenumberslite"
+    example: phonenumberslite
+  - type: gem
+    name: phonelib
+    example: phonelib
+  - type: composer
+    name: giggsey/libphonenumber-for-php
+    example: giggsey/libphonenumber-for-php
+  - type: composer
+    name: libphonenumber-for-php
+    example: libphonenumber-for-php
+  - type: golang
+    name: github.com/nyaruka/libphonenumber
+    example: github.com/nyaruka/libphonenumber
+  - type: golang
+    name: github.com/ttacon/libphonenumber
+    example: github.com/ttacon/libphonenumber
+  - type: cargo
+    name: phonenumber
+    example: phonenumber
+  - type: cargo
+    name: libphonenumber
+    example: libphonenumber
+  - type: pub
+    name: libphonenumber
+    example: libphonenumber
+  - type: pub
+    name: "libphonenumber_plugin"
+    example: libphonenumber_plugin
+  - type: nuget
+    name: libphonenumber-csharp
+    example: libphonenumber-csharp
+  - type: nuget
+    name: PhoneNumbers
+    example: PhoneNumbers

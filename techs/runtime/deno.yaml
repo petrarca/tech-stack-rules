@@ -1,0 +1,12 @@
+tech: deno
+name: Deno
+description: JavaScript and TypeScript runtime built on V8 and Rust, with built-in tooling and permission-based security.
+url: https://deno.com
+dependencies:
+  - type: githubAction
+    name: denoland/setup-deno
+    example: denoland/setup-deno
+files:
+  - deno.jsonc
+  - deno.json
+  - deno.lock

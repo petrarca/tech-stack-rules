@@ -1,0 +1,8 @@
+tech: aws.amplifyhosting
+name: AWS Amplify Hosting
+description: AWS Amplify Hosting, a managed service for building, deploying and hosting web applications on AWS.
+url: https://aws.amazon.com/amplify/hosting/
+dependencies:
+  - type: npm
+    name: aws-amplify
+    example: aws-amplify

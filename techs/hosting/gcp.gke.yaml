@@ -1,0 +1,8 @@
+tech: gcp.gke
+name: Google Kubernetes
+description: Google Kubernetes Engine (GKE), the Google Cloud managed Kubernetes service.
+url: https://cloud.google.com/kubernetes-engine
+dependencies:
+  - type: githubAction
+    name: google-github-actions/get-gke-credentials
+    example: google-github-actions/get-gke-credentials

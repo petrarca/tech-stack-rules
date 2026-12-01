@@ -1,0 +1,11 @@
+tech: klaviyo
+name: Klaviyo
+description: Marketing automation platform for email and SMS campaigns, used mainly by e-commerce businesses.
+url: https://www.klaviyo.com
+dependencies:
+  - type: composer
+    name: klaviyo/magento2-extension
+    example: klaviyo/magento2-extension
+  - type: terraform.resource
+    name: airbyte_source_klaviyo
+    example: airbyte_source_klaviyo

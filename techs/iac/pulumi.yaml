@@ -1,0 +1,16 @@
+tech: pulumi
+name: Pulumi
+description: Infrastructure-as-code platform for defining cloud resources in general-purpose languages such as TypeScript, Python and Go.
+url: https://www.pulumi.com
+dependencies:
+  - type: npm
+    name: "@pulumi/pulumi"
+    example: "@pulumi/pulumi"
+  - type: pypi
+    name: pulumi
+    example: pulumi
+  - type: golang
+    name: github.com/pulumi/pulumi/sdk/v3
+    example: github.com/pulumi/pulumi/sdk/v3
+files:
+  - Pulumi.yaml

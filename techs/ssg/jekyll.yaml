@@ -1,0 +1,13 @@
+tech: jekyll
+name: Jekyll
+description: Jekyll -- Ruby static site generator that transforms Markdown and Liquid templates, used by GitHub Pages.
+url: https://jekyllrb.com
+dependencies:
+  - type: githubAction
+    name: jeffreytse/jekyll-deploy-action
+    example: jeffreytse/jekyll-deploy-action
+  - type: gem
+    name: jekyll
+    example: jekyll
+files:
+  - .jekyll-cache

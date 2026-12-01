@@ -1,0 +1,9 @@
+tech: powerbuilder
+name: PowerBuilder
+description: PowerBuilder -- rapid application development IDE from Appeon (formerly Sybase) for data-driven client/server applications.
+url: https://www.appeon.com
+dependencies:
+  - type: docker
+    name: Appeon/PowerBuilder
+    example: Appeon/PowerBuilder
+is_primary_tech: true

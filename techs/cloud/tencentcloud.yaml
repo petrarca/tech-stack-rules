@@ -1,0 +1,14 @@
+tech: tencentcloud
+name: Tencent Cloud
+description: Public cloud platform of Tencent offering compute, storage, database and networking services.
+url: https://www.tencentcloud.com
+dependencies:
+  - type: terraform
+    name: registry.terraform.io/tencentcloudstack/tencentcloud
+    example: registry.terraform.io/tencentcloudstack/tencentcloud
+  - type: composer
+    name: encentcloud/tencentcloud-sdk-php
+    example: encentcloud/tencentcloud-sdk-php
+  - type: pypi
+    name: tencentcloud-sdk-python
+    example: tencentcloud-sdk-python

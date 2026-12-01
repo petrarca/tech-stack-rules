@@ -1,0 +1,22 @@
+tech: azure.bicep
+name: Bicep
+description: Domain-specific language from Microsoft for declaratively deploying Azure resources, compiled to ARM templates.
+url: https://github.com/Azure/bicep
+aliases:
+  - Azure Bicep
+dependencies:
+  - type: githubAction
+    name: azure/bicep-deploy
+    example: azure/bicep-deploy
+  - type: githubAction
+    name: azure/arm-deploy
+    example: azure/arm-deploy
+  - type: npm
+    name: bicep-node
+    example: bicep-node
+files:
+  - main.bicep
+  - bicepconfig.json
+extensions:
+  - .bicep
+  - .bicepparam

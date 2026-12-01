@@ -1,0 +1,8 @@
+tech: vite
+name: Vite
+description: Frontend build tool and development server for web applications, bundling with Rollup for production.
+url: https://vite.dev
+dependencies:
+  - type: npm
+    name: vite
+    example: vite

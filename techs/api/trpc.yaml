@@ -1,0 +1,17 @@
+tech: trpc
+name: TRPC
+description: tRPC -- TypeScript library for building end-to-end type-safe APIs without schemas or code generation.
+url: https://trpc.io
+dependencies:
+  - type: npm
+    name: "@trpc/server"
+    example: "@trpc/server"
+  - type: npm
+    name: "@trpc/client"
+    example: "@trpc/client"
+  - type: npm
+    name: "@trpc/react-query"
+    example: "@trpc/react-query"
+  - type: npm
+    name: "@trpc/next"
+    example: "@trpc/next"

@@ -1,0 +1,8 @@
+tech: serde
+name: Serde
+description: Serde is a Rust framework for serializing and deserializing data structures.
+url: https://serde.rs
+dependencies:
+  - type: cargo
+    name: /^serde.*/
+    example: serde

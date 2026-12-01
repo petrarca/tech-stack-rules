@@ -1,0 +1,6 @@
+tech: vuejs
+name: Vue
+description: Vue single-file components (.vue files) of the Vue.js JavaScript framework.
+url: https://vuejs.org
+extensions:
+  - .vue

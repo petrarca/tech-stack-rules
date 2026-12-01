@@ -1,0 +1,9 @@
+tech: foxpro
+name: FoxPro
+description: Microsoft Visual FoxPro -- a data-centric programming language and xBase database management system.
+url: https://learn.microsoft.com/en-us/previous-versions/visualstudio/foxpro/
+dependencies:
+  - type: nuget
+    name: VfpEntityFrameworkProvider2
+    example: VfpEntityFrameworkProvider2
+is_primary_tech: true

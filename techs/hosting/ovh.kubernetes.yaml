@@ -1,0 +1,8 @@
+tech: ovh.kubernetes
+name: OVH Kubernetes
+description: OVHcloud Managed Kubernetes Service, the managed Kubernetes offering of OVHcloud Public Cloud.
+url: https://www.ovhcloud.com/en/public-cloud/kubernetes/
+dependencies:
+  - type: terraform.resource
+    name: ovh_cloud_project_kube
+    example: ovh_cloud_project_kube

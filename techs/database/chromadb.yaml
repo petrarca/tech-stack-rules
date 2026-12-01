@@ -1,0 +1,8 @@
+tech: chromadb
+name: ChromaDB
+description: Open-source embedding (vector) database for AI applications, with Python and JavaScript clients.
+url: https://www.trychroma.com
+dependencies:
+  - type: pypi
+    name: chromadb
+    example: chromadb

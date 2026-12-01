@@ -1,0 +1,13 @@
+tech: zapier
+name: Zapier
+description: Web automation service connecting SaaS applications through workflows, with a platform for building app integrations.
+url: https://zapier.com
+dotenv:
+  - ZAPIER_
+dependencies:
+  - type: npm
+    name: zapier-platform-core
+    example: zapier-platform-core
+  - type: npm
+    name: zapier-platform-cli
+    example: zapier-platform-cli

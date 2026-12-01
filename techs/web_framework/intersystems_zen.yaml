@@ -1,0 +1,8 @@
+tech: intersystems_zen
+name: InterSystems Zen
+description: InterSystems Zen -- web application framework of the InterSystems IRIS/Caché platform for building browser-based UIs.
+url: https://docs.intersystems.com/irislatest/csp/docbook/DocBook.UI.Page.cls?KEY=GZAP_intro
+dependencies:
+  - type: maven
+    name: com.intersystems:zen
+    example: com.intersystems:zen

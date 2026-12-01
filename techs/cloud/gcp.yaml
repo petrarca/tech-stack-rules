@@ -1,0 +1,38 @@
+tech: gcp
+name: GCP
+description: Google Cloud Platform -- Google's public cloud offering compute, storage, data and many managed services.
+url: https://cloud.google.com
+dotenv:
+  - GOOGLE_CLOUD_CREDENTIALS
+  - GOOGLE_CLOUD_PROJECT
+dependencies:
+  - type: npm
+    name: googleapis
+    example: googleapis
+  - type: terraform
+    name: registry.terraform.io/hashicorp/google
+    example: registry.terraform.io/hashicorp/google
+  - type: composer
+    name: google/cloud
+    example: google/cloud
+  - type: githubAction
+    name: google-github-actions/auth
+    example: google-github-actions/auth
+  - type: githubAction
+    name: google-github-actions/setup-gcloud
+    example: google-github-actions/setup-gcloud
+  - type: npm
+    name: "@pulumi/gcp"
+    example: "@pulumi/gcp"
+  - type: npm
+    name: google-auth-library
+    example: google-auth-library
+  - type: npm
+    name: passport-google-oauth20
+    example: passport-google-oauth20
+  - type: npm
+    name: passport-google-oauth
+    example: passport-google-oauth
+  - type: pypi
+    name: google-api-python-client
+    example: google-api-python-client

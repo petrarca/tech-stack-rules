@@ -1,0 +1,8 @@
+tech: symfony
+name: Symfony
+description: Symfony -- PHP web application framework and set of reusable components.
+url: https://symfony.com
+dependencies:
+  - type: composer
+    name: symfony/symfony
+    example: symfony/symfony

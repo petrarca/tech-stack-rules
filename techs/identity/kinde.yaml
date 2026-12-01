@@ -1,0 +1,14 @@
+tech: kinde
+name: Kinde
+description: Kinde, a hosted authentication and user management platform (SaaS).
+url: https://kinde.com
+dependencies:
+  - type: pypi
+    name: kinde-python-sdk
+    example: kinde-python-sdk
+  - type: gem
+    name: kinde_sdk
+    example: kinde_sdk
+  - type: composer
+    name: kinde-oss/kinde-auth-php
+    example: kinde-oss/kinde-auth-php

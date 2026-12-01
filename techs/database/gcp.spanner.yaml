@@ -1,0 +1,14 @@
+tech: gcp.spanner
+name: Cloud Spanner
+description: Google Cloud globally distributed, strongly consistent relational database service.
+url: https://cloud.google.com/spanner
+dependencies:
+  - type: npm
+    name: "@google-cloud/spanner"
+    example: "@google-cloud/spanner"
+  - type: golang
+    name: cloud.google.com/go/spanner
+    example: cloud.google.com/go/spanner
+  - type: composer
+    name: google/cloud-spanner
+    example: google/cloud-spanner

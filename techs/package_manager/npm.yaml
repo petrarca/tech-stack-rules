@@ -1,0 +1,7 @@
+tech: npm
+name: npm
+description: npm is the default package manager and registry for Node.js and JavaScript packages.
+url: https://www.npmjs.com
+files:
+  - package.json
+  - package-lock.json

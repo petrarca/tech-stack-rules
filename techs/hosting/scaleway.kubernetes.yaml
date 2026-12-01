@@ -1,0 +1,8 @@
+tech: scaleway.kubernetes
+name: Scaleway Kubernetes
+description: Scaleway Kubernetes Kapsule, the managed Kubernetes service of Scaleway.
+url: https://www.scaleway.com/en/kubernetes-kapsule/
+dependencies:
+  - type: terraform.resource
+    name: scaleway_k8s_cluster
+    example: scaleway_k8s_cluster

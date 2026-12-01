@@ -1,0 +1,29 @@
+tech: gcp.bigquery
+name: Cloud BigQuery
+description: Google Cloud serverless data warehouse for SQL analytics over large datasets.
+url: https://cloud.google.com/bigquery
+dependencies:
+  - type: npm
+    name: "@google-cloud/bigquery"
+    example: "@google-cloud/bigquery"
+  - type: cargo
+    name: gcp-bigquery-client
+    example: gcp-bigquery-client
+  - type: gem
+    name: google-cloud-bigquery
+    example: google-cloud-bigquery
+  - type: golang
+    name: cloud.google.com/go/bigquery
+    example: cloud.google.com/go/bigquery
+  - type: composer
+    name: google/cloud-bigquery
+    example: google/cloud-bigquery
+  - type: terraform.resource
+    name: airbyte_destination_bigquery
+    example: airbyte_destination_bigquery
+  - type: pypi
+    name: google-cloud-bigquery-logging
+    example: google-cloud-bigquery-logging
+  - type: pypi
+    name: google-cloud-bigquery-datatransfer
+    example: google-cloud-bigquery-datatransfer

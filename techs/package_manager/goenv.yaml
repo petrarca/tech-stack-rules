@@ -1,0 +1,6 @@
+tech: goenv
+name: goenv
+description: goenv is a version manager for installing and switching between Go versions.
+url: https://github.com/go-nv/goenv
+files:
+  - .go-version

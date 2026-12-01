@@ -1,0 +1,8 @@
+tech: tanstackstart
+name: Tanstack Start
+description: Full-stack React framework built on TanStack Router with server-side rendering and server functions.
+url: https://tanstack.com/start
+dependencies:
+  - type: npm
+    name: "@tanstack/react-start"
+    example: "@tanstack/react-start"

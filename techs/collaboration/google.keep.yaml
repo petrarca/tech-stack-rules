@@ -1,0 +1,8 @@
+tech: google.keep
+name: Google Keep
+description: Google note-taking service, integrated through the Google Keep API.
+url: https://workspace.google.com/products/keep/
+dependencies:
+  - type: gem
+    name: google-apis-keep_v1
+    example: google-apis-keep_v1

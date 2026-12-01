@@ -1,0 +1,8 @@
+tech: sveltekit
+name: SvelteKit
+description: Full-stack application framework for Svelte with routing, server-side rendering and adapters for deployment targets.
+url: https://svelte.dev/docs/kit
+dependencies:
+  - type: npm
+    name: "@sveltejs/kit"
+    example: "@sveltejs/kit"

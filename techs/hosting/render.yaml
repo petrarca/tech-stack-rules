@@ -1,0 +1,6 @@
+tech: render
+name: Render
+description: Render, a cloud platform for hosting web services, static sites, databases and background workers.
+url: https://render.com
+files:
+  - render.yaml

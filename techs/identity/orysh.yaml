@@ -1,0 +1,11 @@
+tech: orysh
+name: Ory
+description: Ory, an open-source identity and access management ecosystem (Kratos, Hydra, Keto) also offered as Ory Network.
+url: https://www.ory.sh
+dependencies:
+  - type: golang
+    name: github.com/ory/client-go
+    example: github.com/ory/client-go
+  - type: composer
+    name: ory/client
+    example: ory/client

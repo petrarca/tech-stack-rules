@@ -1,0 +1,11 @@
+tech: travisci
+name: TravisCI
+description: Hosted continuous integration service, configured through .travis.yml.
+url: https://www.travis-ci.com
+dependencies:
+  - type: gem
+    name: travis
+    example: travis
+files:
+  - .travis.yml
+  - .travis.yaml

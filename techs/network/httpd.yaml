@@ -1,0 +1,6 @@
+tech: httpd
+name: HTTPD
+description: Apache HTTP Server -- open-source web server from the Apache Software Foundation.
+url: https://httpd.apache.org
+files:
+  - httpd.conf

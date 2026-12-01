@@ -1,0 +1,13 @@
+tech: strapi
+name: Strapi
+description: Open-source headless content management system built on Node.js.
+url: https://strapi.io
+dotenv:
+  - STRAPI_
+dependencies:
+  - type: npm
+    name: strapi
+    example: strapi
+  - type: npm
+    name: "@strapi/strapi"
+    example: "@strapi/strapi"

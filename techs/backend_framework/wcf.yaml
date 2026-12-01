@@ -1,0 +1,18 @@
+tech: wcf
+name: WCF
+description: Windows Communication Foundation (WCF) -- .NET framework for building service-oriented applications over SOAP, HTTP and net.tcp.
+url: https://learn.microsoft.com/en-us/dotnet/framework/wcf/
+aliases:
+  - Windows Communication Foundation
+  - WCF net.tcp
+dependencies:
+  - type: nuget
+    name: System.ServiceModel.Http
+  - type: nuget
+    name: System.ServiceModel.Primitives
+  - type: nuget
+    name: System.ServiceModel.NetTcp
+  - type: nuget
+    name: CoreWCF.Http
+  - type: nuget
+    name: CoreWCF.NetTcp

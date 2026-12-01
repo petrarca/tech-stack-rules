@@ -1,0 +1,47 @@
+tech: apache_kafka
+name: Apache Kafka
+description: Apache Kafka -- distributed event streaming platform for publish-subscribe messaging and stream processing.
+url: https://kafka.apache.org
+dependencies:
+  - type: docker
+    name: bitnami/kafka
+    example: bitnami/kafka
+  - type: docker
+    name: ubuntu/kafka
+    example: ubuntu/kafka
+  - type: docker
+    name: bitnamicharts/kafka
+    example: bitnamicharts/kafka
+  - type: terraform
+    name: registry.terraform.io/confluentinc/confluent
+    example: registry.terraform.io/confluentinc/confluent
+  - type: composer
+    name: nmred/kafka-php
+    example: nmred/kafka-php
+  - type: composer
+    name: longlang/phpkafka
+    example: longlang/phpkafka
+  - type: npm
+    name: kafkajs
+    example: kafkajs
+  - type: npm
+    name: kafka-node
+    example: kafka-node
+  - type: npm
+    name: kafkajs-snappy
+    example: kafkajs-snappy
+  - type: npm
+    name: "@opentelemetry/instrumentation-kafkajs"
+    example: "@opentelemetry/instrumentation-kafkajs"
+  - type: gem
+    name: ruby-kafka
+    example: ruby-kafka
+  - type: gem
+    name: fluent-plugin-kafka
+    example: fluent-plugin-kafka
+  - type: gem
+    name: logstash-output-kafka
+    example: logstash-output-kafka
+  - type: gem
+    name: logstash-input-kafka
+    example: logstash-input-kafka

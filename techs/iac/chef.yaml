@@ -1,0 +1,8 @@
+tech: chef
+name: Chef
+description: Configuration management and infrastructure automation tool using Ruby-based cookbooks and recipes.
+url: https://www.chef.io
+dependencies:
+  - type: docker
+    name: chef/chef
+    example: chef/chef

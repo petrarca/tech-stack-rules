@@ -1,0 +1,14 @@
+tech: vue
+name: Vue.js
+description: Progressive JavaScript framework for building user interfaces with reactive components.
+url: https://vuejs.org
+dependencies:
+  - type: npm
+    name: vue
+    example: vue
+  - type: npm
+    name: /^@vue/.*/
+    example: "@vue/tsconfig"
+  - type: npm
+    name: vue-tsc
+    example: vue-tsc

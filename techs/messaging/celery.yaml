@@ -1,0 +1,8 @@
+tech: celery
+name: Celery
+description: Celery -- distributed task queue for Python, using brokers such as RabbitMQ or Redis.
+url: https://docs.celeryq.dev
+dependencies:
+  - type: pypi
+    name: celery
+    example: celery

@@ -1,0 +1,6 @@
+tech: intuit
+name: Intuit
+description: Intuit developer platform APIs (QuickBooks accounting and payments).
+url: https://developer.intuit.com
+dotenv:
+  - INTUIT_

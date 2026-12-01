@@ -1,0 +1,8 @@
+tech: testinglibrary
+name: Testing Library
+description: Family of JavaScript libraries for testing UI components through the DOM as users interact with them.
+url: https://testing-library.com
+dependencies:
+  - type: npm
+    name: /^@testing-library\//
+    example: '@testing-library/react'

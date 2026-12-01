@@ -1,0 +1,20 @@
+tech: aws.lightsail
+name: AWS Lightsail
+description: Amazon Lightsail, an AWS service offering virtual private servers and simplified cloud resources at fixed prices.
+url: https://aws.amazon.com/lightsail/
+dependencies:
+  - type: npm
+    name: "@aws-cdk/aws-lightsail"
+    example: "@aws-cdk/aws-lightsail"
+  - type: npm
+    name: "@aws-sdk/client-lightsail"
+    example: "@aws-sdk/client-lightsail"
+  - type: cargo
+    name: aws-sdk-lightsail
+    example: aws-sdk-lightsail
+  - type: gem
+    name: aws-sdk-lightsail
+    example: aws-sdk-lightsail
+  - type: golang
+    name: github.com/aws/aws-sdk-go-v2/service/lightsail
+    example: github.com/aws/aws-sdk-go-v2/service/lightsail

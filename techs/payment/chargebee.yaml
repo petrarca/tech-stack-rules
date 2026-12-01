@@ -1,0 +1,25 @@
+tech: chargebee
+name: Chargebee
+description: Subscription billing and revenue management platform with APIs and SDKs.
+url: https://www.chargebee.com
+dotenv:
+  - CHARGEBEE_
+dependencies:
+  - type: npm
+    name: chargebee
+    example: chargebee
+  - type: npm
+    name: chargebee-typescript
+    example: chargebee-typescript
+  - type: pypi
+    name: chargebee
+    example: chargebee
+  - type: gem
+    name: chargebee-ruby
+    example: chargebee-ruby
+  - type: composer
+    name: chargebee/chargebee-php
+    example: chargebee/chargebee-php
+  - type: golang
+    name: github.com/chargebee/chargebee-go
+    example: github.com/chargebee/chargebee-go

@@ -1,0 +1,19 @@
+tech: contentful
+name: Contentful
+description: Headless content management system (SaaS) delivering content through APIs.
+url: https://www.contentful.com
+dotenv:
+  - CONTENTFUL_
+dependencies:
+  - type: composer
+    name: contentful/contentful
+    example: contentful/contentful
+  - type: composer
+    name: contentful/contentful-management
+    example: contentful/contentful-management
+  - type: npm
+    name: contentful
+    example: contentful
+  - type: npm
+    name: contentful-management
+    example: contentful-management

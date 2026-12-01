@@ -1,0 +1,8 @@
+tech: vercel.kv
+name: Vercel KV
+description: Vercel's serverless Redis-compatible key-value store (now provided via Upstash).
+url: https://vercel.com/docs/redis
+dependencies:
+  - type: npm
+    name: "@vercel/kv"
+    example: "@vercel/kv"

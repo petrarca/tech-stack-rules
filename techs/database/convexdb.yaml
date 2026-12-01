@@ -1,0 +1,22 @@
+tech: convexdb
+name: Convex
+description: Convex -- a backend platform with a reactive document database, server functions and TypeScript client libraries.
+url: https://www.convex.dev
+dotenv:
+  - CONVEX_
+dependencies:
+  - type: npm
+    name: convex
+    example: convex
+  - type: pypi
+    name: convex
+    example: convex
+  - type: cargo
+    name: convex
+    example: convex
+  - type: terraform.resource
+    name: airbyte_destination_convex
+    example: airbyte_destination_convex
+  - type: terraform.resource
+    name: airbyte_source_convex
+    example: airbyte_source_convex

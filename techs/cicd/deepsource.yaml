@@ -1,0 +1,10 @@
+tech: deepsource
+name: Deepsource
+description: Hosted static analysis and code quality platform, configured through .deepsource.toml.
+url: https://deepsource.com
+dependencies:
+  - type: githubAction
+    name: deepsourcelabs/test-coverage-action
+    example: deepsourcelabs/test-coverage-action
+files:
+  - .deepsource.toml

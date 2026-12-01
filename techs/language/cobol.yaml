@@ -1,0 +1,9 @@
+tech: cobol
+name: COBOL
+description: COBOL is a compiled, English-like programming language used mainly for business and financial applications on mainframes.
+extensions:
+  - .cob
+  - .cbl
+  - .ccp
+  - .cobol
+  - .cpy

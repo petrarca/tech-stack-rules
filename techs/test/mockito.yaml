@@ -1,0 +1,11 @@
+tech: mockito
+name: Mockito
+description: Mocking framework for unit tests in Java.
+url: https://site.mockito.org
+dependencies:
+  - type: maven
+    name: org.mockito:mockito-core
+    example: org.mockito:mockito-core
+  - type: maven
+    name: org.mockito:mockito-junit-jupiter
+    example: org.mockito:mockito-junit-jupiter

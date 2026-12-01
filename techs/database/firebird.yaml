@@ -1,0 +1,16 @@
+tech: firebird
+name: Firebird
+description: Open-source relational database management system derived from Borland InterBase.
+url: https://firebirdsql.org
+dependencies:
+  - type: maven
+    name: /^org\.firebirdsql:/
+  - type: gradle
+    name: /^org\.firebirdsql:/
+  - type: nuget
+    name: /^FirebirdSql/
+  - type: pypi
+    name: fdb
+  # a delivered server or client library (dependencies.binaries)
+  - type: generic
+    name: firebird

@@ -1,0 +1,17 @@
+tech: xamarin
+name: Xamarin
+description: Microsoft's .NET platform for building native Android and iOS apps in C#, succeeded by .NET MAUI.
+url: https://dotnet.microsoft.com/en-us/apps/xamarin
+dependencies:
+  - type: nuget
+    name: Xamarin.Forms
+    example: Xamarin.Forms
+  - type: nuget
+    name: Xamarin.Essentials
+    example: Xamarin.Essentials
+  - type: nuget
+    name: Xamarin.Android
+    example: Xamarin.Android
+  - type: nuget
+    name: Xamarin.iOS
+    example: Xamarin.iOS

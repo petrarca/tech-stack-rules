@@ -1,0 +1,34 @@
+tech: bugsnag
+name: Bugsnag
+description: Error monitoring and application stability service with SDKs for web, mobile and server platforms.
+url: https://www.bugsnag.com
+dotenv:
+  - BUGSNAG_
+dependencies:
+  - type: npm
+    name: "@bugsnag/js"
+    example: "@bugsnag/js"
+  - type: npm
+    name: "@bugsnag/node"
+    example: "@bugsnag/node"
+  - type: npm
+    name: "@bugsnag/react-native"
+    example: "@bugsnag/react-native"
+  - type: pypi
+    name: bugsnag
+    example: bugsnag
+  - type: composer
+    name: bugsnag/bugsnag
+    example: bugsnag/bugsnag
+  - type: composer
+    name: bugsnag/bugsnag-laravel
+    example: bugsnag/bugsnag-laravel
+  - type: gem
+    name: bugsnag
+    example: bugsnag
+  - type: golang
+    name: github.com/bugsnag/bugsnag-go
+    example: github.com/bugsnag/bugsnag-go
+  - type: npm
+    name: "@bugsnag/expo"
+    example: "@bugsnag/expo"

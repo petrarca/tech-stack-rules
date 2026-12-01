@@ -1,0 +1,14 @@
+tech: c
+name: C
+description: C is a general-purpose, compiled systems programming language standardized by ISO.
+is_component: true
+extensions:
+  - .c
+  - .h
+  - .idc
+files:
+  - CMakeLists.txt
+  - Makefile
+  - makefile
+  - configure.ac
+  - Makefile.am

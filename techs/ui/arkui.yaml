@@ -1,0 +1,17 @@
+tech: arkui
+name: Ark UI
+description: Headless UI component library for React, Vue, Solid and Svelte built on Zag.js state machines.
+url: https://ark-ui.com
+dependencies:
+  - type: npm
+    name: "@ark-ui/react"
+    example: "@ark-ui/react"
+  - type: npm
+    name: "@ark-ui/svelte"
+    example: "@ark-ui/svelte"
+  - type: npm
+    name: "@ark-ui/solid"
+    example: "@ark-ui/solid"
+  - type: npm
+    name: "@ark-ui/vue"
+    example: "@ark-ui/vue"

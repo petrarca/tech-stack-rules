@@ -1,0 +1,23 @@
+tech: google.sheets
+name: Google Sheets
+description: Google online spreadsheet application, integrated through the Google Sheets API and client libraries.
+url: https://workspace.google.com/products/sheets/
+dependencies:
+  - type: npm
+    name: "@googleapis/sheets"
+    example: "@googleapis/sheets"
+  - type: npm
+    name: google-spreadsheet
+    example: google-spreadsheet
+  - type: composer
+    name: revolution/laravel-google-sheets
+    example: revolution/laravel-google-sheets
+  - type: gem
+    name: google-apis-sheets_v4
+    example: google-apis-sheets_v4
+  - type: cargo
+    name: sheets
+    example: sheets
+  - type: terraform.resource
+    name: airbyte_destination_google_sheets
+    example: airbyte_destination_google_sheets

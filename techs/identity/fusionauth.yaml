@@ -1,0 +1,17 @@
+tech: fusionauth
+name: Fusionauth
+description: FusionAuth, a customer identity and access management server, available self-hosted or as a cloud service.
+url: https://fusionauth.io
+dependencies:
+  - type: golang
+    name: github.com/FusionAuth/go-client/pkg/fusionauth
+    example: github.com/FusionAuth/go-client/pkg/fusionauth
+  - type: composer
+    name: fusionauth/fusionauth-client
+    example: fusionauth/fusionauth-client
+  - type: pypi
+    name: fusionauth-client
+    example: fusionauth-client
+  - type: gem
+    name: fusionauth_client
+    example: fusionauth_client

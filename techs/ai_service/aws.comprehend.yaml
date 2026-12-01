@@ -1,0 +1,11 @@
+tech: aws.comprehend
+name: AWS Comprehend
+description: Amazon Comprehend -- AWS natural language processing service for entity, sentiment and medical text analysis.
+url: https://aws.amazon.com/comprehend/
+dependencies:
+  - type: npm
+    name: "@aws-sdk/client-comprehend"
+    example: "@aws-sdk/client-comprehend"
+  - type: npm
+    name: "@aws-sdk/client-comprehendmedical"
+    example: "@aws-sdk/client-comprehendmedical"

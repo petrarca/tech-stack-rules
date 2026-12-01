@@ -1,0 +1,29 @@
+tech: azure.functions
+name: Azure Functions
+description: Azure Functions, the Microsoft Azure serverless compute service for event-driven functions.
+url: https://azure.microsoft.com/en-us/products/functions
+dependencies:
+  - type: npm
+    name: "@azure/functions"
+    example: "@azure/functions"
+  - type: npm
+    name: durable-functions
+    example: durable-functions
+  - type: npm
+    name: azure-functions-core-tools
+    example: azure-functions-core-tools
+  - type: gem
+    name: fluent-plugin-azurefunctions
+    example: fluent-plugin-azurefunctions
+  - type: cargo
+    name: azure-functions
+    example: azure-functions
+  - type: cargo
+    name: azure-functions-shared
+    example: azure-functions-shared
+  - type: githubAction
+    name: Azure/functions-container-action
+    example: Azure/functions-container-action
+  - type: githubAction
+    name: Azure/functions-action
+    example: Azure/functions-action

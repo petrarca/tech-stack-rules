@@ -1,0 +1,6 @@
+tech: cvs
+name: CVS
+description: CVS (Concurrent Versions System), a centralized version control system.
+url: https://www.nongnu.org/cvs/
+files:
+  - .cvsignore

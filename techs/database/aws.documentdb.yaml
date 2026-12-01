@@ -1,0 +1,20 @@
+tech: aws.documentdb
+name: AWS Document DB
+description: AWS managed document database service with MongoDB API compatibility.
+url: https://aws.amazon.com/documentdb/
+dependencies:
+  - type: npm
+    name: "@aws-sdk/client-docdb"
+    example: "@aws-sdk/client-docdb"
+  - type: npm
+    name: "@aws-cdk/aws-docdb"
+    example: "@aws-cdk/aws-docdb"
+  - type: cargo
+    name: aws-sdk-docdb
+    example: aws-sdk-docdb
+  - type: gem
+    name: aws-sdk-docdb
+    example: aws-sdk-docdb
+  - type: golang
+    name: github.com/aws/aws-sdk-go-v2/service/docdb
+    example: github.com/aws/aws-sdk-go-v2/service/docdb

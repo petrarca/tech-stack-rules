@@ -1,0 +1,8 @@
+tech: vercel.ai
+name: Vercel AI
+description: Vercel AI SDK -- TypeScript toolkit for building AI applications with streaming and provider abstraction.
+url: https://github.com/vercel/ai
+dependencies:
+  - type: npm
+    name: "@vercel/ai"
+    example: "@vercel/ai"

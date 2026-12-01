@@ -1,0 +1,35 @@
+tech: aws.kinesis
+name: AWS Kinesis
+description: Amazon Kinesis -- AWS services for collecting, processing and delivering real-time streaming data, including Data Firehose.
+url: https://aws.amazon.com/kinesis/
+dependencies:
+  - type: npm
+    name: "@aws-sdk/client-kinesis"
+    example: "@aws-sdk/client-kinesis"
+  - type: npm
+    name: "@aws-sdk/client-firehose"
+    example: "@aws-sdk/client-firehose"
+  - type: npm
+    name: "@aws-cdk/aws-kinesis"
+    example: "@aws-cdk/aws-kinesis"
+  - type: npm
+    name: "@aws-cdk/aws-firehose"
+    example: "@aws-cdk/aws-firehose"
+  - type: cargo
+    name: aws-sdk-kinesis
+    example: aws-sdk-kinesis
+  - type: cargo
+    name: aws-sdk-firehose
+    example: aws-sdk-firehose
+  - type: gem
+    name: aws-sdk-kinesis
+    example: aws-sdk-kinesis
+  - type: gem
+    name: aws-sdk-firehose
+    example: aws-sdk-firehose
+  - type: golang
+    name: github.com/aws/aws-sdk-go-v2/service/kinesis
+    example: github.com/aws/aws-sdk-go-v2/service/kinesis
+  - type: golang
+    name: github.com/aws/aws-sdk-go-v2/service/firehose
+    example: github.com/aws/aws-sdk-go-v2/service/firehose

@@ -1,0 +1,13 @@
+tech: quartz
+name: Quartz
+description: Quartz Scheduler, a job scheduling library for Java, with the Quartz.NET port for .NET.
+url: https://www.quartz-scheduler.org
+aliases:
+  - Quartz Scheduler
+dependencies:
+  - type: maven
+    name: org.quartz-scheduler:quartz
+  - type: nuget
+    name: Quartz
+  - type: nuget
+    name: Quartz.AspNetCore

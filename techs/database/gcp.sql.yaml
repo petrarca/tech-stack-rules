@@ -1,0 +1,11 @@
+tech: gcp.sql
+name: Cloud SQL
+description: Google Cloud managed relational database service for MySQL, PostgreSQL and SQL Server.
+url: https://cloud.google.com/sql
+dependencies:
+  - type: npm
+    name: "@google-cloud/cloud-sql-connector"
+    example: "@google-cloud/cloud-sql-connector"
+  - type: composer
+    name: google/cloud-sql-admin
+    example: google/cloud-sql-admin

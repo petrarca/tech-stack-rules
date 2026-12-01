@@ -1,0 +1,4 @@
+tech: railway.mongodb
+name: Railway MongoDB
+description: MongoDB database provisioned as a service on the Railway hosting platform.
+url: https://docs.railway.com/databases/mongodb

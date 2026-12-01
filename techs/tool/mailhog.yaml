@@ -1,0 +1,11 @@
+tech: mailhog
+name: Mailhog
+description: MailHog is an email testing tool written in Go that captures SMTP mail and shows it in a web UI.
+url: https://github.com/mailhog/MailHog
+dependencies:
+  - type: golang
+    name: github.com/mailhog/MailHog
+    example: github.com/mailhog/MailHog
+  - type: docker
+    name: mailhog/mailhog
+    example: mailhog/mailhog

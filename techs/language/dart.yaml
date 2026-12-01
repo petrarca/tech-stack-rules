@@ -1,0 +1,6 @@
+tech: dart
+name: Dart
+description: Dart is a client-optimized programming language by Google, used with the Flutter framework.
+url: https://dart.dev
+extensions:
+  - .dart

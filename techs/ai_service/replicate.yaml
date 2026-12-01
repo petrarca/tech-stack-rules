@@ -1,0 +1,13 @@
+tech: replicate
+name: Replicate
+description: Replicate -- cloud platform for running and hosting machine learning models through an API.
+url: https://replicate.com
+dotenv:
+  - REPLICATE_
+dependencies:
+  - type: npm
+    name: replicate
+    example: replicate
+  - type: pypi
+    name: replicate
+    example: replicate

@@ -1,0 +1,8 @@
+tech: iced
+name: Iced
+description: Cross-platform GUI library for Rust inspired by the Elm architecture.
+url: https://iced.rs
+dependencies:
+  - type: cargo
+    name: iced
+    example: iced

@@ -1,0 +1,8 @@
+tech: bouncycastle
+name: BouncyCastle
+description: Bouncy Castle, a cryptography library for Java (and C#) providing cryptographic algorithms and protocols.
+url: https://www.bouncycastle.org
+dependencies:
+  - type: maven
+    name: /^org\.bouncycastle:.*$/
+    example: org.bouncycastle:bcprov-jdk15on

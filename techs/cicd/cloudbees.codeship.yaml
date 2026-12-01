@@ -1,0 +1,5 @@
+tech: cloudbees.codeship
+name: CloudBees Codeship
+description: CloudBees CodeShip -- hosted continuous integration and delivery service, configured through codeship-services.yml.
+files:
+  - codeship-services.yml

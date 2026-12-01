@@ -1,0 +1,17 @@
+tech: questdb
+name: QuestDB
+description: Open-source time-series database with SQL support, optimized for high ingestion rates.
+url: https://questdb.com
+dependencies:
+  - type: docker
+    name: questdb/questdb
+    example: questdb/questdb
+  - type: npm
+    name: "@questdb/nodejs-client"
+    example: "@questdb/nodejs-client"
+  - type: golang
+    name: github.com/questdb/go-questdb-client
+    example: github.com/questdb/go-questdb-client
+  - type: cargo
+    name: questdb-rs
+    example: questdb-rs

@@ -1,0 +1,11 @@
+tech: jackson
+name: Jackson
+description: Jackson, a JSON (and other data formats) processing and data-binding library for Java.
+url: https://github.com/FasterXML/jackson
+dependencies:
+  - type: maven
+    name: /^com\.fasterxml\.jackson.*/
+    example: com.fasterxml.jackson.core:jackson-databind
+  - type: maven
+    name: io.quarkus:quarkus-rest-jackson
+    example: io.quarkus:quarkus-rest-jackson

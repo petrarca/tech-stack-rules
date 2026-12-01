@@ -1,0 +1,35 @@
+tech: jsonschema
+name: JSON Schema
+description: Vocabulary for annotating and validating JSON documents, with its type definitions and validator libraries.
+url: https://json-schema.org
+dependencies:
+  - type: npm
+    name: "@types/json-schema"
+    example: "@types/json-schema"
+  - type: npm
+    name: json-schema
+    example: json-schema
+  - type: npm
+    name: jsonschema
+    example: jsonschema
+  - type: npm
+    name: ajv
+    example: ajv
+  - type: composer
+    name: justinrainbow/json-schema
+    example: justinrainbow/json-schema
+  - type: composer
+    name: opis/json-schema
+    example: opis/json-schema
+  - type: golang
+    name: github.com/invopop/jsonschema
+    example: github.com/invopop/jsonschema
+  - type: pypi
+    name: jsonschema
+    example: jsonschema
+  - type: gem
+    name: json-schema
+    example: json-schema
+  - type: cargo
+    name: jsonschema
+    example: jsonschema

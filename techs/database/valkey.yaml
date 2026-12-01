@@ -1,0 +1,25 @@
+tech: valkey
+name: Valkey
+description: Open-source in-memory key-value data store forked from Redis, hosted by the Linux Foundation.
+url: https://valkey.io
+dotenv:
+  - VALKEY_
+dependencies:
+  - type: pypi
+    name: valkey-glide
+    example: valkey-glide
+  - type: pypi
+    name: valkey
+    example: valkey
+  - type: npm
+    name: "@valkey/valkey-glide"
+    example: "@valkey/valkey-glide"
+  - type: npm
+    name: iovalkey
+    example: iovalkey
+  - type: golang
+    name: github.com/valkey-io/valkey-glide/go
+    example: github.com/valkey-io/valkey-glide/go
+  - type: golang
+    name: github.com/valkey-io/valkey-go
+    example: github.com/valkey-io/valkey-go

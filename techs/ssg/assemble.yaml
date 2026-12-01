@@ -1,0 +1,8 @@
+tech: assemble
+name: Assemble
+description: Assemble -- Node.js static site generator and build tool using Handlebars templates.
+url: https://github.com/assemble/assemble
+dependencies:
+  - type: npm
+    name: assemble
+    example: assemble

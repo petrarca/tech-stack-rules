@@ -1,0 +1,6 @@
+tech: apple
+name: Apple
+description: Apple developer services (Apple ID, App Store Connect) used for signing and distributing apps.
+url: https://developer.apple.com
+dotenv:
+  - APPLE_ID

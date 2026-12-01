@@ -1,0 +1,8 @@
+tech: phppest
+name: PHP Pest
+description: PHP testing framework built on PHPUnit with an expressive syntax.
+url: https://pestphp.com
+dependencies:
+  - type: composer
+    name: pestphp/pest
+    example: pestphp/pest

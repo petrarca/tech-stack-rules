@@ -1,0 +1,11 @@
+tech: surrealdb
+name: SurrealDB
+description: Multi-model database written in Rust, supporting document, graph and relational queries via SurrealQL.
+url: https://surrealdb.com
+dependencies:
+  - type: docker
+    name: surrealdb/surrealdb
+    example: surrealdb/surrealdb
+  - type: npm
+    name: surrealdb.js
+    example: surrealdb.js

@@ -1,0 +1,20 @@
+tech: aws.ecs
+name: AWS Container
+description: Amazon ECS (Elastic Container Service), the AWS managed container orchestration service.
+url: https://aws.amazon.com/ecs/
+dependencies:
+  - type: npm
+    name: "@aws-cdk/aws-ecs"
+    example: "@aws-cdk/aws-ecs"
+  - type: npm
+    name: "@aws-sdk/client-ecs"
+    example: "@aws-sdk/client-ecs"
+  - type: cargo
+    name: aws-sdk-ecs
+    example: aws-sdk-ecs
+  - type: gem
+    name: aws-sdk-ecs
+    example: aws-sdk-ecs
+  - type: golang
+    name: github.com/aws/aws-sdk-go-v2/service/ecs
+    example: github.com/aws/aws-sdk-go-v2/service/ecs

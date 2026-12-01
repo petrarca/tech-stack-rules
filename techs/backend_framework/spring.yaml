@@ -1,0 +1,14 @@
+tech: spring
+name: Spring Framework
+description: Spring Framework -- Java application framework providing dependency injection, web MVC and data access support.
+url: https://spring.io/projects/spring-framework
+dependencies:
+  - type: maven
+    name: /^org\.springframework:.*/
+    example: org.springframework:spring-core
+  - type: docker
+    name: spring
+    example: spring
+files:
+  - spring.xml
+  - applicationContext.xml

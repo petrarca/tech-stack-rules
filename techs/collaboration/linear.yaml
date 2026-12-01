@@ -1,0 +1,13 @@
+tech: linear
+name: Linear
+description: Hosted issue tracking and project management service for software teams, with a GraphQL API and SDK.
+url: https://linear.app
+dotenv:
+  - LINEAR_
+dependencies:
+  - type: npm
+    name: "@linear/sdk"
+    example: "@linear/sdk"
+  - type: pypi
+    name: linear-cli
+    example: linear-cli

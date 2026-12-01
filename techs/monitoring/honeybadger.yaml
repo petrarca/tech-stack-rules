@@ -1,0 +1,28 @@
+tech: honeybadger
+name: Honeybadger
+description: Error tracking, uptime and check-in monitoring service for web applications.
+url: https://www.honeybadger.io
+dotenv:
+  - HONEYBADGER_
+dependencies:
+  - type: npm
+    name: honeybadger
+    example: honeybadger
+  - type: gem
+    name: honeybadger
+    example: honeybadger
+  - type: pypi
+    name: honeybadger
+    example: honeybadger
+  - type: golang
+    name: github.com/honeybadger-io/honeybadger-go
+    example: github.com/honeybadger-io/honeybadger-go
+  - type: composer
+    name: honeybadger-io/honeybadger-laravel
+    example: honeybadger-io/honeybadger-laravel
+  - type: composer
+    name: honeybadger-io/honeybadger-php
+    example: honeybadger-io/honeybadger-php
+  - type: hex
+    name: honeybadger
+    example: honeybadger

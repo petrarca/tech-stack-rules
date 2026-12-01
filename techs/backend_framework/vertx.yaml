@@ -1,0 +1,17 @@
+tech: vertx
+name: Eclipse Vert.x
+description: Reactive, event-driven application toolkit for the JVM.
+url: https://vertx.io
+aliases:
+  - Vert.x
+  - Eclipse Vert.x
+dependencies:
+  - type: maven
+    name: io.vertx:vertx-core
+    example: io.vertx:vertx-core
+  - type: maven
+    name: io.vertx:vertx-web
+    example: io.vertx:vertx-web
+  - type: npm
+    name: "@vertx/eventbus-bridge-client.js"
+    example: "@vertx/eventbus-bridge-client.js"

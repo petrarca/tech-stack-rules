@@ -1,0 +1,8 @@
+tech: qovery.database
+name: Qovery Database
+description: Database provisioned and managed through the Qovery deployment platform.
+url: https://www.qovery.com/docs/configuration/database
+dependencies:
+  - type: terraform.resource
+    name: qovery_database
+    example: qovery_database

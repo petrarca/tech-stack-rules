@@ -1,0 +1,9 @@
+tech: stylelint
+name: Stylelint
+description: Linter for CSS and CSS-like languages such as SCSS and Less.
+url: https://stylelint.io
+files:
+  - .stylelint
+  - .stylelintrc.cjs
+  - .stylelintrc.json
+  - .stylelintrc.js

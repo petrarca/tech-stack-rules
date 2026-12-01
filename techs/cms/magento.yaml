@@ -1,0 +1,17 @@
+tech: magento
+name: Magento
+description: Open-source e-commerce platform written in PHP, now part of Adobe Commerce.
+url: https://business.adobe.com/products/commerce/magento/open-source.html
+dependencies:
+  - type: composer
+    name: magento/composer
+    example: magento/composer
+  - type: composer
+    name: fastly/magento2
+    example: fastly/magento2
+  - type: composer
+    name: smile/elasticsuite
+    example: smile/elasticsuite
+  - type: npm
+    name: "@adobe/magento-storefront-events-sdk"
+    example: "@adobe/magento-storefront-events-sdk"

@@ -1,0 +1,7 @@
+tech: azure.ci
+name: AzureCI
+description: Azure Pipelines -- CI/CD service of Azure DevOps, configured through azure-pipelines.yml.
+url: https://azure.microsoft.com/products/devops/pipelines
+files:
+  - azure-pipelines.yml
+  - azure-pipelines.yaml

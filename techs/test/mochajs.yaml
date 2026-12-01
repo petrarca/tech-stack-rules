@@ -1,0 +1,8 @@
+tech: mochajs
+name: Mocha
+description: JavaScript test framework for Node.js and the browser.
+url: https://mochajs.org
+dependencies:
+  - type: npm
+    name: mocha
+    example: mocha

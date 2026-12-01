@@ -1,0 +1,26 @@
+tech: aws.sqs
+name: AWS SQS
+description: Amazon SQS -- AWS fully managed message queuing service.
+url: https://aws.amazon.com/sqs/
+dependencies:
+  - type: npm
+    name: "@aws-cdk/aws-sqs"
+    example: "@aws-cdk/aws-sqs"
+  - type: npm
+    name: "@aws-sdk/client-sqs"
+    example: "@aws-sdk/client-sqs"
+  - type: cargo
+    name: aws-sdk-sqs
+    example: aws-sdk-sqs
+  - type: gem
+    name: aws-sdk-sqs
+    example: aws-sdk-sqs
+  - type: golang
+    name: github.com/aws/aws-sdk-go-v2/service/sqs
+    example: github.com/aws/aws-sdk-go-v2/service/sqs
+  - type: composer
+    name: async-aws/sqs
+    example: async-aws/sqs
+  - type: terraform.resource
+    name: airbyte_source_amazon_sqs
+    example: airbyte_source_amazon_sqs

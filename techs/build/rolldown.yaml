@@ -1,0 +1,8 @@
+tech: rolldown
+name: Rolldown
+description: JavaScript bundler written in Rust with a Rollup-compatible API, built for use in Vite.
+url: https://rolldown.rs
+dependencies:
+  - type: npm
+    name: rolldown
+    example: rolldown

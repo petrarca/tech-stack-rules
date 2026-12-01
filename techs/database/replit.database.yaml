@@ -1,0 +1,7 @@
+tech: replit.database
+name: Replit Database
+description: Replit's built-in key-value store for applications running on Replit.
+dependencies:
+  - type: npm
+    name: "@replit/database"
+    example: "@replit/database"

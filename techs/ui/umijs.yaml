@@ -1,0 +1,13 @@
+tech: umijs
+name: UmiJS
+description: Umi -- React application framework with routing and a plugin system, from Ant Group.
+url: https://umijs.org
+dependencies:
+  - type: npm
+    name: umi
+    example: umi
+  - type: npm
+    name: "@umijs/route-utils"
+    example: "@umijs/route-utils"
+files:
+  - .umirc.ts

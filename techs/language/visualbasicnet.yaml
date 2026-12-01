@@ -1,0 +1,7 @@
+tech: visualbasicnet
+name: Visual Basic .NET
+description: Visual Basic .NET is Microsoft's object-oriented Visual Basic language for the .NET platform.
+url: https://learn.microsoft.com/dotnet/visual-basic/
+extensions:
+  - .vb
+  - .vbhtml

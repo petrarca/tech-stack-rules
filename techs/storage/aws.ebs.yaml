@@ -1,0 +1,20 @@
+tech: aws.ebs
+name: AWS Block Storage
+description: Amazon EBS (Elastic Block Store), the AWS block storage service for EC2 instances.
+url: https://aws.amazon.com/ebs/
+dependencies:
+  - type: npm
+    name: "@aws-cdk/aws-ebs"
+    example: "@aws-cdk/aws-ebs"
+  - type: npm
+    name: "@aws-sdk/client-ebs"
+    example: "@aws-sdk/client-ebs"
+  - type: cargo
+    name: aws-sdk-ebs
+    example: aws-sdk-ebs
+  - type: gem
+    name: aws-sdk-ebs
+    example: aws-sdk-ebs
+  - type: golang
+    name: github.com/aws/aws-sdk-go-v2/service/ebs
+    example: github.com/aws/aws-sdk-go-v2/service/ebs

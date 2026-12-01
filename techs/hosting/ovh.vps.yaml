@@ -1,0 +1,8 @@
+tech: ovh.vps
+name: OVH VPS
+description: OVHcloud VPS, virtual private server hosting from OVHcloud.
+url: https://www.ovhcloud.com/en/vps/
+dependencies:
+  - type: terraform.resource
+    name: ovh_vps
+    example: ovh_vps

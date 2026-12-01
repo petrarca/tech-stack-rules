@@ -1,0 +1,9 @@
+tech: git
+name: Git
+description: Git, a distributed version control system.
+url: https://git-scm.com
+files:
+  - .gitignore
+  - .gitmodules
+  - .gitattributes
+  - .lfsconfig

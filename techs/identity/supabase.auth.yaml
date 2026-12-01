@@ -1,0 +1,11 @@
+tech: supabase.auth
+name: Supabase Auth
+description: Supabase Auth, the authentication service of the Supabase platform, based on GoTrue.
+url: https://supabase.com/auth
+dependencies:
+  - type: npm
+    name: "@supabase/gotrue-js"
+    example: "@supabase/gotrue-js"
+  - type: docker
+    name: supabase/gotrue
+    example: supabase/gotrue

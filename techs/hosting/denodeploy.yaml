@@ -1,0 +1,8 @@
+tech: denodeploy
+name: Deno Deploy
+description: Deno Deploy, a serverless hosting platform for JavaScript and TypeScript applications from the Deno team.
+url: https://deno.com/deploy
+dependencies:
+  - type: githubAction
+    name: denoland/deployctl
+    example: denoland/deployctl

@@ -1,0 +1,17 @@
+tech: apache_cxf
+name: Apache CXF
+description: Java framework for building SOAP and REST web services (JAX-WS/JAX-RS).
+url: https://cxf.apache.org
+aliases:
+  - Apache CXF
+  - CXF
+dependencies:
+  - type: maven
+    name: org.apache.cxf:cxf-rt-frontend-jaxws
+    example: org.apache.cxf:cxf-rt-frontend-jaxws
+  - type: maven
+    name: org.apache.cxf:cxf-rt-transports-http
+    example: org.apache.cxf:cxf-rt-transports-http
+  - type: maven
+    name: org.apache.cxf:cxf-core
+    example: org.apache.cxf:cxf-core

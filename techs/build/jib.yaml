@@ -1,0 +1,14 @@
+tech: jib
+name: Jib
+description: Builds optimized container images for Java applications without a Docker daemon (Maven/Gradle plugin).
+url: https://github.com/GoogleContainerTools/jib
+aliases:
+  - Jib
+  - Google Jib
+dependencies:
+  - type: maven
+    name: com.google.cloud.tools:jib-maven-plugin
+    example: com.google.cloud.tools:jib-maven-plugin
+  - type: gradle.plugin
+    name: com.google.cloud.tools.jib
+    example: com.google.cloud.tools.jib

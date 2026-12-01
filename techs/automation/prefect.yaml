@@ -1,0 +1,12 @@
+tech: prefect
+name: Prefect
+description: Python workflow orchestration framework for building, scheduling and monitoring data pipelines.
+url: https://www.prefect.io
+dependencies:
+  - type: pypi
+    name: prefect
+  - type: pypi
+    name: /^prefect-/
+files:
+  - prefect.yaml
+  - prefect.yml

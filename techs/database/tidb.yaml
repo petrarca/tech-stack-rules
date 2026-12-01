@@ -1,0 +1,8 @@
+tech: tidb
+name: TiDB
+description: Distributed SQL database with MySQL compatibility, developed by PingCAP.
+url: https://www.pingcap.com
+dependencies:
+  - type: docker
+    name: pingcap/tidb
+    example: pingcap/tidb

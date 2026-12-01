@@ -1,0 +1,14 @@
+tech: gcp.dataflow
+name: Cloud Dataflow
+description: Managed Google Cloud service for running Apache Beam stream and batch data processing pipelines.
+url: https://cloud.google.com/dataflow
+dependencies:
+  - type: npm
+    name: "@google-cloud/dataflow"
+    example: "@google-cloud/dataflow"
+  - type: golang
+    name: cloud.google.com/go/dataflow
+    example: cloud.google.com/go/dataflow
+  - type: composer
+    name: google/cloud-dataflow
+    example: google/cloud-dataflow

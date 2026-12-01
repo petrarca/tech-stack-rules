@@ -1,0 +1,20 @@
+tech: aws.cloudsearch
+name: AWS Cloudsearch
+description: AWS managed search service for adding full-text search to applications.
+url: https://aws.amazon.com/cloudsearch/
+dependencies:
+  - type: npm
+    name: "@aws-cdk/aws-cloudsearch"
+    example: "@aws-cdk/aws-cloudsearch"
+  - type: npm
+    name: "@aws-sdk/client-cloudsearch"
+    example: "@aws-sdk/client-cloudsearch"
+  - type: cargo
+    name: aws-sdk-cloudsearch
+    example: aws-sdk-cloudsearch
+  - type: gem
+    name: aws-sdk-cloudsearch
+    example: aws-sdk-cloudsearch
+  - type: golang
+    name: github.com/aws/aws-sdk-go-v2/service/cloudsearch
+    example: github.com/aws/aws-sdk-go-v2/service/cloudsearch

@@ -1,0 +1,6 @@
+tech: builtwithfern
+name: Fern
+description: Fern -- toolkit for generating API documentation sites and SDKs from API definitions.
+url: https://buildwithfern.com
+files:
+  - fern.config.json

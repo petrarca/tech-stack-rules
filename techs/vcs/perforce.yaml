@@ -1,0 +1,9 @@
+tech: perforce
+name: Perforce Helix
+description: Perforce Helix Core, a centralized version control system used for large codebases and binary assets.
+url: https://www.perforce.com/products/p4
+files:
+  - .p4config
+dependencies:
+  - type: generic
+    name: //depot/
