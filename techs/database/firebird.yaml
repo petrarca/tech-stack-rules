@@ -11,6 +11,6 @@ dependencies:
     name: /^FirebirdSql/
   - type: pypi
     name: fdb
-  # a delivered server or client library (dependencies.binaries)
+  # a delivered server or client library, identified by name
   - type: generic
     name: firebird

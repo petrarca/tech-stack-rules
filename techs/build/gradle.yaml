@@ -1,4 +1,4 @@
-# Detected by java component detector (internal/scanner/components/java/)
+# Detected from Gradle build files (build.gradle, build.gradle.kts) rather than by this rule alone.
 tech: gradle
 name: Gradle
 description: Build automation tool for the JVM ecosystem (Java, Kotlin, Groovy, Android), configured with Groovy or Kotlin scripts.

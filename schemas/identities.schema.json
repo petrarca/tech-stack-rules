@@ -1,0 +1,104 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/petrarca/tech-stack-rules/main/schemas/identities.schema.json",
+  "title": "Binary identities",
+  "description": "identities/*.yaml: what a delivered binary that matches is: its name, version and CPE.",
+  "type": "array",
+  "items": {
+    "$ref": "#/$defs/identity"
+  },
+  "$defs": {
+    "identity": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._+-]*$",
+          "description": "Stable key of the entry."
+        },
+        "match": {
+          "type": "object",
+          "additionalProperties": false,
+          "minProperties": 1,
+          "description": "Which binaries the entry describes; every field given must match.",
+          "properties": {
+            "product": {
+              "type": "string",
+              "description": "Glob on the binary's product name (case-insensitive)."
+            },
+            "company": {
+              "type": "string",
+              "description": "Glob on the binary's company name."
+            },
+            "file": {
+              "type": "string",
+              "description": "Glob on the file name."
+            },
+            "content": {
+              "type": "string",
+              "description": "Regular expression searched in the file's bytes; needs file. A group captures the version."
+            }
+          }
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "description": "The component's name, e.g. openssl."
+        },
+        "type": {
+          "type": "string",
+          "description": "Package URL type (generic, nuget, maven); generic when omitted."
+        },
+        "group": {
+          "type": "string",
+          "description": "Package URL namespace, e.g. a Maven groupId."
+        },
+        "version": {
+          "type": "string",
+          "description": "Regular expression whose first group is the version: taken from the version the file states, or with match.content from the content pattern's group."
+        },
+        "cpe": {
+          "type": "string",
+          "pattern": "^cpe:2\\.3:",
+          "description": "CPE 2.3 name, {version} replaced; only when checked against the NVD dictionary."
+        },
+        "url": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https://",
+          "description": "The project's web address."
+        },
+        "depends_on": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "description": "The binary's dependencies, when known; an empty list states that it depends on nothing."
+        },
+        "disabled": {
+          "type": "boolean",
+          "description": "In an extension: switches off the entry with the same key in the ruleset beneath. An entry that is switched off names only its key."
+        }
+      },
+      "if": {
+        "not": {
+          "required": [
+            "disabled"
+          ]
+        }
+      },
+      "then": {
+        "required": [
+          "id",
+          "match",
+          "name"
+        ]
+      }
+    }
+  }
+}

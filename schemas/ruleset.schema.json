@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/petrarca/tech-stack-rules/main/schemas/ruleset.schema.json",
+  "title": "Dataset settings",
+  "description": "ruleset.yaml: settings of the dataset, read when a ruleset is built from a commit rather than a release.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "min_engine_version": {
+      "type": "string",
+      "pattern": "^v\\d+\\.\\d+\\.\\d+$",
+      "description": "The oldest engine version that interprets every rule."
+    }
+  }
+}

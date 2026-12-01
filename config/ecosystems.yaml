@@ -9,8 +9,8 @@
 #   3. languages        -- fallback for ecosystems without package managers
 #
 # A product may belong to multiple ecosystems (e.g., JVM + Node.js + .NET).
-# Ecosystems are derived during aggregation from detected components,
-# primary_techs, and primary_languages.
+# Ecosystems are derived from the detected components, their primary
+# technologies, and their primary languages.
 #
 # This list is extensible. Add new ecosystems as needed when scanning
 # codebases with unrecognized platform families.

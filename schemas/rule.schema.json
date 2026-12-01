@@ -1,0 +1,208 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/petrarca/tech-stack-rules/main/schemas/rule.schema.json",
+  "title": "Technology rule",
+  "description": "One technology: a stable id, what it is, and how it is recognised in a code base. One file per technology: techs/<category>/<tech>.yaml.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "tech",
+    "name",
+    "description"
+  ],
+  "properties": {
+    "tech": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._+-]*$",
+      "description": "Stable id. Never renamed or removed: configurations and extensions refer to it. A renamed technology keeps its old id in aliases."
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Display name."
+    },
+    "type": {
+      "type": "string",
+      "description": "The category, when it differs from the folder the file is in. Usually omitted: the folder is the category."
+    },
+    "description": {
+      "type": "string",
+      "minLength": 1,
+      "description": "One factual sentence: what it is and its ecosystem or purpose. No marketing words, no version numbers."
+    },
+    "url": {
+      "type": "string",
+      "format": "uri",
+      "pattern": "^https://",
+      "description": "The official homepage or source repository; omitted when not certain."
+    },
+    "aliases": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "description": "Other names or former ids under which the technology is known."
+    },
+    "properties": {
+      "type": "object",
+      "description": "Free-form key/value facts about the technology."
+    },
+    "is_component": {
+      "type": "boolean",
+      "description": "Overrides the category's is_component: whether a detection becomes a component of its own."
+    },
+    "is_primary_tech": {
+      "type": "boolean",
+      "description": "Overrides the category's is_primary_tech: whether it counts as a primary technology."
+    },
+    "dotenv": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "description": "Parts of environment variable names, as in .env.example files: a variable whose name contains one (case-insensitive) indicates the technology."
+    },
+    "dependencies": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/dependency"
+      },
+      "description": "Packages whose presence indicates the technology."
+    },
+    "files": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "description": "File or directory names that indicate the technology."
+    },
+    "extensions": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "description": "File extensions (with the dot) that indicate the technology."
+    },
+    "content": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/content"
+      },
+      "description": "Patterns in the content of dedicated files (build or project files, manifests), never ordinary source files."
+    },
+    "disabled": {
+      "type": "boolean",
+      "description": "In an extension: switches off the entry with the same key in the ruleset beneath. An entry that is switched off names only its key."
+    }
+  },
+  "$defs": {
+    "dependency": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "type",
+        "name"
+      ],
+      "properties": {
+        "type": {
+          "enum": [
+            "npm",
+            "deno",
+            "pypi",
+            "gem",
+            "golang",
+            "cargo",
+            "maven",
+            "gradle",
+            "gradle.plugin",
+            "composer",
+            "nuget",
+            "conan",
+            "cocoapods",
+            "pub",
+            "hex",
+            "swift",
+            "cpan",
+            "cran",
+            "terraform",
+            "terraform.resource",
+            "githubAction",
+            "docker",
+            "delphi",
+            "generic"
+          ],
+          "description": "The package ecosystem. maven and gradle names are group:artifact."
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "description": "The package name, or a /regular expression/ between slashes."
+        },
+        "example": {
+          "type": "string",
+          "description": "A package name this row matches; required for a /regex/ name, and checked against it."
+        },
+        "version": {
+          "type": "string"
+        },
+        "scope": {
+          "type": "string"
+        },
+        "direct": {
+          "type": "boolean"
+        },
+        "metadata": {
+          "type": "object"
+        }
+      }
+    },
+    "content": {
+      "type": "object",
+      "additionalProperties": false,
+      "description": "A content pattern. It reads only dedicated files (build or project files, manifests): those its own files or extensions name, else those the rule's files or extensions name.",
+      "properties": {
+        "type": {
+          "enum": [
+            "regex",
+            "json-path",
+            "yaml-path",
+            "xml-path"
+          ],
+          "description": "How to match: a regular expression (default), or a JSON, YAML or XML path with an expected value."
+        },
+        "pattern": {
+          "type": "string",
+          "description": "The regular expression (type regex)."
+        },
+        "path": {
+          "type": "string",
+          "description": "The JSON, YAML or XML path, e.g. $.$schema (path types)."
+        },
+        "value": {
+          "type": "string",
+          "description": "The value expected at path: exact, or a /regular expression/."
+        },
+        "files": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "description": "File names the pattern reads."
+        },
+        "extensions": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "description": "Extensions of dedicated project files the pattern reads, e.g. .csproj."
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,8 @@
+tech: flask
+name: Flask
+description: Flask -- lightweight WSGI web application framework for Python.
+url: https://flask.palletsprojects.com
+dependencies:
+  - type: pypi
+    name: flask
+    example: flask

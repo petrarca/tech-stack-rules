@@ -1,0 +1,49 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/petrarca/tech-stack-rules/main/schemas/categories.schema.json",
+  "title": "Categories",
+  "description": "config/categories.yaml: the categories and how their technologies are treated by default.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "categories"
+  ],
+  "properties": {
+    "categories": {
+      "type": "object",
+      "propertyNames": {
+        "pattern": "^[a-z0-9][a-z0-9_]*$"
+      },
+      "additionalProperties": {
+        "$ref": "#/$defs/category"
+      }
+    }
+  },
+  "$defs": {
+    "category": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "is_component": {
+          "type": "boolean",
+          "description": "Whether a detected technology of this category becomes a component of its own. Required in practice: an omitted value means false."
+        },
+        "is_primary_tech": {
+          "type": "boolean",
+          "description": "Whether it counts as a primary technology; defaults to is_component."
+        },
+        "create_edges": {
+          "type": "boolean",
+          "description": "Whether a component of this category is linked to the component it was found in; when omitted, yes for every category but hosting and cloud."
+        },
+        "description": {
+          "type": "string"
+        },
+        "disabled": {
+          "type": "boolean",
+          "description": "In an extension: switches off the entry with the same key in the ruleset beneath. An entry that is switched off names only its key."
+        }
+      }
+    }
+  }
+}

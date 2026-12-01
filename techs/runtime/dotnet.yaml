@@ -1,4 +1,4 @@
-# Detected by dotnet component detector (internal/scanner/components/dotnet/)
+# Detected from .NET project files (*.csproj, *.fsproj, *.vbproj) rather than by this rule alone.
 tech: dotnet
 name: .NET
 description: Microsoft's cross-platform developer platform and runtime for C#, F# and Visual Basic applications.

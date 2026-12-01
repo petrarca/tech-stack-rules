@@ -14,6 +14,8 @@ project uses.
 | `identities/*.yaml` | names and CPEs of delivered binaries |
 | `curations/*.yaml` | licences and creators packages state wrongly or not at all |
 | `ruleset.yaml` | settings of the dataset, such as the oldest engine version that interprets every rule |
+| `schemas/` | JSON Schemas of every file above, and of a release archive's `manifest.json` |
+| `docs/` | documentation: [using the data](docs/usage/index.md), [what it means](docs/design/index.md) |
 
 A rule:
 
@@ -50,9 +52,18 @@ A version is never published twice; a pre-release is how a release is tried
 and is not meant for general use; releases are immutable once published. The
 newest commit of `main` is the unreleased state.
 
+## Checking
+
+```bash
+scripts/check.sh    # every file against its schema, and the references between files (needs uv)
+```
+
+With VS Code and its YAML extension, `.vscode/settings.json` maps the schemas to
+the files: fields are completed and checked while editing.
+
 ## Contributing
 
-See [CONTRIBUTING.md](CONTRIBUTING.md).
+See [CONTRIBUTING.md](CONTRIBUTING.md); agents read [AGENTS.md](AGENTS.md).
 
 ## Licence
 

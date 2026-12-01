@@ -15,6 +15,6 @@ dependencies:
     name: ext-openssl
   - type: cocoapods
     name: OpenSSL-Universal
-  # a delivered binary (dependencies.binaries)
+  # a delivered binary, identified by name
   - type: generic
     name: openssl

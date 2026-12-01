@@ -27,7 +27,7 @@ dependencies:
   - type: gem
     name: sqlite3
     example: sqlite3
-  # a delivered binary (dependencies.binaries)
+  # a delivered binary, identified by name
   - type: generic
     name: sqlite
 files:

@@ -2,9 +2,9 @@
 # Determines default component behavior for each technology category
 # Individual rules can override with is_component / is_primary_tech fields
 #
-# is_component:    true  = creates a virtual node in the component graph (infrastructure/service topology)
-# is_primary_tech: true  = promoted to tech[] (primary application stack identification)
-#                  false = only in techs[] (full inventory)
+# is_component:    true  = a detected technology becomes a component of its own (infrastructure/service topology)
+# is_primary_tech: true  = it counts as a primary technology (what the application is built with)
+#                  false = it is only listed in the full inventory
 #                  (default: same as is_component when not set)
 #
 # Key distinction: is_component drives graph topology; is_primary_tech drives stack identity.

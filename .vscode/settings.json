@@ -1,0 +1,10 @@
+{
+  "yaml.schemas": {
+    "./schemas/rule.schema.json": "techs/**/*.yaml",
+    "./schemas/categories.schema.json": "config/categories.yaml",
+    "./schemas/ecosystems.schema.json": "config/ecosystems.yaml",
+    "./schemas/identities.schema.json": "identities/*.yaml",
+    "./schemas/curations.schema.json": "curations/*.yaml",
+    "./schemas/ruleset.schema.json": "ruleset.yaml"
+  }
+}

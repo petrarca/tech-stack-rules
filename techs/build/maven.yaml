@@ -1,4 +1,4 @@
-# Detected by java component detector (internal/scanner/components/java/)
+# Detected from Maven build files (pom.xml) rather than by this rule alone.
 tech: maven
 name: Apache Maven
 description: Build automation and dependency management tool for Java projects, configured through pom.xml.

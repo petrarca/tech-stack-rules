@@ -1,0 +1,75 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/petrarca/tech-stack-rules/main/schemas/manifest.schema.json",
+  "title": "Ruleset manifest",
+  "description": "manifest.json inside a ruleset archive: what the archive is and what an engine needs to use it.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "name",
+    "version",
+    "format",
+    "min_engine_version",
+    "content_digest",
+    "counts",
+    "capabilities"
+  ],
+  "properties": {
+    "name": {
+      "type": "string",
+      "description": "public for this dataset; another name for an extension."
+    },
+    "version": {
+      "type": "string",
+      "description": "Calendar version YYYY.MM.DD[.N] for a release; edge-<YYYYMMDD>-<sha> for one built from a commit."
+    },
+    "format": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "Archive format version."
+    },
+    "min_engine_version": {
+      "type": "string"
+    },
+    "source_commit": {
+      "type": "string",
+      "description": "The commit the archive was built from."
+    },
+    "channel": {
+      "type": "string",
+      "description": "edge for an archive built from a commit; absent for a release."
+    },
+    "content_digest": {
+      "type": "string",
+      "pattern": "^sha256:[0-9a-f]{64}$",
+      "description": "Digest over the archive's files, independent of the tar encoding."
+    },
+    "counts": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "integer"
+      }
+    },
+    "capabilities": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "content_type": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "dependency_type": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      },
+      "description": "The content and dependency types the rules use: an engine must implement each."
+    }
+  }
+}

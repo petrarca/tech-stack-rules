@@ -1,0 +1,65 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/petrarca/tech-stack-rules/main/schemas/curations.schema.json",
+  "title": "Curations",
+  "description": "curations/*.yaml: facts a package states wrongly or not at all.",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "purl"
+    ],
+    "properties": {
+      "purl": {
+        "type": "string",
+        "pattern": "^pkg:",
+        "description": "Package URL; without a version every version; a * names a pattern of packages."
+      },
+      "license": {
+        "type": "string",
+        "description": "SPDX license expression."
+      },
+      "manufacturer": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "url": {
+            "type": "string",
+            "format": "uri",
+            "pattern": "^https://"
+          },
+          "email": {
+            "type": "string",
+            "format": "email"
+          }
+        },
+        "description": "Who made the package."
+      },
+      "reason": {
+        "type": "string",
+        "description": "Why the curation is needed, for review."
+      },
+      "disabled": {
+        "type": "boolean",
+        "description": "In an extension: switches off the entry with the same key in the ruleset beneath. An entry that is switched off names only its key."
+      }
+    },
+    "if": {
+      "not": {
+        "required": [
+          "disabled"
+        ]
+      }
+    },
+    "then": {
+      "required": [
+        "purl",
+        "reason"
+      ]
+    }
+  }
+}

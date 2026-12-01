@@ -1,7 +1,7 @@
-# Built-in identity table (docs/design/binary-components.md): what a binary
-# that matches is, where its own text is wrong or silent. Each CPE is checked
-# against the NVD's CPE dictionary; an entry without a verified CPE has none.
-# The configuration's dependencies.binaries.identities come before these.
+# Binary identities: what a delivered binary (executable, library) that matches
+# is, where its own text is wrong or silent. Each CPE is checked against the
+# NVD's CPE dictionary; an entry without a verified CPE has none. A consumer's
+# own identities take precedence over these.
 
 - id: openssl-toolkit
   match: {product: "The OpenSSL Toolkit"}

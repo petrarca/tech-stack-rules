@@ -1,0 +1,66 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/petrarca/tech-stack-rules/main/schemas/ecosystems.schema.json",
+  "title": "Ecosystems",
+  "description": "config/ecosystems.yaml: platform families, recognised by component types, technologies and languages.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "ecosystems"
+  ],
+  "properties": {
+    "ecosystems": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/ecosystem"
+      }
+    }
+  },
+  "$defs": {
+    "ecosystem": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "name"
+      ],
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Display name; the key of the entry."
+        },
+        "description": {
+          "type": "string"
+        },
+        "component_types": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "description": "Component (package manager or build system) types: the strongest signal."
+        },
+        "techs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "description": "Technology ids (tech) that indicate the ecosystem."
+        },
+        "languages": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "description": "Languages, a fallback for ecosystems without a package manager."
+        },
+        "disabled": {
+          "type": "boolean",
+          "description": "In an extension: switches off the entry with the same key in the ruleset beneath. An entry that is switched off names only its key."
+        }
+      }
+    }
+  }
+}
